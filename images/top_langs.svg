@@ -47,7 +47,7 @@
     <text x="172" y="0" text-anchor="end" class="row-meta">2.2%</text>
   </g>
   <g transform="translate(22, 190)">
-    <circle cx="5" cy="-3.5" r="4" fill="#fb923c"/>
+    <circle cx="5" cy="-3.5" r="4" fill="#f97316"/>
     <text x="15" y="0" class="row-lbl">Jupyter Notebook</text>
     <text x="172" y="0" text-anchor="end" class="row-meta">1.7%</text>
   </g>

@@ -51,7 +51,7 @@
     <g transform="translate(164, 13) scale(0.9)">
       <path fill="#00e5ff" fill-opacity="0.9" d="M10.5 7.75a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0Zm1.43.75a4.002 4.002 0 0 1-7.86 0H.75a.75.75 0 0 1 0-1.5h3.32a4.002 4.002 0 0 1 7.86 0h3.32a.75.75 0 0 1 0 1.5Z"/>
     </g>
-    <text x="16" y="62" class="kpi-val">3,111</text>
+    <text x="16" y="62" class="kpi-val">3,112</text>
     <text x="16" y="88" class="kpi-sub" fill="#00e5ff">All-Time (Public &amp; Private)</text>
   </g>
   <g transform="translate(230, 58)">
@@ -63,7 +63,7 @@
       <path fill="#a855f7" fill-opacity="0.9" d="M7.177 3.073L9.573.677A.25.25 0 0 1 10 .854v4.792a.25.25 0 0 1-.427.177L7.177 3.427a.25.25 0 0 1 0-.354zM3.75 2.5a.75.75 0 1 0 0 1.5.75.75 0 0 0 0-1.5zm-2.25.75a2.25 2.25 0 1 1 3 2.122v5.256a2.251 2.251 0 1 1-1.5 0V5.372A2.25 2.25 0 0 1 1.5 3.25zM11 2.5h-1V4h1a1 1 0 0 1 1 1v5.628a2.251 2.251 0 1 0 1.5 0V5A2.5 2.5 0 0 0 11 2.5z"/>
     </g>
     <text x="16" y="62" class="kpi-val">93</text>
-    <text x="16" y="88" class="kpi-sub" fill="#a855f7">89 Merged · 99% Merge Rate</text>
+    <text x="16" y="88" class="kpi-sub" fill="#a855f7">89 Merged · 98% Merge Rate</text>
   </g>
   <g transform="translate(436, 58)">
     <clipPath id="kclip2"><rect x="0" y="0" width="194" height="106" rx="10"/></clipPath>
@@ -136,7 +136,7 @@
     </g>
     <g transform="translate(268, 30)">
       <text x="0" y="0" class="m-cap">CURRENT STREAK</text>
-      <text x="0" y="21" class="m-num" fill="#34d399">264 days</text>
+      <text x="0" y="21" class="m-num" fill="#34d399">2 days</text>
     </g>
     <g transform="translate(128, 78)">
       <text x="0" y="0" class="m-cap">PEAK SINGLE DAY</text>
