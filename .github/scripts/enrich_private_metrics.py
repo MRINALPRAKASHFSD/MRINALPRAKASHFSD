@@ -894,7 +894,7 @@ def generate_dashboard_overview(out_path: Path, s: dict) -> None:
         },
         {
             "x": 642,
-            "title": "REPOS & ECOSYSTEM",
+            "title": "REPOSITORIES",
             "val": fmt_int(s["total_repos"]),
             "sub": f"{s['private_repos']} Priv · {s['public_repos']} Pub · {s['orgs']} Orgs",
             "color": "#f59e0b",
@@ -944,7 +944,7 @@ def generate_dashboard_overview(out_path: Path, s: dict) -> None:
   <rect x="1" y="1" width="858" height="314" rx="14" fill="url(#ovBg)" stroke="#233044" stroke-width="1.4"/>
 
   <circle cx="30" cy="24" r="4" fill="#00e5ff"/>
-  <text x="42" y="28" class="sec-hdr">LIFETIME ENGINEERING TELEMETRY &amp; IMPACT</text>
+  <text x="42" y="28" class="sec-hdr">OVERVIEW · ALL REPOSITORIES</text>
   <g transform="translate(586, 12)">
     <rect x="0" y="0" width="250" height="23" rx="11.5" fill="rgba(16, 185, 129, 0.10)" stroke="rgba(16, 185, 129, 0.35)" stroke-width="1"/>
     <circle cx="13" cy="11.5" r="3.2" fill="#34d399"/>
@@ -956,7 +956,7 @@ def generate_dashboard_overview(out_path: Path, s: dict) -> None:
 
   <g transform="translate(24, 178)">
     <rect x="0" y="0" width="399" height="120" rx="10" class="bento"/>
-    <text x="17" y="23" class="kpi-lbl">PULL REQUEST &amp; ISSUE PIPELINE (ALL REPOSITORIES)</text>
+    <text x="17" y="23" class="kpi-lbl">PULL REQUESTS &amp; ISSUES</text>
 
     <text x="17" y="45" class="row-lbl">Pull Requests</text>
     <text x="382" y="45" text-anchor="end" class="row-meta">{s['prs_merged']} Merged · {s['prs_open']} Open · {pr_other} Closed/Draft</text>
@@ -1094,7 +1094,7 @@ def generate_dashboard_heatmap(out_path: Path, s: dict) -> None:
   <rect x="1" y="1" width="858" height="224" rx="14" fill="url(#hmBg)" stroke="#233044" stroke-width="1.4"/>
 
   <circle cx="30" cy="24" r="4" fill="#22d3ee"/>
-  <text x="42" y="28" class="sec-hdr">ANNUAL CONTRIBUTION HEATMAP (PUBLIC + PRIVATE)</text>
+  <text x="42" y="28" class="sec-hdr">CONTRIBUTION HEATMAP · PUBLIC + PRIVATE</text>
   <text x="836" y="28" text-anchor="end" class="row-meta">{fmt_int(s['trailing_365_total'])} contributions (1Y) · {s['trailing_365_active']}/365 active days ({active_pct}%)</text>
   <line x1="24" y1="43" x2="836" y2="43" stroke="#1e293b" stroke-width="1"/>
 
@@ -1236,7 +1236,7 @@ def generate_dashboard_charts(out_path: Path, s: dict) -> None:
 
   <rect x="20" y="16" width="514" height="264" rx="11" class="bento"/>
   <circle cx="38" cy="39" r="3.8" fill="#00e5ff"/>
-  <text x="49" y="43" class="sec-hdr">12-MONTH CONTRIBUTION VELOCITY</text>
+  <text x="49" y="43" class="sec-hdr">CONTRIBUTIONS · LAST 12 MONTHS</text>
   <text x="514" y="43" text-anchor="end" class="row-meta">Peak: {peak_m['label']} ({peak_m['count']:,})</text>
   <line x1="34" y1="56" x2="518" y2="56" stroke="#1e293b" stroke-width="1"/>
 
@@ -1247,7 +1247,7 @@ def generate_dashboard_charts(out_path: Path, s: dict) -> None:
 
   <rect x="548" y="16" width="292" height="264" rx="11" class="bento"/>
   <circle cx="566" cy="39" r="3.8" fill="#c084fc"/>
-  <text x="577" y="43" class="sec-hdr">WEEKLY CODING RHYTHM</text>
+  <text x="577" y="43" class="sec-hdr">CONTRIBUTIONS BY WEEKDAY</text>
   <line x1="562" y1="56" x2="824" y2="56" stroke="#1e293b" stroke-width="1"/>
 
   {''.join(bars_svg)}
@@ -1411,7 +1411,7 @@ def generate_dashboard_radar_hourly(out_path: Path, s: dict) -> None:
   <!-- Left Panel: 6-Axis Engineering Competency Radar -->
   <rect x="20" y="16" width="404" height="280" rx="11" class="bento"/>
   <circle cx="38" cy="39" r="3.8" fill="#00e5ff"/>
-  <text x="49" y="43" class="sec-hdr">ENGINEERING COMPETENCY RADAR</text>
+  <text x="49" y="43" class="sec-hdr">ACTIVITY BALANCE</text>
   <line x1="34" y1="56" x2="408" y2="56" stroke="#1e293b" stroke-width="1"/>
 
   {''.join(rings_svg)}
@@ -1422,7 +1422,7 @@ def generate_dashboard_radar_hourly(out_path: Path, s: dict) -> None:
   <!-- Right Panel: 24-Hour Coding Clock (IST) -->
   <rect x="438" y="16" width="402" height="280" rx="11" class="bento"/>
   <circle cx="456" cy="39" r="3.8" fill="#818cf8"/>
-  <text x="467" y="43" class="sec-hdr">24-HOUR CODING CLOCK (IST)</text>
+  <text x="467" y="43" class="sec-hdr">COMMITS BY HOUR (IST)</text>
   <text x="822" y="43" text-anchor="end" class="row-meta">Peak Hour: {peak_hr:02d}:00 IST</text>
   <line x1="452" y1="56" x2="824" y2="56" stroke="#1e293b" stroke-width="1"/>
 
@@ -1531,7 +1531,7 @@ def generate_dashboard_languages(out_path: Path, s: dict) -> None:
   <!-- Left Panel: Multi-Language Donut Chart + Top 10 Breakdown -->
   <rect x="20" y="16" width="492" height="284" rx="11" class="bento"/>
   <circle cx="38" cy="39" r="3.8" fill="#f7df1e"/>
-  <text x="49" y="43" class="sec-hdr">LANGUAGE TELEMETRY (PUBLIC + PRIVATE REPOS)</text>
+  <text x="49" y="43" class="sec-hdr">LANGUAGES · PUBLIC + PRIVATE</text>
   <line x1="34" y1="56" x2="496" y2="56" stroke="#1e293b" stroke-width="1"/>
 
   <circle cx="106" cy="174" r="{r_d}" fill="none" stroke="#1e293b" stroke-width="15"/>
@@ -1544,7 +1544,7 @@ def generate_dashboard_languages(out_path: Path, s: dict) -> None:
   <!-- Right Panel: Activity Mix, Repo Privacy & Code Churn -->
   <rect x="526" y="16" width="314" height="284" rx="11" class="bento"/>
   <circle cx="544" cy="39" r="3.8" fill="#10b981"/>
-  <text x="555" y="43" class="sec-hdr">ACTIVITY MIX &amp; CODE IMPACT</text>
+  <text x="555" y="43" class="sec-hdr">ACTIVITY BREAKDOWN</text>
   <line x1="540" y1="56" x2="824" y2="56" stroke="#1e293b" stroke-width="1"/>
 
   {''.join(mix_svg)}
@@ -1668,7 +1668,7 @@ def generate_dashboard_yoy_matrix(out_path: Path, s: dict) -> None:
   <!-- Left Panel: Quarterly Shipping Trajectory -->
   <rect x="20" y="16" width="366" height="284" rx="11" class="bento"/>
   <circle cx="38" cy="39" r="3.8" fill="#38bdf8"/>
-  <text x="49" y="43" class="sec-hdr">QUARTERLY SHIPPING VELOCITY</text>
+  <text x="49" y="43" class="sec-hdr">CONTRIBUTIONS BY QUARTER</text>
   <line x1="34" y1="56" x2="370" y2="56" stroke="#1e293b" stroke-width="1"/>
 
   {''.join(qbars_svg)}
@@ -1677,10 +1677,87 @@ def generate_dashboard_yoy_matrix(out_path: Path, s: dict) -> None:
   <!-- Right Panel: Complete 16-KPI Telemetry Matrix -->
   <rect x="398" y="16" width="442" height="284" rx="11" class="bento"/>
   <circle cx="416" cy="39" r="3.8" fill="#f59e0b"/>
-  <text x="427" y="43" class="sec-hdr">COMPLETE DEVELOPER METRICS MATRIX (ALL REPOS)</text>
+  <text x="427" y="43" class="sec-hdr">ALL METRICS · PUBLIC + PRIVATE</text>
   <line x1="412" y1="56" x2="826" y2="56" stroke="#1e293b" stroke-width="1"/>
 
   {''.join(cells_svg)}
+</svg>
+"""
+    validate_and_write_svg(out_path, svg)
+
+
+def tier_for(val: int, cuts: tuple[int, int, int]) -> tuple[str, str, str]:
+    """Returns (tier_label, primary_hex, bg_tint_rgba) for (S+, S, AA) thresholds."""
+    c_sp, c_s, c_aa = cuts
+    if val >= c_sp:
+        return "S+", "#fbbf24", "rgba(251, 191, 36, 0.12)"
+    if val >= c_s:
+        return "S", "#38bdf8", "rgba(56, 189, 248, 0.12)"
+    if val >= c_aa:
+        return "AA", "#c084fc", "rgba(192, 132, 252, 0.12)"
+    return "A", "#34d399", "rgba(52, 211, 153, 0.12)"
+
+
+def generate_dashboard_trophies(out_path: Path, s: dict) -> None:
+    """
+    Dashboard 7 (860 x 176):
+      Clean 7-Card Trophy & Milestone Shelf computed across ALL Public + Private + Org data.
+    """
+    items = [
+        ("Commits", fmt_int(s["commits"]), "Lifetime", s["commits"], (2000, 1000, 400)),
+        ("Code Reviews", fmt_int(s["prs_reviewed"]), "PRs Reviewed", s["prs_reviewed"], (250, 100, 30)),
+        ("Pull Requests", fmt_int(s["prs_opened"]), f"{s['prs_merged']} Merged", s["prs_opened"], (150, 70, 25)),
+        ("Repositories", fmt_int(s["total_repos"]), f"{s['orgs']} Orgs", s["total_repos"], (80, 40, 20)),
+        ("Best Streak", f"{s['longest_streak']}d", "Consecutive", s["longest_streak"], (300, 180, 90)),
+        ("Languages", fmt_int(s["distinct_langs"]), "Polyglot", s["distinct_langs"], (25, 15, 8)),
+        ("Issues", fmt_int(s["issues_opened"]), f"{s['issues_closed']} Closed", s["issues_opened"], (75, 25, 10)),
+    ]
+
+    cards_svg = []
+    x0 = 20.0
+    cw, ch = 109.0, 144.0
+    gap = 9.5
+
+    trophy_cup_path = (
+        "M5 2h10v3h2.5a1.5 1.5 0 0 1 1.5 1.5v1c0 2.2-1.6 4-3.7 4.4A5.01 5.01 0 0 1 11 14.9V17h3a1 1 0 1 1 0 2H6a1 1 0 1 1 0-2h3v-2.1a5.01 5.01 0 0 1-4.3-3C2.6 11.5 1 9.7 1 7.5v-1A1.5 1.5 0 0 1 2.5 5H5V2Zm-2 5v.5c0 1.2.8 2.2 2 2.5V7H3Zm14 0h-2v3c1.2-.3 2-1.3 2-2.5V7Z"
+    )
+
+    for idx, (title, val_str, sub_str, raw_val, cuts) in enumerate(items):
+        tier, col, tint = tier_for(raw_val, cuts)
+        cx = x0 + idx * (cw + gap)
+        cid = f"trClip{idx}"
+        cards_svg.append(
+            f"""
+  <g transform="translate({cx:.1f}, 16)">
+    <clipPath id="{cid}"><rect x="0" y="0" width="{cw:.0f}" height="{ch:.0f}" rx="10"/></clipPath>
+    <rect x="0" y="0" width="{cw:.0f}" height="{ch:.0f}" rx="10" class="bento"/>
+    <rect x="0" y="0" width="{cw:.0f}" height="3" fill="{col}" clip-path="url(#{cid})"/>
+
+    <!-- Trophy Emblem + Tier Pill -->
+    <circle cx="{cw / 2:.1f}" cy="34" r="18" fill="{tint}" stroke="{col}" stroke-opacity="0.35" stroke-width="1"/>
+    <g transform="translate({cw / 2 - 10:.1f}, 24)">
+      <path fill="{col}" d="{trophy_cup_path}"/>
+    </g>
+    <rect x="{cw / 2 + 7:.1f}" y="14" width="22" height="14" rx="7" fill="#0b0f17" stroke="{col}" stroke-width="1"/>
+    <text x="{cw / 2 + 18:.1f}" y="24" text-anchor="middle" style="font: 800 8.5px 'SFMono-Regular', Consolas, monospace; fill: {col};">{tier}</text>
+
+    <!-- Category, Value & Sublabel -->
+    <text x="{cw / 2:.1f}" y="73" text-anchor="middle" style="font: 600 11px -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; fill: #cbd5e1;">{html.escape(title)}</text>
+    <text x="{cw / 2:.1f}" y="101" text-anchor="middle" style="font: 800 19px 'SFMono-Regular', Consolas, monospace; fill: #ffffff;">{html.escape(val_str)}</text>
+    <text x="{cw / 2:.1f}" y="125" text-anchor="middle" style="font: 500 10px -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; fill: {col};">{html.escape(sub_str)}</text>
+  </g>"""
+        )
+
+    svg = f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 176" width="860" height="176">
+  <defs>
+    <linearGradient id="trBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b0f17"/>
+      <stop offset="100%" stop-color="#0e1420"/>
+    </linearGradient>
+  </defs>
+  <style>{COMMON_SVG_STYLE}</style>
+  <rect x="1" y="1" width="858" height="174" rx="14" fill="url(#trBg)" stroke="#233044" stroke-width="1.4"/>
+  {''.join(cards_svg)}
 </svg>
 """
     validate_and_write_svg(out_path, svg)
@@ -1781,6 +1858,10 @@ def remove_broken_top_sections(svg: str) -> str:
                         "0 Sponsors",
                         "Lines of code pushed",
                     )
+                ) or (
+                    "19 Languages" in block
+                    and "Most used languages" not in block
+                    and "Recently used languages" not in block
                 ):
                     spans.append((top_start, m.end()))
                 top_start = -1
@@ -1880,6 +1961,7 @@ def main() -> None:
     generate_dashboard_radar_hourly(images_dir / "dashboard_radar_hourly.svg", stats)
     generate_dashboard_languages(images_dir / "dashboard_languages.svg", stats)
     generate_dashboard_yoy_matrix(images_dir / "dashboard_yoy_matrix.svg", stats)
+    generate_dashboard_trophies(images_dir / "dashboard_trophies.svg", stats)
     generate_compact_legacy_cards(images_dir / "github_stats.svg", images_dir / "top_langs.svg", stats)
     patch_metrics_svg(metrics_svg_path, stats)
 

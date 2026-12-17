@@ -39,7 +39,7 @@
   <!-- Left Panel: 6-Axis Engineering Competency Radar -->
   <rect x="20" y="16" width="404" height="280" rx="11" class="bento"/>
   <circle cx="38" cy="39" r="3.8" fill="#00e5ff"/>
-  <text x="49" y="43" class="sec-hdr">ENGINEERING COMPETENCY RADAR</text>
+  <text x="49" y="43" class="sec-hdr">ACTIVITY BALANCE</text>
   <line x1="34" y1="56" x2="408" y2="56" stroke="#1e293b" stroke-width="1"/>
 
   <polygon points="222.0,155.5 238.0,164.8 238.0,183.2 222.0,192.5 206.0,183.2 206.0,164.8" fill="none" stroke="#1e293b" stroke-width="1"/><polygon points="222.0,137.0 254.0,155.5 254.0,192.5 222.0,211.0 190.0,192.5 190.0,155.5" fill="none" stroke="#1e293b" stroke-width="1"/><polygon points="222.0,118.5 270.1,146.2 270.1,201.8 222.0,229.5 173.9,201.8 173.9,146.2" fill="none" stroke="#1e293b" stroke-width="1"/><polygon points="222.0,100.0 286.1,137.0 286.1,211.0 222.0,248.0 157.9,211.0 157.9,137.0" fill="none" stroke="#1e293b" stroke-width="1"/>
@@ -50,7 +50,7 @@
   <!-- Right Panel: 24-Hour Coding Clock (IST) -->
   <rect x="438" y="16" width="402" height="280" rx="11" class="bento"/>
   <circle cx="456" cy="39" r="3.8" fill="#818cf8"/>
-  <text x="467" y="43" class="sec-hdr">24-HOUR CODING CLOCK (IST)</text>
+  <text x="467" y="43" class="sec-hdr">COMMITS BY HOUR (IST)</text>
   <text x="822" y="43" text-anchor="end" class="row-meta">Peak Hour: 21:00 IST</text>
   <line x1="452" y1="56" x2="824" y2="56" stroke="#1e293b" stroke-width="1"/>
 

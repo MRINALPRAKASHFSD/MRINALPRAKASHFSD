@@ -22,7 +22,7 @@
   <rect x="1" y="1" width="858" height="224" rx="14" fill="url(#hmBg)" stroke="#233044" stroke-width="1.4"/>
 
   <circle cx="30" cy="24" r="4" fill="#22d3ee"/>
-  <text x="42" y="28" class="sec-hdr">ANNUAL CONTRIBUTION HEATMAP (PUBLIC + PRIVATE)</text>
+  <text x="42" y="28" class="sec-hdr">CONTRIBUTION HEATMAP · PUBLIC + PRIVATE</text>
   <text x="836" y="28" text-anchor="end" class="row-meta">3,036 contributions (1Y) · 295/365 active days (81%)</text>
   <line x1="24" y1="43" x2="836" y2="43" stroke="#1e293b" stroke-width="1"/>
 
