@@ -1,145 +1,55 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 500 235" width="500" height="235">
-  <defs>
-    <linearGradient id="cardBorder" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#00e5ff" stop-opacity="0.7"/>
-      <stop offset="50%" stop-color="#1755a7" stop-opacity="0.45"/>
-      <stop offset="100%" stop-color="#a855f7" stop-opacity="0.65"/>
-    </linearGradient>
-    <linearGradient id="ringGrad" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#00e5ff"/>
-      <stop offset="55%" stop-color="#38bdf8"/>
-      <stop offset="100%" stop-color="#a855f7"/>
-    </linearGradient>
-    <linearGradient id="bgGlow" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#0d1117"/>
-      <stop offset="100%" stop-color="#0f172a"/>
-    </linearGradient>
-    <filter id="neonGlow" x="-25%" y="-25%" width="150%" height="150%">
-      <feGaussianBlur stdDeviation="3" result="blur"/>
-      <feComposite in="SourceGraphic" in2="blur" operator="over"/>
-    </filter>
-  </defs>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 495 230" width="495" height="230">
   <style>
-    .title { font: 700 15px -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif; fill: #00e5ff; letter-spacing: 0.6px; }
-    .badge-txt { font: 600 9.5px 'SFMono-Regular', Consolas, 'Fira Code', monospace; fill: #00f5a0; letter-spacing: 0.4px; }
-    .stat-label { font: 600 12px -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif; fill: #e6edf3; }
-    .stat-sub { font: 400 10px 'SFMono-Regular', Consolas, 'Fira Code', monospace; fill: #7d96b0; }
-    .stat-val { font: 700 13.5px 'SFMono-Regular', Consolas, 'Fira Code', monospace; }
-    .stat-pill { fill: rgba(23, 85, 167, 0.12); stroke: rgba(0, 229, 255, 0.12); stroke-width: 1; }
-    .rank-letter { font: 800 26px -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif; fill: #ffffff; }
-    .rank-cap { font: 600 9.5px 'SFMono-Regular', Consolas, 'Fira Code', monospace; fill: #a0c4e8; letter-spacing: 0.8px; }
-    .mini-lbl { font: 500 9.5px 'SFMono-Regular', Consolas, 'Fira Code', monospace; fill: #8b949e; }
-    .fade-row { opacity: 0; animation: slideFade 0.55s ease-out forwards; }
-    .ring-prog {
-      stroke-dasharray: 276.46;
-      stroke-dashoffset: 276.46;
-      animation: sweep 1.3s cubic-bezier(0.22, 1, 0.36, 1) 0.2s forwards;
-    }
-    .pulse-dot { animation: pulse 2.2s ease-in-out infinite; }
-    @keyframes slideFade {
-      from { opacity: 0; transform: translateX(-8px); }
-      to { opacity: 1; transform: translateX(0); }
-    }
-    @keyframes sweep {
-      to { stroke-dashoffset: 16.59; }
-    }
-    @keyframes pulse {
-      0%, 100% { opacity: 0.45; }
-      50% { opacity: 1; }
-    }
-  </style>
-
-  <!-- Card Canvas -->
-  <rect x="1.5" y="1.5" width="497" height="232" rx="14" fill="url(#bgGlow)" stroke="url(#cardBorder)" stroke-width="1.6"/>
-  <circle cx="445" cy="40" r="85" fill="#00e5ff" fill-opacity="0.04"/>
-  <circle cx="55" cy="200" r="95" fill="#1755a7" fill-opacity="0.07"/>
-
-  <!-- Header -->
-  <text x="22" y="31" class="title">⚡ GITHUB &amp; PRIVATE REPO STATS</text>
-  <g transform="translate(334, 16)">
-    <rect x="0" y="0" width="144" height="21" rx="10.5" fill="rgba(0, 245, 160, 0.10)" stroke="rgba(0, 245, 160, 0.38)" stroke-width="1"/>
-    <circle cx="11" cy="10.5" r="3.2" fill="#00f5a0" class="pulse-dot"/>
-    <text x="20" y="14" class="badge-txt">PRIVATE + PUBLIC</text>
-  </g>
-  <line x1="22" y1="45" x2="478" y2="45" stroke="rgba(0, 229, 255, 0.16)" stroke-width="1"/>
-
-  <!-- Stat Rows -->
+    .sec-hdr { font: 700 12.5px -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif; fill: #f1f5f9; letter-spacing: 0.8px; }
+    .sub-hdr { font: 600 11px -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif; fill: #94a3b8; letter-spacing: 0.6px; }
+    .pill-live { font: 600 10px 'SFMono-Regular', Consolas, Menlo, monospace; fill: #34d399; letter-spacing: 0.4px; }
+    .kpi-lbl { font: 700 10.5px -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif; fill: #94a3b8; letter-spacing: 0.7px; }
+    .kpi-val { font: 800 27px -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif; fill: #ffffff; }
+    .kpi-sub { font: 600 10.5px -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif; fill: #cbd5e1; }
+    .row-lbl { font: 600 12px -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif; fill: #e2e8f0; }
+    .row-meta { font: 500 10.5px 'SFMono-Regular', Consolas, Menlo, monospace; fill: #94a3b8; }
+    .axis-lbl { font: 500 10px 'SFMono-Regular', Consolas, Menlo, monospace; fill: #64748b; }
+    .val-tag { font: 700 10px 'SFMono-Regular', Consolas, Menlo, monospace; fill: #e2e8f0; }
+    .bento { fill: #131a26; stroke: #233044; stroke-width: 1; }
+</style>
+  <rect x="1" y="1" width="493" height="228" rx="13" fill="#0d1117" stroke="#233044" stroke-width="1.4"/>
+  <text x="22" y="31" class="sec-hdr" fill="#00e5ff">GITHUB &amp; PRIVATE REPO STATS</text>
+  <line x1="22" y1="45" x2="473" y2="45" stroke="#1e293b" stroke-width="1"/>
   
-    <g transform="translate(22, 66)">
-      <g class="fade-row" style="animation-delay: 0.10s">
-        <rect x="0" y="-13" width="318" height="25" rx="6" class="stat-pill"/>
-        <g transform="translate(8, -8) scale(0.95)">
-          <path fill="#00e5ff" d="M10.5 7.75a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0Zm1.43.75a4.002 4.002 0 0 1-7.86 0H.75a.75.75 0 0 1 0-1.5h3.32a4.002 4.002 0 0 1 7.86 0h3.32a.75.75 0 0 1 0 1.5Z"/>
-        </g>
-        <text x="30" y="4" class="stat-label">Total Commits</text>
-        <text x="184" y="4" class="stat-sub">all-time (pub + priv)</text>
-        <text x="308" y="4" text-anchor="end" class="stat-val" fill="#00e5ff">2,928</text>
-      </g>
-    </g>
-
-    <g transform="translate(22, 97)">
-      <g class="fade-row" style="animation-delay: 0.18s">
-        <rect x="0" y="-13" width="318" height="25" rx="6" class="stat-pill"/>
-        <g transform="translate(8, -8) scale(0.95)">
-          <path fill="#a855f7" d="M7.177 3.073L9.573.677A.25.25 0 0 1 10 .854v4.792a.25.25 0 0 1-.427.177L7.177 3.427a.25.25 0 0 1 0-.354zM3.75 2.5a.75.75 0 1 0 0 1.5.75.75 0 0 0 0-1.5zm-2.25.75a2.25 2.25 0 1 1 3 2.122v5.256a2.251 2.251 0 1 1-1.5 0V5.372A2.25 2.25 0 0 1 1.5 3.25zM11 2.5h-1V4h1a1 1 0 0 1 1 1v5.628a2.251 2.251 0 1 0 1.5 0V5A2.5 2.5 0 0 0 11 2.5zm1 10.25a.75.75 0 1 1 1.5 0 .75.75 0 0 1-1.5 0zM3.75 12a.75.75 0 1 0 0 1.5.75.75 0 0 0 0-1.5z"/>
-        </g>
-        <text x="30" y="4" class="stat-label">Pull Requests</text>
-        <text x="184" y="4" class="stat-sub">90 merged · 1 active</text>
-        <text x="308" y="4" text-anchor="end" class="stat-val" fill="#a855f7">91</text>
-      </g>
-    </g>
-
-    <g transform="translate(22, 128)">
-      <g class="fade-row" style="animation-delay: 0.26s">
-        <rect x="0" y="-13" width="318" height="25" rx="6" class="stat-pill"/>
-        <g transform="translate(8, -8) scale(0.95)">
-          <path fill="#38bdf8" d="M1.5 2.75a.25.25 0 0 1 .25-.25h8.5a.25.25 0 0 1 .25.25v5.5a.25.25 0 0 1-.25.25h-3.5a.75.75 0 0 0-.53.22L3.5 11.44V9.25a.75.75 0 0 0-.75-.75h-1a.25.25 0 0 1-.25-.25Zm.25-1.75A1.75 1.75 0 0 0 0 2.75v5.5C0 9.216.784 10 1.75 10H2v1.543a1.457 1.457 0 0 0 2.487 1.03L7.061 10h3.189A1.75 1.75 0 0 0 12 8.25v-5.5A1.75 1.75 0 0 0 10.25 1ZM14.5 4.75a.25.25 0 0 0-.25-.25h-.5a.75.75 0 0 1 0-1.5h.5c.966 0 1.75.784 1.75 1.75v5.5A1.75 1.75 0 0 1 14.25 12H14v1.543a1.457 1.457 0 0 1-2.487 1.03L9.22 12.28a.75.75 0 0 1 1.06-1.06l2.22 2.22v-2.19a.75.75 0 0 1 .75-.75h1a.25.25 0 0 0 .25-.25Z"/>
-        </g>
-        <text x="30" y="4" class="stat-label">Reviews &amp; Comments</text>
-        <text x="184" y="4" class="stat-sub">0 reviews · 8 comments</text>
-        <text x="308" y="4" text-anchor="end" class="stat-val" fill="#38bdf8">8</text>
-      </g>
-    </g>
-
-    <g transform="translate(22, 159)">
-      <g class="fade-row" style="animation-delay: 0.34s">
-        <rect x="0" y="-13" width="318" height="25" rx="6" class="stat-pill"/>
-        <g transform="translate(8, -8) scale(0.95)">
-          <path fill="#00f5a0" d="M8 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3Z M8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Z"/>
-        </g>
-        <text x="30" y="4" class="stat-label">Issues Tracked</text>
-        <text x="184" y="4" class="stat-sub">28 closed · 0 open</text>
-        <text x="308" y="4" text-anchor="end" class="stat-val" fill="#00f5a0">28</text>
-      </g>
-    </g>
-
-    <g transform="translate(22, 190)">
-      <g class="fade-row" style="animation-delay: 0.42s">
-        <rect x="0" y="-13" width="318" height="25" rx="6" class="stat-pill"/>
-        <g transform="translate(8, -8) scale(0.95)">
-          <path fill="#ffb800" d="M2 2.5A2.5 2.5 0 0 1 4.5 0h8.75a.75.75 0 0 1 .75.75v12.5a.75.75 0 0 1-.75.75h-2.5a.75.75 0 0 1 0-1.5h1.75v-2h-8a1 1 0 0 0-.714 1.7.75.75 0 1 1-1.072 1.05A2.495 2.495 0 0 1 2 11.5Zm10.5-1h-8a1 1 0 0 0-1 1v6.708A2.486 2.486 0 0 1 4.5 9h8Z"/>
-        </g>
-        <text x="30" y="4" class="stat-label">Repositories &amp; Stars</text>
-        <text x="184" y="4" class="stat-sub">★ 0 stars · 5 orgs</text>
-        <text x="308" y="4" text-anchor="end" class="stat-val" fill="#ffb800">50</text>
-      </g>
-    </g>
-
-  <!-- Right Telemetry Rank Panel -->
-  <g transform="translate(416, 118)">
-    <circle cx="0" cy="0" r="52" fill="rgba(23, 85, 167, 0.10)" stroke="rgba(0, 229, 255, 0.10)" stroke-width="1"/>
-    <circle cx="0" cy="0" r="44" fill="none" stroke="rgba(160, 196, 232, 0.12)" stroke-width="7"/>
-    <circle cx="0" cy="0" r="44" fill="none" stroke="url(#ringGrad)" stroke-width="7"
-            stroke-linecap="round" transform="rotate(-90)" class="ring-prog" filter="url(#neonGlow)"/>
-    <text x="0" y="4" text-anchor="middle" class="rank-letter">S+</text>
-    <text x="0" y="21" text-anchor="middle" class="rank-cap">RANK TIER</text>
+  <g transform="translate(22, 70)">
+    <rect x="0" y="-14" width="318" height="25" rx="6" fill="#131a26" stroke="#233044" stroke-width="1"/>
+    <circle cx="13" cy="-1.5" r="3.5" fill="#00e5ff"/>
+    <text x="25" y="3" class="row-lbl">Lifetime Commits</text>
+    <text x="306" y="3" text-anchor="end" class="val-tag" fill="#00e5ff">2,928</text>
   </g>
-
-  <!-- PR Velocity Mini Gauge -->
-  <g transform="translate(358, 184)">
-    <text x="0" y="9" class="mini-lbl">PR MERGE RATIO</text>
-    <text x="116" y="9" text-anchor="end" class="mini-lbl" fill="#00e5ff">99%</text>
-    <rect x="0" y="15" width="116" height="6" rx="3" fill="rgba(160, 196, 232, 0.14)"/>
-    <rect x="0" y="15" width="114" height="6" rx="3" fill="url(#ringGrad)"/>
+  <g transform="translate(22, 101)">
+    <rect x="0" y="-14" width="318" height="25" rx="6" fill="#131a26" stroke="#233044" stroke-width="1"/>
+    <circle cx="13" cy="-1.5" r="3.5" fill="#a855f7"/>
+    <text x="25" y="3" class="row-lbl">Pull Requests (All Repos)</text>
+    <text x="306" y="3" text-anchor="end" class="val-tag" fill="#a855f7">92 (89 merged)</text>
+  </g>
+  <g transform="translate(22, 132)">
+    <rect x="0" y="-14" width="318" height="25" rx="6" fill="#131a26" stroke="#233044" stroke-width="1"/>
+    <circle cx="13" cy="-1.5" r="3.5" fill="#10b981"/>
+    <text x="25" y="3" class="row-lbl">Issues Tracked</text>
+    <text x="306" y="3" text-anchor="end" class="val-tag" fill="#10b981">28 (19 closed)</text>
+  </g>
+  <g transform="translate(22, 163)">
+    <rect x="0" y="-14" width="318" height="25" rx="6" fill="#131a26" stroke="#233044" stroke-width="1"/>
+    <circle cx="13" cy="-1.5" r="3.5" fill="#38bdf8"/>
+    <text x="25" y="3" class="row-lbl">Reviews &amp; Discussions</text>
+    <text x="306" y="3" text-anchor="end" class="val-tag" fill="#38bdf8">9</text>
+  </g>
+  <g transform="translate(22, 194)">
+    <rect x="0" y="-14" width="318" height="25" rx="6" fill="#131a26" stroke="#233044" stroke-width="1"/>
+    <circle cx="13" cy="-1.5" r="3.5" fill="#f59e0b"/>
+    <text x="25" y="3" class="row-lbl">Repositories Contributed</text>
+    <text x="306" y="3" text-anchor="end" class="val-tag" fill="#f59e0b">50 (5 orgs)</text>
+  </g>
+  <g transform="translate(414, 132)">
+    <circle cx="0" cy="0" r="40.0" fill="none" stroke="#1e293b" stroke-width="6.5"/>
+    <circle cx="0" cy="0" r="40.0" fill="none" stroke="#00e5ff" stroke-width="6.5"
+            stroke-linecap="round" stroke-dasharray="251.33" stroke-dashoffset="12.57" transform="rotate(-90)"/>
+    <text x="0" y="6" text-anchor="middle" style="font: 800 22px -apple-system, sans-serif; fill: #fff;">S+</text>
   </g>
 </svg>

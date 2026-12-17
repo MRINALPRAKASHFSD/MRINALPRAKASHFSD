@@ -1,169 +1,61 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="960" height="1969" class="large">
     <defs>
         <style>
-/* === Cyber-Neon Dark Theme Override === */
-svg {
-  background: #0d1117 !important;
-  border-radius: 16px !important;
+</style>
+    </defs>
+    <style>@keyframes animation-gauge{0%{stroke-dasharray:0 329}}@keyframes animation-rainbow{0%,to{color:#7f00ff;fill:#7f00ff}14%{color:#a933ff;fill:#a933ff}29%{color:#007fff;fill:#007fff}43%{color:#00ff7f;fill:#00ff7f}57%{color:#ff0;fill:#ff0}71%{color:#ff7f00;fill:#ff7f00}86%{color:red;fill:red}}svg{font-family:-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif,Apple Color Emoji,Segoe UI Emoji;font-size:14px;color:#777}svg.large .largeable{width:474px}svg.large .largeable&gt;.row{width:100%}svg.large .column.largeable,svg.large .largeable-inline-flex,svg.large .row.largeable{display:inline-flex}svg.large .largeable-flex-wrap{display:flex;flex-wrap:wrap}svg.large .largeable-width-half{width:50%}h1,h2,h3{margin:8px 0 2px;padding:0;color:#0366d6}h1{font-size:20px;font-weight:700}h2,h3{font-weight:400}h1 svg,h2 svg,h3 svg{fill:currentColor}h2{font-size:16px}h3{font-size:14px}section&gt;.field{margin-left:5px;margin-right:5px}.field{display:flex;align-items:center;margin-bottom:2px;white-space:nowrap}.field svg{margin:0 8px;fill:#959da5;flex-shrink:0}.row{display:flex;flex-wrap:wrap}.row section{flex:1 1 0}.column{display:flex;flex-direction:column;align-items:center}.no-wrap{white-space:nowrap}#metrics-end,.fill-width{width:100%}.no-margin-top{margin-top:0}.avatar{border-radius:50%;margin:0 6px}.organization.avatar{border-radius:15%}.organization.name{white-space:nowrap}.organization.contributions{margin:0 8px;flex-wrap:wrap}.contribution.organization{display:flex;border:1px solid #959da5;border-radius:6px;padding:2px 6px 2px 0;margin:2px;font-size:12px;background-color:#959da520}.contribution.organization.s{color:#eb355e;background-color:#eb355e26;border-color:#eb355e}.contribution.organization.a{color:#d79533;background-color:#e7bd6926;border-color:#e7bd69}.contribution.organization.b{color:#9d8fff;background-color:#9e91ff26;border-color:#9e91ff}.contribution.organization.c{color:#58a6ff;background-color:#58a6ff26;border-color:#58a6ff}.contribution.organization .avatar{margin:0 4px}.calendar.field{margin:4px 0 4px 7px}.calendar .day{outline:1px solid rgba(27,31,35,.04);outline-offset:-1px}svg.bar{margin:4px 0}.field.language{margin:0 8px;flex-grow:0}.followup.legend{font-size:12px;flex-wrap:wrap}.followup.legend .field{width:46%;justify-content:flex-start;margin-left:8px}.followup.legend svg{margin:0 3px;width:14px;height:14px}.followup.legend svg:first-child{margin-left:0}.followup.legend svg:last-child{margin-right:0}.followup-title{white-space:initial}footer{margin-top:8px;font-size:10px;font-style:italic;color:#666;text-align:right;justify-content:flex-end;padding:0 4px}.audit svg{margin:0}.topics{display:flex;flex-wrap:wrap}.topics img{border-radius:5px;margin:4px}.repository,footer{display:flex;flex-direction:column}.repository{width:100%;margin:6px 0}.repository .name{display:flex;align-items:center;justify-content:space-between;width:440px}.repository .name span:first-child{color:#58a6ff}.repository .name span:last-child{color:#666;font-size:10px}.repository .description{display:block;width:440px;white-space:normal}.repository .description,.repository .infos{color:#666;margin-left:38px;font-size:13px}.repository .infos&gt;div{display:flex;align-items:center;margin-right:16px}.repository .infos svg{margin:0 4px 0 0}.activity{margin-bottom:12px}.activity .field{width:100%;overflow:hidden;text-overflow:ellipsis;max-width:450px;white-space:nowrap;margin-bottom:0}.activity .field .content{flex-grow:1;text-overflow:ellipsis;overflow:hidden}.activity .issue{display:inline;color:#58a6ff}.activity .code,code,span.code{background-color:#7777771f;border-radius:6px;color:#777;padding:1px 5px;font-size:80%;font-family:SFMono-Regular,Consolas,Liberation Mono,Menlo,monospace}.activity .code,span.code{margin:0 4px -3px}svg.large .activity .field{max-width:900px}svg.calendar{margin-left:13px;margin-top:4px}.added{color:#3fb950}.deleted{color:#da3633}.people{padding:0 10px}.people .avatar{margin:0 2px}.introduction{white-space:normal;margin:0 13px 2px}code{display:inline-block}.blue{color:#58a6ff}:root{--color-calendar-graph-day-bg:#ebedf0;--color-calendar-graph-day-border:rgba(27,31,35,0.06);--color-calendar-graph-day-L1-bg:#9be9a8;--color-calendar-graph-day-L2-bg:#40c463;--color-calendar-graph-day-L3-bg:#30a14e;--color-calendar-graph-day-L4-bg:#216e39;--color-calendar-halloween-graph-day-L1-bg:#ffee4a;--color-calendar-halloween-graph-day-L2-bg:#ffc501;--color-calendar-halloween-graph-day-L3-bg:#fe9600;--color-calendar-halloween-graph-day-L4-bg:#03001c;--color-calendar-winter-graph-day-L1-bg:#0a3069;--color-calendar-winter-graph-day-L2-bg:#0969da;--color-calendar-winter-graph-day-L3-bg:#54aeff;--color-calendar-winter-graph-day-L4-bg:#b6e3ff;--color-calendar-graph-day-L4-border:rgba(27,31,35,0.06);--color-calendar-graph-day-L3-border:rgba(27,31,35,0.06);--color-calendar-graph-day-L2-border:rgba(27,31,35,0.06);--color-calendar-graph-day-L1-border:rgba(27,31,35,0.06)}</style>
+    <style>
+/* === Safe Root-Only Dark Theme Override === */
+svg.large {
+  background-color: #0d1117 !important;
+  border-radius: 14px !important;
   color: #c9d1d9 !important;
-  font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif !important;
 }
 .items-wrapper {
-  background: radial-gradient(circle at 12% 8%, rgba(0, 229, 255, 0.08), transparent 42%),
-              radial-gradient(circle at 88% 92%, rgba(23, 85, 167, 0.14), transparent 48%),
-              #0d1117 !important;
-  border: 1.5px solid rgba(0, 229, 255, 0.28) !important;
-  border-radius: 16px !important;
-  box-sizing: border-box !important;
-  padding: 18px 20px 14px 20px !important;
+  background-color: #0d1117 !important;
+  border-radius: 14px !important;
 }
 h1, h2 {
-  color: #00e5ff !important;
+  color: #38bdf8 !important;
   font-weight: 700 !important;
-  letter-spacing: 0.3px !important;
 }
 h3 {
-  color: #a0c4e8 !important;
+  color: #94a3b8 !important;
   font-weight: 600 !important;
 }
-h1 svg, h2 svg, h3 svg {
-  fill: #00e5ff !important;
-  filter: drop-shadow(0 0 4px rgba(0, 229, 255, 0.45));
+h1 > svg, h2 > svg, h3 > svg {
+  fill: #38bdf8 !important;
 }
 .field {
-  color: #e6edf3 !important;
+  color: #e2e8f0 !important;
 }
-.field svg {
-  fill: #38bdf8 !important;
+.field > svg {
+  fill: #64748b !important;
 }
 small, footer, .repository .description, .repository .infos, .project .description {
   color: #8b949e !important;
 }
 .introduction {
-  color: #c9d1d9 !important;
-  background: rgba(23, 85, 167, 0.14) !important;
-  border-left: 3px solid #00e5ff !important;
-  border-radius: 6px !important;
-  padding: 8px 12px !important;
-  margin: 4px 8px 6px 8px !important;
-  line-height: 1.45 !important;
-}
-.repository {
-  background: rgba(23, 85, 167, 0.10) !important;
-  border: 1px solid rgba(0, 229, 255, 0.16) !important;
-  border-radius: 10px !important;
-  padding: 8px 10px !important;
-  box-sizing: border-box !important;
+  color: #cbd5e1 !important;
 }
 .repository .name span:first-child {
-  color: #00e5ff !important;
-  font-weight: 600 !important;
+  color: #38bdf8 !important;
 }
 .contribution.organization {
-  background-color: rgba(0, 229, 255, 0.10) !important;
-  border-color: rgba(0, 229, 255, 0.40) !important;
-  color: #e6edf3 !important;
+  background-color: rgba(56, 189, 248, 0.10) !important;
+  border-color: rgba(56, 189, 248, 0.35) !important;
+  color: #e2e8f0 !important;
 }
-.avatar {
-  box-shadow: 0 0 0 1.5px rgba(0, 229, 255, 0.45) !important;
-}
-.added {
-  color: #00f5a0 !important;
-  font-weight: 600 !important;
-}
-.deleted {
-  color: #ff6b81 !important;
-  font-weight: 600 !important;
-}
+.added { color: #10b981 !important; font-weight: 600 !important; }
+.deleted { color: #f43f5e !important; font-weight: 600 !important; }
 code, span.code {
-  background-color: rgba(0, 229, 255, 0.12) !important;
-  color: #00e5ff !important;
-  border: 1px solid rgba(0, 229, 255, 0.22) !important;
+  background-color: rgba(148, 163, 184, 0.14) !important;
+  color: #38bdf8 !important;
 }
 footer {
-  border-top: 1px solid rgba(0, 229, 255, 0.14) !important;
-  padding-top: 8px !important;
-  margin-top: 12px !important;
-  color: #7d96b0 !important;
-}
-:root {
-  --color-calendar-graph-day-bg: #161b22 !important;
-  --color-calendar-graph-day-border: rgba(0, 229, 255, 0.08) !important;
-  --color-calendar-graph-day-L1-bg: #123e6b !important;
-  --color-calendar-graph-day-L2-bg: #1755a7 !important;
-  --color-calendar-graph-day-L3-bg: #00a8e8 !important;
-  --color-calendar-graph-day-L4-bg: #00e5ff !important;
+  color: #64748b !important;
 }
 </style>
-    </defs>
-    <style>@keyframes animation-gauge{0%{stroke-dasharray:0 329}}@keyframes animation-rainbow{0%,to{color:#7f00ff;fill:#7f00ff}14%{color:#a933ff;fill:#a933ff}29%{color:#007fff;fill:#007fff}43%{color:#00ff7f;fill:#00ff7f}57%{color:#ff0;fill:#ff0}71%{color:#ff7f00;fill:#ff7f00}86%{color:red;fill:red}}svg{font-family:-apple-system,BlinkMacSystemFont,Segoe UI,Helvetica,Arial,sans-serif,Apple Color Emoji,Segoe UI Emoji;font-size:14px;color:#777}svg.large .largeable{width:474px}svg.large .largeable&gt;.row{width:100%}svg.large .column.largeable,svg.large .largeable-inline-flex,svg.large .row.largeable{display:inline-flex}svg.large .largeable-flex-wrap{display:flex;flex-wrap:wrap}svg.large .largeable-width-half{width:50%}h1,h2,h3{margin:8px 0 2px;padding:0;color:#0366d6}h1{font-size:20px;font-weight:700}h2,h3{font-weight:400}h1 svg,h2 svg,h3 svg{fill:currentColor}h2{font-size:16px}h3{font-size:14px}section&gt;.field{margin-left:5px;margin-right:5px}.field{display:flex;align-items:center;margin-bottom:2px;white-space:nowrap}.field svg{margin:0 8px;fill:#959da5;flex-shrink:0}.row{display:flex;flex-wrap:wrap}.row section{flex:1 1 0}.column{display:flex;flex-direction:column;align-items:center}.no-wrap{white-space:nowrap}#metrics-end,.fill-width{width:100%}.no-margin-top{margin-top:0}.avatar{border-radius:50%;margin:0 6px}.organization.avatar{border-radius:15%}.organization.name{white-space:nowrap}.organization.contributions{margin:0 8px;flex-wrap:wrap}.contribution.organization{display:flex;border:1px solid #959da5;border-radius:6px;padding:2px 6px 2px 0;margin:2px;font-size:12px;background-color:#959da520}.contribution.organization.s{color:#eb355e;background-color:#eb355e26;border-color:#eb355e}.contribution.organization.a{color:#d79533;background-color:#e7bd6926;border-color:#e7bd69}.contribution.organization.b{color:#9d8fff;background-color:#9e91ff26;border-color:#9e91ff}.contribution.organization.c{color:#58a6ff;background-color:#58a6ff26;border-color:#58a6ff}.contribution.organization .avatar{margin:0 4px}.calendar.field{margin:4px 0 4px 7px}.calendar .day{outline:1px solid rgba(27,31,35,.04);outline-offset:-1px}svg.bar{margin:4px 0}.field.language{margin:0 8px;flex-grow:0}.followup.legend{font-size:12px;flex-wrap:wrap}.followup.legend .field{width:46%;justify-content:flex-start;margin-left:8px}.followup.legend svg{margin:0 3px;width:14px;height:14px}.followup.legend svg:first-child{margin-left:0}.followup.legend svg:last-child{margin-right:0}.followup-title{white-space:initial}footer{margin-top:8px;font-size:10px;font-style:italic;color:#666;text-align:right;justify-content:flex-end;padding:0 4px}.audit svg{margin:0}.topics{display:flex;flex-wrap:wrap}.topics img{border-radius:5px;margin:4px}.repository,footer{display:flex;flex-direction:column}.repository{width:100%;margin:6px 0}.repository .name{display:flex;align-items:center;justify-content:space-between;width:440px}.repository .name span:first-child{color:#58a6ff}.repository .name span:last-child{color:#666;font-size:10px}.repository .description{display:block;width:440px;white-space:normal}.repository .description,.repository .infos{color:#666;margin-left:38px;font-size:13px}.repository .infos&gt;div{display:flex;align-items:center;margin-right:16px}.repository .infos svg{margin:0 4px 0 0}.activity{margin-bottom:12px}.activity .field{width:100%;overflow:hidden;text-overflow:ellipsis;max-width:450px;white-space:nowrap;margin-bottom:0}.activity .field .content{flex-grow:1;text-overflow:ellipsis;overflow:hidden}.activity .issue{display:inline;color:#58a6ff}.activity .code,code,span.code{background-color:#7777771f;border-radius:6px;color:#777;padding:1px 5px;font-size:80%;font-family:SFMono-Regular,Consolas,Liberation Mono,Menlo,monospace}.activity .code,span.code{margin:0 4px -3px}svg.large .activity .field{max-width:900px}svg.calendar{margin-left:13px;margin-top:4px}.added{color:#3fb950}.deleted{color:#da3633}.people{padding:0 10px}.people .avatar{margin:0 2px}.introduction{white-space:normal;margin:0 13px 2px}code{display:inline-block}.blue{color:#58a6ff}:root{--color-calendar-graph-day-bg:#ebedf0;--color-calendar-graph-day-border:rgba(27,31,35,0.06);--color-calendar-graph-day-L1-bg:#9be9a8;--color-calendar-graph-day-L2-bg:#40c463;--color-calendar-graph-day-L3-bg:#30a14e;--color-calendar-graph-day-L4-bg:#216e39;--color-calendar-halloween-graph-day-L1-bg:#ffee4a;--color-calendar-halloween-graph-day-L2-bg:#ffc501;--color-calendar-halloween-graph-day-L3-bg:#fe9600;--color-calendar-halloween-graph-day-L4-bg:#03001c;--color-calendar-winter-graph-day-L1-bg:#0a3069;--color-calendar-winter-graph-day-L2-bg:#0969da;--color-calendar-winter-graph-day-L3-bg:#54aeff;--color-calendar-winter-graph-day-L4-bg:#b6e3ff;--color-calendar-graph-day-L4-border:rgba(27,31,35,0.06);--color-calendar-graph-day-L3-border:rgba(27,31,35,0.06);--color-calendar-graph-day-L2-border:rgba(27,31,35,0.06);--color-calendar-graph-day-L1-border:rgba(27,31,35,0.06)}</style>
-    <style>svg {
- background: #0d1117 !important;
- border-radius: 16px !important;
- color: #c9d1d9 !important;
-}
-.items-wrapper {
- background: radial-gradient(circle at 12% 8%, rgba(0, 229, 255, 0.08), transparent 42%),
- radial-gradient(circle at 88% 92%, rgba(23, 85, 167, 0.14), transparent 48%),
- #0d1117 !important;
- border: 1.5px solid rgba(0, 229, 255, 0.28) !important;
- border-radius: 16px !important;
- box-sizing: border-box !important;
- padding: 18px 20px 14px 20px !important;
-}
-h1, h2 {
- color: #00e5ff !important;
- font-weight: 700 !important;
-}
-h3 {
- color: #a0c4e8 !important;
- font-weight: 600 !important;
-}
-h1 svg, h2 svg, h3 svg {
- fill: #00e5ff !important;
-}
-.field {
- color: #e6edf3 !important;
-}
-.field svg {
- fill: #38bdf8 !important;
-}
-small, footer, .repository .description, .repository .infos {
- color: #8b949e !important;
-}
-.introduction {
- color: #c9d1d9 !important;
- background: rgba(23, 85, 167, 0.14) !important;
- border-left: 3px solid #00e5ff !important;
- border-radius: 6px !important;
- padding: 8px 12px !important;
-}
-.repository {
- background: rgba(23, 85, 167, 0.10) !important;
- border: 1px solid rgba(0, 229, 255, 0.16) !important;
- border-radius: 10px !important;
- padding: 8px 10px !important;
- box-sizing: border-box !important;
-}
-.repository .name span:first-child {
- color: #00e5ff !important;
- font-weight: 600 !important;
-}
-.contribution.organization {
- background-color: rgba(0, 229, 255, 0.10) !important;
- border-color: rgba(0, 229, 255, 0.40) !important;
- color: #e6edf3 !important;
-}
-.added { color: #00f5a0 !important; font-weight: 600 !important; }
-.deleted { color: #ff6b81 !important; font-weight: 600 !important; }
-:root {
- --color-calendar-graph-day-bg: #161b22 !important;
- --color-calendar-graph-day-border: rgba(0, 229, 255, 0.08) !important;
- --color-calendar-graph-day-L1-bg: #123e6b !important;
- --color-calendar-graph-day-L2-bg: #1755a7 !important;
- --color-calendar-graph-day-L3-bg: #00a8e8 !important;
- --color-calendar-graph-day-L4-bg: #00e5ff !important;
-}</style>
     <foreignObject x="0" y="0" width="100%" height="100%">
         <div xmlns="http://www.w3.org/1999/xhtml" xmlns:xlink="http://www.w3.org/1999/xlink" class="items-wrapper">
             <section>
@@ -242,32 +134,32 @@ small, footer, .repository .description, .repository .infos {
                             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
                                 <path fill-rule="evenodd" d="M10.5 7.75a2.5 2.5 0 11-5 0 2.5 2.5 0 015 0zm1.43.75a4.002 4.002 0 01-7.86 0H.75a.75.75 0 110-1.5h3.32a4.001 4.001 0 017.86 0h3.32a.75.75 0 110 1.5h-3.32z"/>
                             </svg>
-                            2928 Commits
+                            2,928 Lifetime Commits
                         </div>
                         <div class="field">
                             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
                                 <path fill-rule="evenodd" d="M2.5 1.75a.25.25 0 01.25-.25h8.5a.25.25 0 01.25.25v7.736a.75.75 0 101.5 0V1.75A1.75 1.75 0 0011.25 0h-8.5A1.75 1.75 0 001 1.75v11.5c0 .966.784 1.75 1.75 1.75h3.17a.75.75 0 000-1.5H2.75a.25.25 0 01-.25-.25V1.75zM4.75 4a.75.75 0 000 1.5h4.5a.75.75 0 000-1.5h-4.5zM4 7.75A.75.75 0 014.75 7h2a.75.75 0 010 1.5h-2A.75.75 0 014 7.75zm11.774 3.537a.75.75 0 00-1.048-1.074L10.7 14.145 9.281 12.72a.75.75 0 00-1.062 1.058l1.943 1.95a.75.75 0 001.055.008l4.557-4.45z"/>
                             </svg>
-                            1 Pull request reviewed
+                            1 Pull requests reviewed
                         </div>
                         <div class="field">
                             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
                                 <path fill-rule="evenodd" d="M7.177 3.073L9.573.677A.25.25 0 0110 .854v4.792a.25.25 0 01-.427.177L7.177 3.427a.25.25 0 010-.354zM3.75 2.5a.75.75 0 100 1.5.75.75 0 000-1.5zm-2.25.75a2.25 2.25 0 113 2.122v5.256a2.251 2.251 0 11-1.5 0V5.372A2.25 2.25 0 011.5 3.25zM11 2.5h-1V4h1a1 1 0 011 1v5.628a2.251 2.251 0 101.5 0V5A2.5 2.5 0 0011 2.5zm1 10.25a.75.75 0 111.5 0 .75.75 0 01-1.5 0zM3.75 12a.75.75 0 100 1.5.75.75 0 000-1.5z"/>
                             </svg>
-                            91 Pull requests opened
+                            92 Pull requests (89 merged)
                         </div>
                         <div class="field">
                             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
                                 <path d="M8 9.5a1.5 1.5 0 100-3 1.5 1.5 0 000 3z"/>
                                 <path fill-rule="evenodd" d="M8 0a8 8 0 100 16A8 8 0 008 0zM1.5 8a6.5 6.5 0 1113 0 6.5 6.5 0 01-13 0z"/>
                             </svg>
-                            28 Issues opened
+                            28 Issues (19 resolved)
                         </div>
                         <div class="field">
                             <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
                                 <path fill-rule="evenodd" d="M2.75 2.5a.25.25 0 00-.25.25v7.5c0 .138.112.25.25.25h2a.75.75 0 01.75.75v2.19l2.72-2.72a.75.75 0 01.53-.22h4.5a.25.25 0 00.25-.25v-7.5a.25.25 0 00-.25-.25H2.75zM1 2.75C1 1.784 1.784 1 2.75 1h10.5c.966 0 1.75.784 1.75 1.75v7.5A1.75 1.75 0 0113.25 12H9.06l-2.573 2.573A1.457 1.457 0 014 13.543V12H2.75A1.75 1.75 0 011 10.25v-7.5z"/>
                             </svg>
-                            8 issue comments
+                            8 Issue &amp; PR comments
                         </div>
                     </section>
                     <section>
@@ -674,34 +566,8 @@ small, footer, .repository .description, .repository .infos {
                     19 Languages
                 </h2>
             </section>
-            <section class="column">
-                <h3 class="field">Most used languages</h3>
-                <small>No push activity found</small>
-                <div class="row fill-width">
-                    <section>
-                    </section>
-                    <section>
-                    </section>
-                    <section>
-                    </section>
-                    <section>
-                    </section>
-                </div>
-            </section>
-            <section class="column">
-                <h3 class="field">Recently used languages</h3>
-                <small>No recent push activity found</small>
-                <div class="row fill-width">
-                    <section>
-                    </section>
-                    <section>
-                    </section>
-                    <section>
-                    </section>
-                    <section>
-                    </section>
-                </div>
-            </section>
+            
+            
             <section>
                 <h2 class="field">
                     <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
@@ -716,20 +582,7 @@ small, footer, .repository .description, .repository .infos {
                     </div>
                 </div>
             </section>
-            <section>
-                <h2 class="field">
-                    <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">
-                        <path fill-rule="evenodd" d="M14.184 1.143a1.75 1.75 0 00-2.502-.57L.912 7.916a1.75 1.75 0 00-.53 2.32l.447.775a1.75 1.75 0 002.275.702l11.745-5.656a1.75 1.75 0 00.757-2.451l-1.422-2.464zm-1.657.669a.25.25 0 01.358.081l1.422 2.464a.25.25 0 01-.108.35l-2.016.97-1.505-2.605 1.85-1.26zM9.436 3.92l1.391 2.41-5.42 2.61-.942-1.63 4.97-3.39zM3.222 8.157l-1.466 1a.25.25 0 00-.075.33l.447.775a.25.25 0 00.325.1l1.598-.769-.83-1.436zm6.253 2.306a.75.75 0 00-.944-.252l-1.809.87a.75.75 0 00-.293.253L4.38 14.326a.75.75 0 101.238.848l1.881-2.75v2.826a.75.75 0 001.5 0v-2.826l1.881 2.75a.75.75 0 001.238-.848l-2.644-3.863z"/>
-                    </svg>
-                    Mastered technologies and topics
-                </h2>
-                <div class="row">
-                    <section>
-                        <div class="topics fill-width">
-                        </div>
-                    </section>
-                </div>
-            </section>
+            
             <section>
                 <h2 class="field">
                     <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 16 16" width="16" height="16">

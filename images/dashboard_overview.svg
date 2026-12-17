@@ -1,0 +1,161 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 316" width="860" height="316">
+  <defs>
+    <linearGradient id="ovBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b0f17"/>
+      <stop offset="100%" stop-color="#0e1420"/>
+    </linearGradient>
+    <linearGradient id="ovRing" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#00e5ff"/>
+      <stop offset="100%" stop-color="#a855f7"/>
+    </linearGradient>
+    <clipPath id="prBarClip"><rect x="0" y="0" width="365" height="9" rx="4.5"/></clipPath>
+    <clipPath id="issBarClip"><rect x="0" y="0" width="365" height="9" rx="4.5"/></clipPath>
+  </defs>
+  <style>
+    
+    .sec-hdr { font: 700 12.5px -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif; fill: #f1f5f9; letter-spacing: 0.8px; }
+    .sub-hdr { font: 600 11px -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif; fill: #94a3b8; letter-spacing: 0.6px; }
+    .pill-live { font: 600 10px 'SFMono-Regular', Consolas, Menlo, monospace; fill: #34d399; letter-spacing: 0.4px; }
+    .kpi-lbl { font: 700 10.5px -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif; fill: #94a3b8; letter-spacing: 0.7px; }
+    .kpi-val { font: 800 27px -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif; fill: #ffffff; }
+    .kpi-sub { font: 600 10.5px -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif; fill: #cbd5e1; }
+    .row-lbl { font: 600 12px -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif; fill: #e2e8f0; }
+    .row-meta { font: 500 10.5px 'SFMono-Regular', Consolas, Menlo, monospace; fill: #94a3b8; }
+    .axis-lbl { font: 500 10px 'SFMono-Regular', Consolas, Menlo, monospace; fill: #64748b; }
+    .val-tag { font: 700 10px 'SFMono-Regular', Consolas, Menlo, monospace; fill: #e2e8f0; }
+    .bento { fill: #131a26; stroke: #233044; stroke-width: 1; }
+
+    .rank-big { font: 800 22px -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif; fill: #ffffff; }
+    .rank-sm { font: 700 8.5px 'SFMono-Regular', Consolas, monospace; fill: #94a3b8; letter-spacing: 0.9px; }
+    .m-cap { font: 600 9.5px -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif; fill: #94a3b8; letter-spacing: 0.5px; }
+    .m-num { font: 700 15px 'SFMono-Regular', Consolas, Menlo, monospace; }
+  </style>
+
+  <!-- Outer Frame -->
+  <rect x="1" y="1" width="858" height="314" rx="14" fill="url(#ovBg)" stroke="#233044" stroke-width="1.4"/>
+
+  <!-- Header -->
+  <circle cx="30" cy="24" r="4" fill="#00e5ff"/>
+  <text x="42" y="28" class="sec-hdr">LIFETIME ENGINEERING TELEMETRY &amp; IMPACT</text>
+  <g transform="translate(586, 12)">
+    <rect x="0" y="0" width="250" height="23" rx="11.5" fill="rgba(16, 185, 129, 0.10)" stroke="rgba(16, 185, 129, 0.35)" stroke-width="1"/>
+    <circle cx="13" cy="11.5" r="3.2" fill="#34d399"/>
+    <text x="23" y="15" class="pill-live">ALL PUBLIC + PRIVATE + ORG REPOS</text>
+  </g>
+  <line x1="24" y1="45" x2="836" y2="45" stroke="#1e293b" stroke-width="1"/>
+
+  <!-- Row 1: 4 Hero KPI Bento Cards -->
+  
+  <g transform="translate(24, 58)">
+    <clipPath id="kclip0"><rect x="0" y="0" width="194" height="106" rx="10"/></clipPath>
+    <rect x="0" y="0" width="194" height="106" rx="10" class="bento"/>
+    <rect x="0" y="0" width="194" height="3" fill="#00e5ff" clip-path="url(#kclip0)"/>
+    <text x="16" y="25" class="kpi-lbl">LIFETIME COMMITS</text>
+    <g transform="translate(164, 13) scale(0.9)">
+      <path fill="#00e5ff" fill-opacity="0.9" d="M10.5 7.75a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0Zm1.43.75a4.002 4.002 0 0 1-7.86 0H.75a.75.75 0 0 1 0-1.5h3.32a4.002 4.002 0 0 1 7.86 0h3.32a.75.75 0 0 1 0 1.5Z"/>
+    </g>
+    <text x="16" y="62" class="kpi-val">2,928</text>
+    <text x="16" y="88" class="kpi-sub" fill="#00e5ff">All-Time (Public &amp; Private)</text>
+  </g>
+  <g transform="translate(230, 58)">
+    <clipPath id="kclip1"><rect x="0" y="0" width="194" height="106" rx="10"/></clipPath>
+    <rect x="0" y="0" width="194" height="106" rx="10" class="bento"/>
+    <rect x="0" y="0" width="194" height="3" fill="#a855f7" clip-path="url(#kclip1)"/>
+    <text x="16" y="25" class="kpi-lbl">PULL REQUESTS</text>
+    <g transform="translate(164, 13) scale(0.9)">
+      <path fill="#a855f7" fill-opacity="0.9" d="M7.177 3.073L9.573.677A.25.25 0 0 1 10 .854v4.792a.25.25 0 0 1-.427.177L7.177 3.427a.25.25 0 0 1 0-.354zM3.75 2.5a.75.75 0 1 0 0 1.5.75.75 0 0 0 0-1.5zm-2.25.75a2.25 2.25 0 1 1 3 2.122v5.256a2.251 2.251 0 1 1-1.5 0V5.372A2.25 2.25 0 0 1 1.5 3.25zM11 2.5h-1V4h1a1 1 0 0 1 1 1v5.628a2.251 2.251 0 1 0 1.5 0V5A2.5 2.5 0 0 0 11 2.5z"/>
+    </g>
+    <text x="16" y="62" class="kpi-val">92</text>
+    <text x="16" y="88" class="kpi-sub" fill="#a855f7">89 Merged · 99% Merged</text>
+  </g>
+  <g transform="translate(436, 58)">
+    <clipPath id="kclip2"><rect x="0" y="0" width="194" height="106" rx="10"/></clipPath>
+    <rect x="0" y="0" width="194" height="106" rx="10" class="bento"/>
+    <rect x="0" y="0" width="194" height="3" fill="#10b981" clip-path="url(#kclip2)"/>
+    <text x="16" y="25" class="kpi-lbl">ISSUES &amp; REVIEWS</text>
+    <g transform="translate(164, 13) scale(0.9)">
+      <path fill="#10b981" fill-opacity="0.9" d="M8 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3ZM8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Z"/>
+    </g>
+    <text x="16" y="62" class="kpi-val">37</text>
+    <text x="16" y="88" class="kpi-sub" fill="#10b981">28 Issues · 9 Discussions</text>
+  </g>
+  <g transform="translate(642, 58)">
+    <clipPath id="kclip3"><rect x="0" y="0" width="194" height="106" rx="10"/></clipPath>
+    <rect x="0" y="0" width="194" height="106" rx="10" class="bento"/>
+    <rect x="0" y="0" width="194" height="3" fill="#f59e0b" clip-path="url(#kclip3)"/>
+    <text x="16" y="25" class="kpi-lbl">REPOS &amp; CODEBASE</text>
+    <g transform="translate(164, 13) scale(0.9)">
+      <path fill="#f59e0b" fill-opacity="0.9" d="M2 2.5A2.5 2.5 0 0 1 4.5 0h8.75a.75.75 0 0 1 .75.75v12.5a.75.75 0 0 1-.75.75h-2.5a.75.75 0 0 1 0-1.5h1.75v-2h-8a1 1 0 0 0-.714 1.7.75.75 0 1 1-1.072 1.05A2.495 2.495 0 0 1 2 11.5Zm10.5-1h-8a1 1 0 0 0-1 1v6.708A2.486 2.486 0 0 1 4.5 9h8Z"/>
+    </g>
+    <text x="16" y="62" class="kpi-val">50</text>
+    <text x="16" y="88" class="kpi-sub" fill="#f59e0b">28 Priv · 22 Pub · 5 Orgs</text>
+  </g>
+
+  <!-- Row 2 Left: PR & Issue Lifecycle Stacked Bars (w=399) -->
+  <g transform="translate(24, 178)">
+    <rect x="0" y="0" width="399" height="120" rx="10" class="bento"/>
+    <text x="17" y="23" class="kpi-lbl">PULL REQUEST &amp; ISSUE PIPELINE (ALL REPOSITORIES)</text>
+
+    <!-- PR Stacked Bar -->
+    <text x="17" y="45" class="row-lbl">Pull Requests</text>
+    <text x="382" y="45" text-anchor="end" class="row-meta">89 Merged · 1 Open · 2 Closed/Draft</text>
+    <g transform="translate(17, 52)" clip-path="url(#prBarClip)">
+      <rect x="0" y="0" width="365" height="9" fill="#1e293b"/>
+      <rect x="0" y="0" width="353.1" height="9" fill="#a855f7"/>
+      <rect x="353.1" y="0" width="4.0" height="9" fill="#22c55e"/>
+      <rect x="357.1" y="0" width="7.9" height="9" fill="#64748b"/>
+    </g>
+
+    <!-- Issue Stacked Bar -->
+    <text x="17" y="81" class="row-lbl">Issues Tracked</text>
+    <text x="382" y="81" text-anchor="end" class="row-meta">19 Resolved · 9 Open (68%)</text>
+    <g transform="translate(17, 88)" clip-path="url(#issBarClip)">
+      <rect x="0" y="0" width="365" height="9" fill="#1e293b"/>
+      <rect x="0" y="0" width="247.7" height="9" fill="#10b981"/>
+      <rect x="247.7" y="0" width="117.3" height="9" fill="#38bdf8"/>
+    </g>
+
+    <!-- Legend -->
+    <g transform="translate(17, 111)">
+      <circle cx="4" cy="-3.5" r="3.5" fill="#a855f7"/><text x="12" y="0" class="axis-lbl">Merged PRs</text>
+      <circle cx="92" cy="-3.5" r="3.5" fill="#22c55e"/><text x="100" y="0" class="axis-lbl">Active PRs</text>
+      <circle cx="176" cy="-3.5" r="3.5" fill="#10b981"/><text x="184" y="0" class="axis-lbl">Closed Issues</text>
+      <circle cx="274" cy="-3.5" r="3.5" fill="#38bdf8"/><text x="282" y="0" class="axis-lbl">Open Issues</text>
+    </g>
+  </g>
+
+  <!-- Row 2 Right: Consistency, Streaks & Rank Panel (w=399) -->
+  <g transform="translate(437, 178)">
+    <rect x="0" y="0" width="399" height="120" rx="10" class="bento"/>
+
+    <!-- Left Circular Rank Ring -->
+    <g transform="translate(56, 60)">
+      <circle cx="0" cy="0" r="35" fill="none" stroke="#1e293b" stroke-width="6.5"/>
+      <circle cx="0" cy="0" r="35" fill="none" stroke="url(#ovRing)" stroke-width="6.5"
+              stroke-linecap="round" stroke-dasharray="219.91" stroke-dashoffset="11.00"
+              transform="rotate(-90)"/>
+      <text x="0" y="4" text-anchor="middle" class="rank-big">S+</text>
+      <text x="0" y="18" text-anchor="middle" class="rank-sm">RANK</text>
+    </g>
+
+    <line x1="112" y1="16" x2="112" y2="104" stroke="#1e293b" stroke-width="1"/>
+
+    <!-- Spacious 2x2 Streak & Velocity Grid -->
+    <g transform="translate(128, 30)">
+      <text x="0" y="0" class="m-cap">LONGEST STREAK</text>
+      <text x="0" y="21" class="m-num" fill="#00e5ff">264 days</text>
+    </g>
+    <g transform="translate(268, 30)">
+      <text x="0" y="0" class="m-cap">CURRENT STREAK</text>
+      <text x="0" y="21" class="m-num" fill="#34d399">264 days</text>
+    </g>
+    <g transform="translate(128, 78)">
+      <text x="0" y="0" class="m-cap">PEAK SINGLE DAY</text>
+      <text x="0" y="21" class="m-num" fill="#c084fc">121 commits</text>
+    </g>
+    <g transform="translate(268, 78)">
+      <text x="0" y="0" class="m-cap">DAILY VELOCITY</text>
+      <text x="0" y="21" class="m-num" fill="#fbbf24">8.2 / day</text>
+    </g>
+  </g>
+</svg>

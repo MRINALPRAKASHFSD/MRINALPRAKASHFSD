@@ -1,0 +1,144 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 286" width="860" height="286">
+  <defs>
+    <linearGradient id="lgBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b0f17"/>
+      <stop offset="100%" stop-color="#0e1420"/>
+    </linearGradient>
+    <clipPath id="repoSplitClip"><rect x="0" y="7" width="294" height="7" rx="3.5"/></clipPath>
+    <clipPath id="churnClip"><rect x="0" y="7" width="294" height="7" rx="3.5"/></clipPath>
+  </defs>
+  <style>
+    
+    .sec-hdr { font: 700 12.5px -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif; fill: #f1f5f9; letter-spacing: 0.8px; }
+    .sub-hdr { font: 600 11px -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif; fill: #94a3b8; letter-spacing: 0.6px; }
+    .pill-live { font: 600 10px 'SFMono-Regular', Consolas, Menlo, monospace; fill: #34d399; letter-spacing: 0.4px; }
+    .kpi-lbl { font: 700 10.5px -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif; fill: #94a3b8; letter-spacing: 0.7px; }
+    .kpi-val { font: 800 27px -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif; fill: #ffffff; }
+    .kpi-sub { font: 600 10.5px -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif; fill: #cbd5e1; }
+    .row-lbl { font: 600 12px -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif; fill: #e2e8f0; }
+    .row-meta { font: 500 10.5px 'SFMono-Regular', Consolas, Menlo, monospace; fill: #94a3b8; }
+    .axis-lbl { font: 500 10px 'SFMono-Regular', Consolas, Menlo, monospace; fill: #64748b; }
+    .val-tag { font: 700 10px 'SFMono-Regular', Consolas, Menlo, monospace; fill: #e2e8f0; }
+    .bento { fill: #131a26; stroke: #233044; stroke-width: 1; }
+
+    .donut-big { font: 800 22px -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif; fill: #ffffff; }
+    .donut-sub { font: 700 8.5px 'SFMono-Regular', Consolas, monospace; fill: #94a3b8; letter-spacing: 0.8px; }
+  </style>
+
+  <rect x="1" y="1" width="858" height="284" rx="14" fill="url(#lgBg)" stroke="#233044" stroke-width="1.4"/>
+
+  <!-- Left Panel: Multi-Language Donut Chart + Breakdown -->
+  <rect x="20" y="16" width="480" height="254" rx="11" class="bento"/>
+  <circle cx="38" cy="39" r="3.8" fill="#f7df1e"/>
+  <text x="49" y="43" class="sec-hdr">LANGUAGE TELEMETRY (PUBLIC + PRIVATE)</text>
+  <line x1="34" y1="56" x2="484" y2="56" stroke="#1e293b" stroke-width="1"/>
+
+  <circle cx="112" cy="160" r="52.0" fill="none" stroke="#1e293b" stroke-width="15"/>
+  <circle cx="112" cy="160" r="52.0" fill="none" stroke="#f7df1e" stroke-width="15" stroke-dasharray="183.29 326.73" stroke-dashoffset="-0.00" transform="rotate(-90 112 160)"/><circle cx="112" cy="160" r="52.0" fill="none" stroke="#00e5ff" stroke-width="15" stroke-dasharray="76.45 326.73" stroke-dashoffset="-183.29" transform="rotate(-90 112 160)"/><circle cx="112" cy="160" r="52.0" fill="none" stroke="#3b82f6" stroke-width="15" stroke-dasharray="33.65 326.73" stroke-dashoffset="-259.75" transform="rotate(-90 112 160)"/><circle cx="112" cy="160" r="52.0" fill="none" stroke="#a855f7" stroke-width="15" stroke-dasharray="20.58 326.73" stroke-dashoffset="-293.40" transform="rotate(-90 112 160)"/><circle cx="112" cy="160" r="52.0" fill="none" stroke="#f97316" stroke-width="15" stroke-dasharray="9.15 326.73" stroke-dashoffset="-313.98" transform="rotate(-90 112 160)"/><circle cx="112" cy="160" r="52.0" fill="none" stroke="#38bdf8" stroke-width="15" stroke-dasharray="2.61 326.73" stroke-dashoffset="-323.13" transform="rotate(-90 112 160)"/><circle cx="112" cy="160" r="52.0" fill="none" stroke="#60a5fa" stroke-width="15" stroke-dasharray="0.65 326.73" stroke-dashoffset="-325.75" transform="rotate(-90 112 160)"/>
+  <text x="112" y="158" text-anchor="middle" class="donut-big">22</text>
+  <text x="112" y="173" text-anchor="middle" class="donut-sub">LANGUAGES</text>
+
+  
+  <g transform="translate(194, 80.0)">
+    <circle cx="6" cy="-4" r="4.2" fill="#f7df1e"/>
+    <text x="17" y="0" class="row-lbl">JavaScript</text>
+    <rect x="116" y="-7" width="110" height="6" rx="3" fill="#1e293b"/>
+    <rect x="116" y="-7" width="94.9" height="6" rx="3" fill="#f7df1e"/>
+    <text x="284" y="0" text-anchor="end" class="row-meta" fill="#e2e8f0">56.1%</text>
+  </g>
+  <g transform="translate(194, 103.5)">
+    <circle cx="6" cy="-4" r="4.2" fill="#00e5ff"/>
+    <text x="17" y="0" class="row-lbl">TSX</text>
+    <rect x="116" y="-7" width="110" height="6" rx="3" fill="#1e293b"/>
+    <rect x="116" y="-7" width="39.6" height="6" rx="3" fill="#00e5ff"/>
+    <text x="284" y="0" text-anchor="end" class="row-meta" fill="#e2e8f0">23.4%</text>
+  </g>
+  <g transform="translate(194, 127.0)">
+    <circle cx="6" cy="-4" r="4.2" fill="#3b82f6"/>
+    <text x="17" y="0" class="row-lbl">TypeScript</text>
+    <rect x="116" y="-7" width="110" height="6" rx="3" fill="#1e293b"/>
+    <rect x="116" y="-7" width="17.4" height="6" rx="3" fill="#3b82f6"/>
+    <text x="284" y="0" text-anchor="end" class="row-meta" fill="#e2e8f0">10.3%</text>
+  </g>
+  <g transform="translate(194, 150.5)">
+    <circle cx="6" cy="-4" r="4.2" fill="#a855f7"/>
+    <text x="17" y="0" class="row-lbl">CSS</text>
+    <rect x="116" y="-7" width="110" height="6" rx="3" fill="#1e293b"/>
+    <rect x="116" y="-7" width="10.7" height="6" rx="3" fill="#a855f7"/>
+    <text x="284" y="0" text-anchor="end" class="row-meta" fill="#e2e8f0">6.3%</text>
+  </g>
+  <g transform="translate(194, 174.0)">
+    <circle cx="6" cy="-4" r="4.2" fill="#f97316"/>
+    <text x="17" y="0" class="row-lbl">HTML</text>
+    <rect x="116" y="-7" width="110" height="6" rx="3" fill="#1e293b"/>
+    <rect x="116" y="-7" width="4.7" height="6" rx="3" fill="#f97316"/>
+    <text x="284" y="0" text-anchor="end" class="row-meta" fill="#e2e8f0">2.8%</text>
+  </g>
+  <g transform="translate(194, 197.5)">
+    <circle cx="6" cy="-4" r="4.2" fill="#38bdf8"/>
+    <text x="17" y="0" class="row-lbl">PLpgSQL</text>
+    <rect x="116" y="-7" width="110" height="6" rx="3" fill="#1e293b"/>
+    <rect x="116" y="-7" width="4.0" height="6" rx="3" fill="#38bdf8"/>
+    <text x="284" y="0" text-anchor="end" class="row-meta" fill="#e2e8f0">0.8%</text>
+  </g>
+  <g transform="translate(194, 221.0)">
+    <circle cx="6" cy="-4" r="4.2" fill="#60a5fa"/>
+    <text x="17" y="0" class="row-lbl">Python</text>
+    <rect x="116" y="-7" width="110" height="6" rx="3" fill="#1e293b"/>
+    <rect x="116" y="-7" width="4.0" height="6" rx="3" fill="#60a5fa"/>
+    <text x="284" y="0" text-anchor="end" class="row-meta" fill="#e2e8f0">0.2%</text>
+  </g>
+  <g transform="translate(194, 244.5)">
+    <circle cx="6" cy="-4" r="4.2" fill="#34d399"/>
+    <text x="17" y="0" class="row-lbl">Shell</text>
+    <rect x="116" y="-7" width="110" height="6" rx="3" fill="#1e293b"/>
+    <rect x="116" y="-7" width="4.0" height="6" rx="3" fill="#34d399"/>
+    <text x="284" y="0" text-anchor="end" class="row-meta" fill="#e2e8f0">0.1%</text>
+  </g>
+
+  <!-- Right Panel: Activity Mix, Repo Privacy & Code Churn -->
+  <rect x="512" y="16" width="328" height="254" rx="11" class="bento"/>
+  <circle cx="530" cy="39" r="3.8" fill="#10b981"/>
+  <text x="541" y="43" class="sec-hdr">ACTIVITY MIX &amp; CODE IMPACT</text>
+  <line x1="526" y1="56" x2="824" y2="56" stroke="#1e293b" stroke-width="1"/>
+
+  
+  <g transform="translate(530, 80)">
+    <text x="0" y="0" class="row-lbl">Commits (All-Time)</text>
+    <text x="294" y="0" text-anchor="end" class="row-meta" fill="#00e5ff">2,928</text>
+    <rect x="0" y="7" width="294" height="7" rx="3.5" fill="#1e293b"/>
+    <rect x="0" y="7" width="294.0" height="7" rx="3.5" fill="#00e5ff"/>
+  </g>
+  <g transform="translate(530, 118)">
+    <text x="0" y="0" class="row-lbl">Pull Requests</text>
+    <text x="294" y="0" text-anchor="end" class="row-meta" fill="#a855f7">92 (89 merged)</text>
+    <rect x="0" y="7" width="294" height="7" rx="3.5" fill="#1e293b"/>
+    <rect x="0" y="7" width="166.9" height="7" rx="3.5" fill="#a855f7"/>
+  </g>
+  <g transform="translate(530, 156)">
+    <text x="0" y="0" class="row-lbl">Issues &amp; Reviews</text>
+    <text x="294" y="0" text-anchor="end" class="row-meta" fill="#10b981">28 issues · 9 notes</text>
+    <rect x="0" y="7" width="294" height="7" rx="3.5" fill="#1e293b"/>
+    <rect x="0" y="7" width="134.0" height="7" rx="3.5" fill="#10b981"/>
+  </g>
+
+  <!-- Repo Split Bar -->
+  <g transform="translate(530, 194)">
+    <text x="0" y="0" class="row-lbl">Repository Footprint</text>
+    <text x="294" y="0" text-anchor="end" class="row-meta">28 Private · 22 Public</text>
+    <g clip-path="url(#repoSplitClip)">
+      <rect x="0" y="7" width="164.6" height="7" fill="#f59e0b"/>
+      <rect x="164.6" y="7" width="129.4" height="7" fill="#38bdf8"/>
+    </g>
+  </g>
+
+  <!-- Code Additions vs Deletions Bar -->
+  <g transform="translate(530, 232)">
+    <text x="0" y="0" class="row-lbl">Code Churn Volume</text>
+    <text x="294" y="0" text-anchor="end" class="row-meta">+753.0k / -96.7k LOC</text>
+    <g clip-path="url(#churnClip)">
+      <rect x="0" y="7" width="260.5" height="7" fill="#10b981"/>
+      <rect x="260.5" y="7" width="33.5" height="7" fill="#f43f5e"/>
+    </g>
+  </g>
+</svg>
