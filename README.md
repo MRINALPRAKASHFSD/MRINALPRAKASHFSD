@@ -103,16 +103,21 @@ open_to:
 ## 📊 GitHub Analytics
 
 <div align="center">
-  <img src="https://github-readme-stats-anuraghazra1.vercel.app/api?username=MRINALPRAKASHFSD&include_all_commits=true&count_private=true&show_icons=true&hide_border=true&bg_color=0d1117&title_color=00e5ff&text_color=a0c4e8&icon_color=1755a7&ring_color=00e5ff&v=4" height="195" alt="GitHub Stats"/>
-  <img src="https://github-readme-stats-anuraghazra1.vercel.app/api/top-langs/?username=MRINALPRAKASHFSD&layout=compact&langs_count=10&count_private=true&hide_border=true&bg_color=0d1117&title_color=00e5ff&text_color=a0c4e8&v=2" height="195" alt="Top Languages"/>
+  <a href="https://github.com/MRINALPRAKASHFSD">
+    <img src="images/github_stats.svg" height="205" alt="GitHub & Private Repo Stats"/>
+  </a>&nbsp;<a href="https://github.com/MRINALPRAKASHFSD">
+    <img src="images/top_langs.svg" height="205" alt="Top Languages (Public + Private)"/>
+  </a>
 </div>
 
 ---
 
-## 📊 Deep Metrics & Habits
+## 📊 Deep Metrics, PRs & Coding Telemetry
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/MRINALPRAKASHFSD/MRINALPRAKASHFSD/main/metrics.svg?v=2" alt="GitHub Metrics" width="800" />
+  <a href="https://github.com/MRINALPRAKASHFSD">
+    <img src="metrics.svg" alt="GitHub Deep Metrics (Public + Private Repositories)" width="800" />
+  </a>
 </div>
 
 ---

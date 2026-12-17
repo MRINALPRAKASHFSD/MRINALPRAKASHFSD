@@ -4,6 +4,12 @@ on:
   schedule:
     - cron: "0 */12 * * *"
   workflow_dispatch:
+  push:
+    branches:
+      - main
+    paths:
+      - ".github/workflows/metrics.yml"
+      - ".github/scripts/enrich_private_metrics.py"
 
 permissions:
   contents: write
@@ -11,67 +17,168 @@ permissions:
 jobs:
   github-metrics:
     runs-on: ubuntu-latest
+    timeout-minutes: 20
 
     steps:
-      - name: Generate GitHub Metrics
+      - name: Checkout Repository
+        uses: actions/checkout@v4
+
+      - name: Generate GitHub Metrics (Public + Private + Org)
         uses: lowlighter/metrics@latest
-
         with:
+          # NOTE: METRICS_TOKEN should be a Classic PAT with `repo`, `read:org`, `read:user` scopes
+          # so all personal & organization private repositories, PRs, reviews, and issues are included.
           token: ${{ secrets.METRICS_TOKEN }}
-
           user: MRINALPRAKASHFSD
           filename: metrics.svg
+          output_action: none
 
-          # Appearance
+          # Private, Collaborator & Organization Repositories + Commit Authorship
+          repositories_affiliations: owner, collaborator, organization_member
+          commits_authoring: MRINALPRAKASHFSD, prakashmrinal9@gmail.com, MRINALPRAKASHFSD@users.noreply.github.com
+
+          # Appearance & Layout
           template: classic
           base: header, activity, community, repositories, metadata
-
+          base_indepth: yes
           config_timezone: Asia/Kolkata
           config_display: large
           config_animations: yes
+          config_padding: 0, 6%
 
-          # Languages
-          plugin_languages: yes
-          plugin_languages_limit: 10
-          plugin_languages_sections: most-used
-          plugin_languages_indepth: yes
-          plugin_languages_analysis_timeout: 15
-
-          # Calendar
-          plugin_isocalendar: yes
-
-          # Stars
-          plugin_stars: yes
-
-          # Lines of code
-          plugin_lines: yes
-
-          # Repository topics
-          plugin_topics: yes
-          plugin_topics_limit: 20
-          plugin_topics_mode: mastered
-
-          # Coding habits
-          plugin_habits: yes
-          plugin_habits_from: 200
-          plugin_habits_days: 30
-          plugin_habits_charts: yes
-
-          # Achievements
-          plugin_achievements: yes
-          plugin_achievements_threshold: C
-          plugin_achievements_display: compact
-
-          # Notable repositories
-          plugin_notable: yes
-
-          # People
-          plugin_people: yes
-          plugin_people_limit: 12
-
-          # Repository section
-          plugin_repositories: yes
+          # Cyber-Neon Dark Theme Styling
+          extras_css: |
+            svg {
+              background: #0d1117 !important;
+              border-radius: 16px !important;
+              color: #c9d1d9 !important;
+            }
+            .items-wrapper {
+              background: radial-gradient(circle at 12% 8%, rgba(0, 229, 255, 0.08), transparent 42%),
+                          radial-gradient(circle at 88% 92%, rgba(23, 85, 167, 0.14), transparent 48%),
+                          #0d1117 !important;
+              border: 1.5px solid rgba(0, 229, 255, 0.28) !important;
+              border-radius: 16px !important;
+              box-sizing: border-box !important;
+              padding: 18px 20px 14px 20px !important;
+            }
+            h1, h2 {
+              color: #00e5ff !important;
+              font-weight: 700 !important;
+            }
+            h3 {
+              color: #a0c4e8 !important;
+              font-weight: 600 !important;
+            }
+            h1 svg, h2 svg, h3 svg {
+              fill: #00e5ff !important;
+            }
+            .field {
+              color: #e6edf3 !important;
+            }
+            .field svg {
+              fill: #38bdf8 !important;
+            }
+            small, footer, .repository .description, .repository .infos {
+              color: #8b949e !important;
+            }
+            .introduction {
+              color: #c9d1d9 !important;
+              background: rgba(23, 85, 167, 0.14) !important;
+              border-left: 3px solid #00e5ff !important;
+              border-radius: 6px !important;
+              padding: 8px 12px !important;
+            }
+            .repository {
+              background: rgba(23, 85, 167, 0.10) !important;
+              border: 1px solid rgba(0, 229, 255, 0.16) !important;
+              border-radius: 10px !important;
+              padding: 8px 10px !important;
+              box-sizing: border-box !important;
+            }
+            .repository .name span:first-child {
+              color: #00e5ff !important;
+              font-weight: 600 !important;
+            }
+            .contribution.organization {
+              background-color: rgba(0, 229, 255, 0.10) !important;
+              border-color: rgba(0, 229, 255, 0.40) !important;
+              color: #e6edf3 !important;
+            }
+            .added { color: #00f5a0 !important; font-weight: 600 !important; }
+            .deleted { color: #ff6b81 !important; font-weight: 600 !important; }
+            :root {
+              --color-calendar-graph-day-bg: #161b22 !important;
+              --color-calendar-graph-day-border: rgba(0, 229, 255, 0.08) !important;
+              --color-calendar-graph-day-L1-bg: #123e6b !important;
+              --color-calendar-graph-day-L2-bg: #1755a7 !important;
+              --color-calendar-graph-day-L3-bg: #00a8e8 !important;
+              --color-calendar-graph-day-L4-bg: #00e5ff !important;
+            }
 
           # Introduction
           plugin_introduction: yes
           plugin_introduction_title: yes
+
+          # Issues & Pull Requests Follow-up (All Public + Private Repos & Created Items)
+          plugin_followup: yes
+          plugin_followup_indepth: yes
+          plugin_followup_sections: repositories, user
+          plugin_followup_archived: yes
+
+          # Languages (In-depth across Public + Private + Org)
+          plugin_languages: yes
+          plugin_languages_limit: 10
+          plugin_languages_sections: most-used, recently-used
+          plugin_languages_details: bytes-size, percentage
+          plugin_languages_indepth: yes
+          plugin_languages_analysis_timeout: 15
+
+          # Full-Year 3D Isometric Calendar
+          plugin_isocalendar: yes
+          plugin_isocalendar_duration: full-year
+
+          # Lines of Code Added & Removed
+          plugin_lines: yes
+          plugin_lines_sections: base, history
+
+          # Notable Contributions (In-depth)
+          plugin_notable: yes
+          plugin_notable_indepth: yes
+
+          # Mastered Technologies & Topics
+          plugin_topics: yes
+          plugin_topics_limit: 20
+          plugin_topics_mode: mastered
+
+          # Recently Starred Repositories
+          plugin_stars: yes
+          plugin_stars_limit: 4
+
+          # Community Network
+          plugin_people: yes
+          plugin_people_limit: 14
+
+      - name: Enrich Private PR/Issue Counts & Generate Cyber-Neon Stats SVGs
+        env:
+          METRICS_TOKEN: ${{ secrets.METRICS_TOKEN }}
+          GITHUB_USER: MRINALPRAKASHFSD
+        run: |
+          if [ -f /metrics_renders/metrics.svg ]; then
+            sudo cp /metrics_renders/metrics.svg ./metrics.svg
+            sudo chown "$(whoami)" ./metrics.svg
+          fi
+          python3 .github/scripts/enrich_private_metrics.py
+
+      - name: Commit and Push Updated Metrics & Analytics Cards
+        run: |
+          git config --local user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git config --local user.name "github-actions[bot]"
+          git add metrics.svg images/github_stats.svg images/top_langs.svg
+          if git diff --staged --quiet; then
+            echo "No metric changes to commit."
+          else
+            git commit -m "chore(metrics): update private + public PRs, issues, languages & deep metrics"
+            git pull --rebase origin "${GITHUB_REF_NAME:-main}" || true
+            git push
+          fi

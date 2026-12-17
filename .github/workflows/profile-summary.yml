@@ -15,6 +15,7 @@ jobs:
     steps:
       - uses: vn7n24fzkq/github-profile-summary-cards@release
         env:
-          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+          GITHUB_TOKEN: ${{ secrets.METRICS_TOKEN || secrets.GITHUB_TOKEN }}
         with:
           USERNAME: MRINALPRAKASHFSD
+          THEME: github_dark
