@@ -1,0 +1,79 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 312" width="860" height="312">
+  <defs>
+    <linearGradient id="rhBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b0f17"/>
+      <stop offset="100%" stop-color="#0e1420"/>
+    </linearGradient>
+    <linearGradient id="radarFill" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#00e5ff" stop-opacity="0.32"/>
+      <stop offset="100%" stop-color="#a855f7" stop-opacity="0.32"/>
+    </linearGradient>
+    <linearGradient id="hrCyan" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#38bdf8"/>
+      <stop offset="100%" stop-color="#1d4ed8"/>
+    </linearGradient>
+    <linearGradient id="hrPeak" x1="0%" y1="0%" x2="0%" y2="100%">
+      <stop offset="0%" stop-color="#00e5ff"/>
+      <stop offset="100%" stop-color="#a855f7"/>
+    </linearGradient>
+  </defs>
+  <style>
+    
+    .sec-hdr { font: 700 12.5px -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif; fill: #f1f5f9; letter-spacing: 0.8px; }
+    .sub-hdr { font: 600 11px -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif; fill: #94a3b8; letter-spacing: 0.6px; }
+    .pill-live { font: 600 10px 'SFMono-Regular', Consolas, Menlo, monospace; fill: #34d399; letter-spacing: 0.4px; }
+    .kpi-lbl { font: 700 10.5px -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif; fill: #94a3b8; letter-spacing: 0.7px; }
+    .kpi-val { font: 800 27px -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif; fill: #ffffff; }
+    .kpi-sub { font: 600 10.5px -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif; fill: #cbd5e1; }
+    .row-lbl { font: 600 12px -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif; fill: #e2e8f0; }
+    .row-meta { font: 500 10.5px 'SFMono-Regular', Consolas, Menlo, monospace; fill: #94a3b8; }
+    .axis-lbl { font: 500 10px 'SFMono-Regular', Consolas, Menlo, monospace; fill: #64748b; }
+    .val-tag { font: 700 10px 'SFMono-Regular', Consolas, Menlo, monospace; fill: #e2e8f0; }
+    .bento { fill: #131a26; stroke: #233044; stroke-width: 1; }
+
+    .radar-lbl { font: 600 10.5px -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif; fill: #cbd5e1; }
+  </style>
+
+  <rect x="1" y="1" width="858" height="310" rx="14" fill="url(#rhBg)" stroke="#233044" stroke-width="1.4"/>
+
+  <!-- Left Panel: 6-Axis Engineering Competency Radar -->
+  <rect x="20" y="16" width="404" height="280" rx="11" class="bento"/>
+  <circle cx="38" cy="39" r="3.8" fill="#00e5ff"/>
+  <text x="49" y="43" class="sec-hdr">ENGINEERING COMPETENCY RADAR</text>
+  <line x1="34" y1="56" x2="408" y2="56" stroke="#1e293b" stroke-width="1"/>
+
+  <polygon points="222.0,155.5 238.0,164.8 238.0,183.2 222.0,192.5 206.0,183.2 206.0,164.8" fill="none" stroke="#1e293b" stroke-width="1"/><polygon points="222.0,137.0 254.0,155.5 254.0,192.5 222.0,211.0 190.0,192.5 190.0,155.5" fill="none" stroke="#1e293b" stroke-width="1"/><polygon points="222.0,118.5 270.1,146.2 270.1,201.8 222.0,229.5 173.9,201.8 173.9,146.2" fill="none" stroke="#1e293b" stroke-width="1"/><polygon points="222.0,100.0 286.1,137.0 286.1,211.0 222.0,248.0 157.9,211.0 157.9,137.0" fill="none" stroke="#1e293b" stroke-width="1"/>
+  <line x1="222.0" y1="174.0" x2="222.0" y2="100.0" stroke="#1e293b" stroke-width="1"/><line x1="222.0" y1="174.0" x2="286.1" y2="137.0" stroke="#1e293b" stroke-width="1"/><line x1="222.0" y1="174.0" x2="286.1" y2="211.0" stroke="#1e293b" stroke-width="1"/><line x1="222.0" y1="174.0" x2="222.0" y2="248.0" stroke="#1e293b" stroke-width="1"/><line x1="222.0" y1="174.0" x2="157.9" y2="211.0" stroke="#1e293b" stroke-width="1"/><line x1="222.0" y1="174.0" x2="157.9" y2="137.0" stroke="#1e293b" stroke-width="1"/>
+  <polygon points="222.0,102.2 284.8,137.7 285.4,210.6 222.0,237.6 168.2,205.1 158.6,137.4" fill="url(#radarFill)" stroke="#00e5ff" stroke-width="2.2"/>
+  <circle cx="222.0" cy="102.2" r="3.8" fill="#0d1117" stroke="#00e5ff" stroke-width="2.2"/><text x="222.0" y="78.0" text-anchor="middle" class="radar-lbl">Velocity <tspan fill="#00e5ff">97</tspan></text><circle cx="284.8" cy="137.7" r="3.8" fill="#0d1117" stroke="#00e5ff" stroke-width="2.2"/><text x="306.9" y="130.0" text-anchor="start" class="radar-lbl">PR Delivery <tspan fill="#00e5ff">98</tspan></text><circle cx="285.4" cy="210.6" r="3.8" fill="#0d1117" stroke="#00e5ff" stroke-width="2.2"/><text x="306.9" y="222.0" text-anchor="start" class="radar-lbl">Code Reviews <tspan fill="#00e5ff">99</tspan></text><circle cx="222.0" cy="237.6" r="3.8" fill="#0d1117" stroke="#00e5ff" stroke-width="2.2"/><text x="222.0" y="276.0" text-anchor="middle" class="radar-lbl">Consistency <tspan fill="#00e5ff">86</tspan></text><circle cx="168.2" cy="205.1" r="3.8" fill="#0d1117" stroke="#00e5ff" stroke-width="2.2"/><text x="137.1" y="222.0" text-anchor="end" class="radar-lbl">Issue Triage <tspan fill="#00e5ff">84</tspan></text><circle cx="158.6" cy="137.4" r="3.8" fill="#0d1117" stroke="#00e5ff" stroke-width="2.2"/><text x="137.1" y="130.0" text-anchor="end" class="radar-lbl">Stack Breadth <tspan fill="#00e5ff">99</tspan></text>
+
+  <!-- Right Panel: 24-Hour Coding Clock (IST) -->
+  <rect x="438" y="16" width="402" height="280" rx="11" class="bento"/>
+  <circle cx="456" cy="39" r="3.8" fill="#818cf8"/>
+  <text x="467" y="43" class="sec-hdr">24-HOUR CODING CLOCK (IST)</text>
+  <text x="822" y="43" text-anchor="end" class="row-meta">Peak Hour: 21:00 IST</text>
+  <line x1="452" y1="56" x2="824" y2="56" stroke="#1e293b" stroke-width="1"/>
+
+  <rect x="456.0" y="84.0" width="10.6" height="128.0" rx="3" fill="#182232"/><rect x="456.0" y="180.0" width="10.6" height="32.0" rx="3" fill="url(#hrCyan)"/><text x="461.3" y="228" text-anchor="middle" class="axis-lbl">00h</text><rect x="471.2" y="84.0" width="10.6" height="128.0" rx="3" fill="#182232"/><rect x="471.2" y="173.8" width="10.6" height="38.2" rx="3" fill="url(#hrCyan)"/><rect x="486.4" y="84.0" width="10.6" height="128.0" rx="3" fill="#182232"/><rect x="486.4" y="186.2" width="10.6" height="25.8" rx="3" fill="url(#hrCyan)"/><rect x="501.6" y="84.0" width="10.6" height="128.0" rx="3" fill="#182232"/><rect x="501.6" y="198.5" width="10.6" height="13.5" rx="3" fill="url(#hrCyan)"/><text x="506.9" y="228" text-anchor="middle" class="axis-lbl">03h</text><rect x="516.8" y="84.0" width="10.6" height="128.0" rx="3" fill="#182232"/><rect x="516.8" y="205.8" width="10.6" height="6.2" rx="3" fill="url(#hrCyan)"/><rect x="532.0" y="84.0" width="10.6" height="128.0" rx="3" fill="#182232"/><rect x="532.0" y="207.1" width="10.6" height="4.9" rx="3" fill="url(#hrCyan)"/><rect x="547.2" y="84.0" width="10.6" height="128.0" rx="3" fill="#182232"/><rect x="547.2" y="200.9" width="10.6" height="11.1" rx="3" fill="url(#hrCyan)"/><text x="552.5" y="228" text-anchor="middle" class="axis-lbl">06h</text><rect x="562.4" y="84.0" width="10.6" height="128.0" rx="3" fill="#182232"/><rect x="562.4" y="193.5" width="10.6" height="18.5" rx="3" fill="url(#hrCyan)"/><rect x="577.6" y="84.0" width="10.6" height="128.0" rx="3" fill="#182232"/><rect x="577.6" y="181.2" width="10.6" height="30.8" rx="3" fill="url(#hrCyan)"/><rect x="592.8" y="84.0" width="10.6" height="128.0" rx="3" fill="#182232"/><rect x="592.8" y="164.0" width="10.6" height="48.0" rx="3" fill="url(#hrCyan)"/><text x="598.1" y="228" text-anchor="middle" class="axis-lbl">09h</text><rect x="608.0" y="84.0" width="10.6" height="128.0" rx="3" fill="#182232"/><rect x="608.0" y="152.9" width="10.6" height="59.1" rx="3" fill="url(#hrCyan)"/><rect x="623.2" y="84.0" width="10.6" height="128.0" rx="3" fill="#182232"/><rect x="623.2" y="145.5" width="10.6" height="66.5" rx="3" fill="url(#hrCyan)"/><rect x="638.4" y="84.0" width="10.6" height="128.0" rx="3" fill="#182232"/><rect x="638.4" y="151.7" width="10.6" height="60.3" rx="3" fill="url(#hrCyan)"/><text x="643.7" y="228" text-anchor="middle" class="axis-lbl">12h</text><rect x="653.6" y="84.0" width="10.6" height="128.0" rx="3" fill="#182232"/><rect x="653.6" y="155.4" width="10.6" height="56.6" rx="3" fill="url(#hrCyan)"/><rect x="668.8" y="84.0" width="10.6" height="128.0" rx="3" fill="#182232"/><rect x="668.8" y="146.8" width="10.6" height="65.2" rx="3" fill="url(#hrCyan)"/><rect x="684.0" y="84.0" width="10.6" height="128.0" rx="3" fill="#182232"/><rect x="684.0" y="140.6" width="10.6" height="71.4" rx="3" fill="url(#hrCyan)"/><text x="689.3" y="228" text-anchor="middle" class="axis-lbl">15h</text><rect x="699.2" y="84.0" width="10.6" height="128.0" rx="3" fill="#182232"/><rect x="699.2" y="134.5" width="10.6" height="77.5" rx="3" fill="url(#hrCyan)"/><rect x="714.4" y="84.0" width="10.6" height="128.0" rx="3" fill="#182232"/><rect x="714.4" y="128.3" width="10.6" height="83.7" rx="3" fill="url(#hrCyan)"/><rect x="729.6" y="84.0" width="10.6" height="128.0" rx="3" fill="#182232"/><rect x="729.6" y="118.5" width="10.6" height="93.5" rx="3" fill="url(#hrCyan)"/><text x="734.9" y="228" text-anchor="middle" class="axis-lbl">18h</text><rect x="744.8" y="84.0" width="10.6" height="128.0" rx="3" fill="#182232"/><rect x="744.8" y="106.2" width="10.6" height="105.8" rx="3" fill="url(#hrCyan)"/><rect x="760.0" y="84.0" width="10.6" height="128.0" rx="3" fill="#182232"/><rect x="760.0" y="95.1" width="10.6" height="116.9" rx="3" fill="url(#hrCyan)"/><rect x="775.2" y="84.0" width="10.6" height="128.0" rx="3" fill="#182232"/><rect x="775.2" y="84.0" width="10.6" height="128.0" rx="3" fill="url(#hrPeak)"/><text x="780.5" y="228" text-anchor="middle" class="axis-lbl">21h</text><rect x="790.4" y="84.0" width="10.6" height="128.0" rx="3" fill="#182232"/><rect x="790.4" y="100.0" width="10.6" height="112.0" rx="3" fill="url(#hrCyan)"/><rect x="805.6" y="84.0" width="10.6" height="128.0" rx="3" fill="#182232"/><rect x="805.6" y="140.6" width="10.6" height="71.4" rx="3" fill="url(#hrCyan)"/><text x="810.9" y="228" text-anchor="middle" class="axis-lbl">23h</text>
+  
+  <g transform="translate(456, 242)">
+    <rect x="0" y="0" width="86" height="38" rx="6" fill="#0f1520" stroke="#1e293b"/>
+    <text x="43" y="14" text-anchor="middle" style="font: 600 8.5px -apple-system, sans-serif; fill: #94a3b8;">Night 00–06</text>
+    <text x="43" y="30" text-anchor="middle" style="font: 700 12.5px 'SFMono-Regular', monospace; fill: #818cf8;">9%</text>
+  </g>
+  <g transform="translate(548, 242)">
+    <rect x="0" y="0" width="86" height="38" rx="6" fill="#0f1520" stroke="#1e293b"/>
+    <text x="43" y="14" text-anchor="middle" style="font: 600 8.5px -apple-system, sans-serif; fill: #94a3b8;">Morning 06–12</text>
+    <text x="43" y="30" text-anchor="middle" style="font: 700 12.5px 'SFMono-Regular', monospace; fill: #34d399;">17%</text>
+  </g>
+  <g transform="translate(640, 242)">
+    <rect x="0" y="0" width="86" height="38" rx="6" fill="#0f1520" stroke="#1e293b"/>
+    <text x="43" y="14" text-anchor="middle" style="font: 600 8.5px -apple-system, sans-serif; fill: #94a3b8;">Afternoon 12–18</text>
+    <text x="43" y="30" text-anchor="middle" style="font: 700 12.5px 'SFMono-Regular', monospace; fill: #fbbf24;">30%</text>
+  </g>
+  <g transform="translate(732, 242)">
+    <rect x="0" y="0" width="86" height="38" rx="6" fill="#0f1520" stroke="#1e293b"/>
+    <text x="43" y="14" text-anchor="middle" style="font: 600 8.5px -apple-system, sans-serif; fill: #94a3b8;">Evening 18–24</text>
+    <text x="43" y="30" text-anchor="middle" style="font: 700 12.5px 'SFMono-Regular', monospace; fill: #00e5ff;">44%</text>
+  </g>
+</svg>

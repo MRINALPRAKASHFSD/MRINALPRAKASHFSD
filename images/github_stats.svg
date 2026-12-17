@@ -30,15 +30,15 @@
   </g>
   <g transform="translate(22, 132)">
     <rect x="0" y="-14" width="318" height="25" rx="6" fill="#131a26" stroke="#233044" stroke-width="1"/>
-    <circle cx="13" cy="-1.5" r="3.5" fill="#10b981"/>
-    <text x="25" y="3" class="row-lbl">Issues Tracked</text>
-    <text x="306" y="3" text-anchor="end" class="val-tag" fill="#10b981">28 (19 closed)</text>
+    <circle cx="13" cy="-1.5" r="3.5" fill="#38bdf8"/>
+    <text x="25" y="3" class="row-lbl">PRs Reviewed</text>
+    <text x="306" y="3" text-anchor="end" class="val-tag" fill="#38bdf8">519</text>
   </g>
   <g transform="translate(22, 163)">
     <rect x="0" y="-14" width="318" height="25" rx="6" fill="#131a26" stroke="#233044" stroke-width="1"/>
-    <circle cx="13" cy="-1.5" r="3.5" fill="#38bdf8"/>
-    <text x="25" y="3" class="row-lbl">Reviews &amp; Discussions</text>
-    <text x="306" y="3" text-anchor="end" class="val-tag" fill="#38bdf8">527</text>
+    <circle cx="13" cy="-1.5" r="3.5" fill="#10b981"/>
+    <text x="25" y="3" class="row-lbl">Issues Tracked</text>
+    <text x="306" y="3" text-anchor="end" class="val-tag" fill="#10b981">28 (19 closed)</text>
   </g>
   <g transform="translate(22, 194)">
     <rect x="0" y="-14" width="318" height="25" rx="6" fill="#131a26" stroke="#233044" stroke-width="1"/>
@@ -49,7 +49,7 @@
   <g transform="translate(414, 132)">
     <circle cx="0" cy="0" r="40.0" fill="none" stroke="#1e293b" stroke-width="6.5"/>
     <circle cx="0" cy="0" r="40.0" fill="none" stroke="#00e5ff" stroke-width="6.5"
-            stroke-linecap="round" stroke-dasharray="251.33" stroke-dashoffset="12.57" transform="rotate(-90)"/>
+            stroke-linecap="round" stroke-dasharray="251.33" stroke-dashoffset="10.05" transform="rotate(-90)"/>
     <text x="0" y="6" text-anchor="middle" style="font: 800 22px -apple-system, sans-serif; fill: #fff;">S+</text>
   </g>
 </svg>

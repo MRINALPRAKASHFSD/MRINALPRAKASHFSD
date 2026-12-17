@@ -1,0 +1,118 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 304" width="860" height="304">
+  <defs>
+    <linearGradient id="epBg" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#0b0f17"/>
+      <stop offset="100%" stop-color="#0e1420"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .hdr { font: 700 12.5px -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif; fill: #f1f5f9; letter-spacing: 0.8px; }
+    .meta-r { font: 500 11px 'SFMono-Regular', Consolas, Menlo, monospace; fill: #94a3b8; }
+    .col-hdr { font: 700 10.5px -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif; fill: #94a3b8; letter-spacing: 0.8px; }
+    .role-t { font: 700 12.5px -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif; fill: #f8fafc; }
+    .role-org { font: 600 12px -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif; fill: #38bdf8; }
+    .role-d { font: 400 11px -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif; fill: #94a3b8; }
+    .date-pill { font: 600 9.5px 'SFMono-Regular', Consolas, Menlo, monospace; fill: #cbd5e1; }
+    .dom-k { font: 700 11.5px -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif; fill: #e2e8f0; }
+    .dom-v { font: 400 11.5px -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif; fill: #94a3b8; }
+    .chk-txt { font: 600 11px -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, Helvetica, Arial, sans-serif; fill: #d1fae5; }
+    .panel { fill: #131a26; stroke: #233044; stroke-width: 1; }
+    .subcard { fill: #0f1520; stroke: #1e293b; stroke-width: 1; }
+  </style>
+
+  <!-- Outer Frame -->
+  <rect x="1" y="1" width="858" height="302" rx="14" fill="url(#epBg)" stroke="#233044" stroke-width="1.4"/>
+
+  <!-- Header -->
+  <circle cx="30" cy="24" r="4" fill="#38bdf8"/>
+  <text x="42" y="28" class="hdr">EXECUTIVE ENGINEERING PROFILE &amp; LEADERSHIP MANDATE</text>
+  <text x="836" y="28" text-anchor="end" class="meta-r">South Delhi, India (IST) · He/Him · Late-Night Builder</text>
+  <line x1="24" y1="43" x2="836" y2="43" stroke="#1e293b" stroke-width="1"/>
+
+  <!-- Left Bento Panel: Active Leadership & Organizations (w=424) -->
+  <g transform="translate(20, 56)">
+    <rect x="0" y="0" width="424" height="232" rx="11" class="panel"/>
+    <text x="16" y="23" class="col-hdr">LEADERSHIP &amp; EXECUTIVE ROLES</text>
+
+    <!-- Role 1 -->
+    <g transform="translate(14, 34)">
+      <rect x="0" y="0" width="396" height="43" rx="7" class="subcard"/>
+      <rect x="0" y="8" width="3" height="27" rx="1.5" fill="#00e5ff"/>
+      <text x="12" y="17" class="role-t">Managing Director &amp; Vice Chairperson <tspan class="role-org">@ eOzka</tspan></text>
+      <text x="386" y="17" text-anchor="end" class="date-pill">2026–Now</text>
+      <text x="12" y="34" class="role-d">Executive strategy, full-stack architecture, IP &amp; product delivery</text>
+    </g>
+
+    <!-- Role 2 -->
+    <g transform="translate(14, 83)">
+      <rect x="0" y="0" width="396" height="43" rx="7" class="subcard"/>
+      <rect x="0" y="8" width="3" height="27" rx="1.5" fill="#a855f7"/>
+      <text x="12" y="17" class="role-t">Chapter President <tspan class="role-org" fill="#c084fc">@ GeekRoom KRMU</tspan></text>
+      <text x="386" y="17" text-anchor="end" class="date-pill">2026–Now</text>
+      <text x="12" y="34" class="role-d">Leading university developer chapter, engineering sprints &amp; mentorship</text>
+    </g>
+
+    <!-- Role 3 -->
+    <g transform="translate(14, 132)">
+      <rect x="0" y="0" width="396" height="43" rx="7" class="subcard"/>
+      <rect x="0" y="8" width="3" height="27" rx="1.5" fill="#10b981"/>
+      <text x="12" y="17" class="role-t">Student Ambassador <tspan class="role-org" fill="#34d399">@ CoE Cloud Computing</tspan></text>
+      <text x="386" y="17" text-anchor="end" class="date-pill">2026–Now</text>
+      <text x="12" y="34" class="role-d">Cloud-native systems initiatives, workshops &amp; student council</text>
+    </g>
+
+    <!-- Role 4 -->
+    <g transform="translate(14, 181)">
+      <rect x="0" y="0" width="396" height="41" rx="7" class="subcard"/>
+      <rect x="0" y="7" width="3" height="27" rx="1.5" fill="#f59e0b"/>
+      <text x="12" y="17" class="role-t">Tech Team Lead <tspan class="role-org" fill="#fbbf24">@ TechTribeX</tspan></text>
+      <text x="386" y="17" text-anchor="end" class="date-pill">1.5k+ Devs</text>
+      <text x="12" y="33" class="role-d">Spearheaded HACK KRMU 5.0 (1,000+) &amp; Aarambhthon (500+)</text>
+    </g>
+  </g>
+
+  <!-- Right Bento Panel: Architectural Domains & Collaboration Scope (w=384) -->
+  <g transform="translate(456, 56)">
+    <rect x="0" y="0" width="384" height="232" rx="11" class="panel"/>
+    <text x="16" y="23" class="col-hdr">SYSTEMS ARCHITECTURE &amp; SPECIALIZATIONS</text>
+
+    <g transform="translate(16, 36)">
+      <rect x="0" y="0" width="352" height="32" rx="6" class="subcard"/>
+      <circle cx="12" cy="16" r="3.5" fill="#00e5ff"/>
+      <text x="23" y="20" class="dom-k">Frontend:</text>
+      <text x="86" y="20" class="dom-v">Next.js, React, TypeScript, Tailwind, UI Systems</text>
+    </g>
+
+    <g transform="translate(16, 74)">
+      <rect x="0" y="0" width="352" height="32" rx="6" class="subcard"/>
+      <circle cx="12" cy="16" r="3.5" fill="#a855f7"/>
+      <text x="23" y="20" class="dom-k">Backend:</text>
+      <text x="86" y="20" class="dom-v">Node.js, Go, Python, Java, REST &amp; GraphQL APIs</text>
+    </g>
+
+    <g transform="translate(16, 112)">
+      <rect x="0" y="0" width="352" height="32" rx="6" class="subcard"/>
+      <circle cx="12" cy="16" r="3.5" fill="#10b981"/>
+      <text x="23" y="20" class="dom-k">Data &amp; Cloud:</text>
+      <text x="106" y="20" class="dom-v">PostgreSQL, MongoDB, Docker, AWS, CI/CD</text>
+    </g>
+
+    <line x1="16" y1="156" x2="368" y2="156" stroke="#1e293b" stroke-width="1"/>
+    <text x="16" y="174" class="col-hdr">OPEN FOR COLLABORATION</text>
+
+    <!-- 2x2 Engagement Pills -->
+    <g transform="translate(16, 182)">
+      <rect x="0" y="0" width="171" height="19" rx="5" fill="rgba(16, 185, 129, 0.10)" stroke="rgba(16, 185, 129, 0.28)"/>
+      <text x="8" y="13.5" class="chk-txt">✓ Startup &amp; SaaS Builds</text>
+
+      <rect x="181" y="0" width="171" height="19" rx="5" fill="rgba(16, 185, 129, 0.10)" stroke="rgba(16, 185, 129, 0.28)"/>
+      <text x="189" y="13.5" class="chk-txt">✓ SWE Internships</text>
+
+      <rect x="0" y="23" width="171" height="19" rx="5" fill="rgba(16, 185, 129, 0.10)" stroke="rgba(16, 185, 129, 0.28)"/>
+      <text x="8" y="36.5" class="chk-txt">✓ Freelance Architecture</text>
+
+      <rect x="181" y="23" width="171" height="19" rx="5" fill="rgba(16, 185, 129, 0.10)" stroke="rgba(16, 185, 129, 0.28)"/>
+      <text x="189" y="36.5" class="chk-txt">✓ Technical Leadership</text>
+    </g>
+  </g>
+</svg>

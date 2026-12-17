@@ -23,7 +23,7 @@ jobs:
       - name: Checkout Repository
         uses: actions/checkout@v4
 
-      - name: Generate Deep Isometric & Follow-up Metrics
+      - name: Generate 3D Isometric Skyline & Repository Feed
         uses: lowlighter/metrics@latest
         with:
           token: ${{ secrets.METRICS_TOKEN }}
@@ -31,18 +31,17 @@ jobs:
           filename: metrics.svg
           output_action: none
 
-          # Owned & Collaborator repos for deep clone analysis (org PRs/commits are aggregated via GraphQL enricher)
           repositories_affiliations: owner, collaborator
           commits_authoring: MRINALPRAKASHFSD, prakashmrinal9@gmail.com, MRINALPRAKASHFSD@users.noreply.github.com
 
-          # Appearance & Layout
+          # Focused base (omits noisy 0 Sponsors / 0 Packages / Watching 0 rows)
           template: classic
-          base: header, activity, community, repositories, metadata
+          base: header, activity, metadata
           config_timezone: Asia/Kolkata
           config_display: large
           config_animations: yes
 
-          # Safe Root-Only Dark CSS (never targets inner icon <svg> tags or shrinks 960px column layout)
+          # Safe Root-Only Dark CSS
           extras_css: |
             svg.large {
               background-color: #0d1117 !important;
@@ -59,35 +58,19 @@ jobs:
             .field { color: #e2e8f0 !important; }
             .field > svg { fill: #64748b !important; }
             small, footer, .repository .description, .repository .infos { color: #8b949e !important; }
-            .introduction { color: #cbd5e1 !important; }
             .repository .name span:first-child { color: #38bdf8 !important; }
             .added { color: #10b981 !important; font-weight: 600 !important; }
             .deleted { color: #f43f5e !important; font-weight: 600 !important; }
 
-          # Introduction
-          plugin_introduction: yes
-          plugin_introduction_title: yes
-
-          # Issues & Pull Requests Follow-up (Created by user across Public + Private + Org)
+          # Issues & Pull Requests Follow-up
           plugin_followup: yes
           plugin_followup_indepth: yes
           plugin_followup_sections: user
           plugin_followup_archived: yes
 
-          # Languages
-          plugin_languages: yes
-          plugin_languages_limit: 8
-          plugin_languages_sections: most-used
-          plugin_languages_indepth: yes
-          plugin_languages_analysis_timeout: 30
-
           # Full-Year 3D Isometric Contribution Skyline
           plugin_isocalendar: yes
           plugin_isocalendar_duration: full-year
-
-          # Lines of Code Added & Removed
-          plugin_lines: yes
-          plugin_lines_sections: base, history
 
           # Notable Organization Contributions
           plugin_notable: yes
@@ -96,7 +79,7 @@ jobs:
           plugin_stars: yes
           plugin_stars_limit: 4
 
-      - name: Generate Lifetime Private/Public Telemetry Charts, Heatmaps & Dashboards
+      - name: Generate Complete 6-Panel Lifetime Telemetry Suite
         env:
           METRICS_TOKEN: ${{ secrets.METRICS_TOKEN }}
           GITHUB_USER: MRINALPRAKASHFSD
@@ -111,11 +94,20 @@ jobs:
         run: |
           git config --local user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git config --local user.name "github-actions[bot]"
-          git add metrics.svg images/dashboard_overview.svg images/dashboard_heatmap.svg images/dashboard_charts.svg images/dashboard_languages.svg images/github_stats.svg images/top_langs.svg
+          git add \
+            metrics.svg \
+            images/dashboard_overview.svg \
+            images/dashboard_heatmap.svg \
+            images/dashboard_charts.svg \
+            images/dashboard_radar_hourly.svg \
+            images/dashboard_languages.svg \
+            images/dashboard_yoy_matrix.svg \
+            images/github_stats.svg \
+            images/top_langs.svg
           if git diff --staged --quiet; then
             echo "No telemetry changes to commit."
           else
-            git commit -m "chore(telemetry): update lifetime commits, private+public PRs, heatmaps & charts"
+            git commit -m "chore(telemetry): sync lifetime commits, private+public PRs, radar, clock & charts"
             git pull --rebase origin "${GITHUB_REF_NAME:-main}" || true
             git push
           fi
