@@ -39,7 +39,7 @@
 
   <!-- Stacked Proportional Language Bar -->
   <g transform="translate(22, 58)" clip-path="url(#barClip)">
-    <rect x="0.00" y="0" width="199.72" height="10" fill="#f7df1e"/><rect x="199.72" y="0" width="83.32" height="10" fill="#00e5ff"/><rect x="283.04" y="0" width="36.51" height="10" fill="#3178c6"/><rect x="319.56" y="0" width="22.58" height="10" fill="#a855f7"/><rect x="342.13" y="0" width="9.89" height="10" fill="#ff6b35"/><rect x="352.02" y="0" width="3.01" height="10" fill="#38bdf8"/><rect x="355.04" y="0" width="0.96" height="10" fill="#3b82f6"/><rect x="356.00" y="0" width="0.00" height="10" fill="#4ade80"/>
+    <rect x="0.00" y="0" width="211.04" height="10" fill="#f7df1e"/><rect x="211.04" y="0" width="80.38" height="10" fill="#00e5ff"/><rect x="291.42" y="0" width="32.29" height="10" fill="#3178c6"/><rect x="323.71" y="0" width="21.08" height="10" fill="#a855f7"/><rect x="344.79" y="0" width="8.62" height="10" fill="#ff6b35"/><rect x="353.40" y="0" width="2.00" height="10" fill="#38bdf8"/><rect x="355.40" y="0" width="0.60" height="10" fill="#3b82f6"/><rect x="356.00" y="0" width="0.00" height="10" fill="#4ade80"/>
   </g>
 
   <!-- Language Breakdown Grid -->
@@ -47,42 +47,42 @@
     <g class="lang-item" style="animation-delay: 0.12s" transform="translate(22, 92)">
       <circle cx="6" cy="0" r="4.5" fill="#f7df1e"/>
       <text x="17" y="4" class="lang-name">JavaScript</text>
-      <text x="166" y="4" text-anchor="end" class="lang-pct">56.1%</text>
+      <text x="166" y="4" text-anchor="end" class="lang-pct">59.3%</text>
       <rect x="17" y="10" width="149" height="4" rx="2" fill="rgba(160, 196, 232, 0.11)"/>
-      <rect x="17" y="10" width="119" height="4" rx="2" fill="#f7df1e" fill-opacity="0.88"/>
+      <rect x="17" y="10" width="125" height="4" rx="2" fill="#f7df1e" fill-opacity="0.88"/>
     </g>
     <g class="lang-item" style="animation-delay: 0.18s" transform="translate(204, 92)">
       <circle cx="6" cy="0" r="4.5" fill="#00e5ff"/>
       <text x="17" y="4" class="lang-name">TSX</text>
-      <text x="166" y="4" text-anchor="end" class="lang-pct">23.4%</text>
+      <text x="166" y="4" text-anchor="end" class="lang-pct">22.6%</text>
       <rect x="17" y="10" width="149" height="4" rx="2" fill="rgba(160, 196, 232, 0.11)"/>
-      <rect x="17" y="10" width="49" height="4" rx="2" fill="#00e5ff" fill-opacity="0.88"/>
+      <rect x="17" y="10" width="47" height="4" rx="2" fill="#00e5ff" fill-opacity="0.88"/>
     </g>
     <g class="lang-item" style="animation-delay: 0.24s" transform="translate(22, 126)">
       <circle cx="6" cy="0" r="4.5" fill="#3178c6"/>
       <text x="17" y="4" class="lang-name">TypeScript</text>
-      <text x="166" y="4" text-anchor="end" class="lang-pct">10.3%</text>
+      <text x="166" y="4" text-anchor="end" class="lang-pct">9.1%</text>
       <rect x="17" y="10" width="149" height="4" rx="2" fill="rgba(160, 196, 232, 0.11)"/>
-      <rect x="17" y="10" width="21" height="4" rx="2" fill="#3178c6" fill-opacity="0.88"/>
+      <rect x="17" y="10" width="19" height="4" rx="2" fill="#3178c6" fill-opacity="0.88"/>
     </g>
     <g class="lang-item" style="animation-delay: 0.30s" transform="translate(204, 126)">
       <circle cx="6" cy="0" r="4.5" fill="#a855f7"/>
       <text x="17" y="4" class="lang-name">CSS</text>
-      <text x="166" y="4" text-anchor="end" class="lang-pct">6.3%</text>
+      <text x="166" y="4" text-anchor="end" class="lang-pct">5.9%</text>
       <rect x="17" y="10" width="149" height="4" rx="2" fill="rgba(160, 196, 232, 0.11)"/>
-      <rect x="17" y="10" width="13" height="4" rx="2" fill="#a855f7" fill-opacity="0.88"/>
+      <rect x="17" y="10" width="12" height="4" rx="2" fill="#a855f7" fill-opacity="0.88"/>
     </g>
     <g class="lang-item" style="animation-delay: 0.36s" transform="translate(22, 160)">
       <circle cx="6" cy="0" r="4.5" fill="#ff6b35"/>
       <text x="17" y="4" class="lang-name">HTML</text>
-      <text x="166" y="4" text-anchor="end" class="lang-pct">2.8%</text>
+      <text x="166" y="4" text-anchor="end" class="lang-pct">2.4%</text>
       <rect x="17" y="10" width="149" height="4" rx="2" fill="rgba(160, 196, 232, 0.11)"/>
       <rect x="17" y="10" width="6" height="4" rx="2" fill="#ff6b35" fill-opacity="0.88"/>
     </g>
     <g class="lang-item" style="animation-delay: 0.42s" transform="translate(204, 160)">
       <circle cx="6" cy="0" r="4.5" fill="#38bdf8"/>
       <text x="17" y="4" class="lang-name">PLpgSQL</text>
-      <text x="166" y="4" text-anchor="end" class="lang-pct">0.8%</text>
+      <text x="166" y="4" text-anchor="end" class="lang-pct">0.4%</text>
       <rect x="17" y="10" width="149" height="4" rx="2" fill="rgba(160, 196, 232, 0.11)"/>
       <rect x="17" y="10" width="6" height="4" rx="2" fill="#38bdf8" fill-opacity="0.88"/>
     </g>
