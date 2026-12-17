@@ -34,66 +34,66 @@
   <line x1="34" y1="56" x2="484" y2="56" stroke="#1e293b" stroke-width="1"/>
 
   <circle cx="112" cy="160" r="52.0" fill="none" stroke="#1e293b" stroke-width="15"/>
-  <circle cx="112" cy="160" r="52.0" fill="none" stroke="#f7df1e" stroke-width="15" stroke-dasharray="183.29 326.73" stroke-dashoffset="-0.00" transform="rotate(-90 112 160)"/><circle cx="112" cy="160" r="52.0" fill="none" stroke="#00e5ff" stroke-width="15" stroke-dasharray="76.45 326.73" stroke-dashoffset="-183.29" transform="rotate(-90 112 160)"/><circle cx="112" cy="160" r="52.0" fill="none" stroke="#3b82f6" stroke-width="15" stroke-dasharray="33.65 326.73" stroke-dashoffset="-259.75" transform="rotate(-90 112 160)"/><circle cx="112" cy="160" r="52.0" fill="none" stroke="#a855f7" stroke-width="15" stroke-dasharray="20.58 326.73" stroke-dashoffset="-293.40" transform="rotate(-90 112 160)"/><circle cx="112" cy="160" r="52.0" fill="none" stroke="#f97316" stroke-width="15" stroke-dasharray="9.15 326.73" stroke-dashoffset="-313.98" transform="rotate(-90 112 160)"/><circle cx="112" cy="160" r="52.0" fill="none" stroke="#38bdf8" stroke-width="15" stroke-dasharray="2.61 326.73" stroke-dashoffset="-323.13" transform="rotate(-90 112 160)"/><circle cx="112" cy="160" r="52.0" fill="none" stroke="#60a5fa" stroke-width="15" stroke-dasharray="0.65 326.73" stroke-dashoffset="-325.75" transform="rotate(-90 112 160)"/>
-  <text x="112" y="158" text-anchor="middle" class="donut-big">22</text>
+  <circle cx="112" cy="160" r="52.0" fill="none" stroke="#3b82f6" stroke-width="15" stroke-dasharray="134.20 326.73" stroke-dashoffset="-0.00" transform="rotate(-90 112 160)"/><circle cx="112" cy="160" r="52.0" fill="none" stroke="#f7df1e" stroke-width="15" stroke-dasharray="104.49 326.73" stroke-dashoffset="-134.20" transform="rotate(-90 112 160)"/><circle cx="112" cy="160" r="52.0" fill="none" stroke="#00add8" stroke-width="15" stroke-dasharray="45.31 326.73" stroke-dashoffset="-238.68" transform="rotate(-90 112 160)"/><circle cx="112" cy="160" r="52.0" fill="none" stroke="#f97316" stroke-width="15" stroke-dasharray="12.58 326.73" stroke-dashoffset="-284.00" transform="rotate(-90 112 160)"/><circle cx="112" cy="160" r="52.0" fill="none" stroke="#a855f7" stroke-width="15" stroke-dasharray="12.24 326.73" stroke-dashoffset="-296.57" transform="rotate(-90 112 160)"/><circle cx="112" cy="160" r="52.0" fill="none" stroke="#fb7185" stroke-width="15" stroke-dasharray="7.27 326.73" stroke-dashoffset="-308.82" transform="rotate(-90 112 160)"/><circle cx="112" cy="160" r="52.0" fill="none" stroke="#DA5B0B" stroke-width="15" stroke-dasharray="5.56 326.73" stroke-dashoffset="-316.08" transform="rotate(-90 112 160)"/><circle cx="112" cy="160" r="52.0" fill="none" stroke="#60a5fa" stroke-width="15" stroke-dasharray="5.08 326.73" stroke-dashoffset="-321.65" transform="rotate(-90 112 160)"/>
+  <text x="112" y="158" text-anchor="middle" class="donut-big">19</text>
   <text x="112" y="173" text-anchor="middle" class="donut-sub">LANGUAGES</text>
 
   
   <g transform="translate(194, 80.0)">
-    <circle cx="6" cy="-4" r="4.2" fill="#f7df1e"/>
-    <text x="17" y="0" class="row-lbl">JavaScript</text>
-    <rect x="116" y="-7" width="110" height="6" rx="3" fill="#1e293b"/>
-    <rect x="116" y="-7" width="94.9" height="6" rx="3" fill="#f7df1e"/>
-    <text x="284" y="0" text-anchor="end" class="row-meta" fill="#e2e8f0">56.1%</text>
-  </g>
-  <g transform="translate(194, 103.5)">
-    <circle cx="6" cy="-4" r="4.2" fill="#00e5ff"/>
-    <text x="17" y="0" class="row-lbl">TSX</text>
-    <rect x="116" y="-7" width="110" height="6" rx="3" fill="#1e293b"/>
-    <rect x="116" y="-7" width="39.6" height="6" rx="3" fill="#00e5ff"/>
-    <text x="284" y="0" text-anchor="end" class="row-meta" fill="#e2e8f0">23.4%</text>
-  </g>
-  <g transform="translate(194, 127.0)">
     <circle cx="6" cy="-4" r="4.2" fill="#3b82f6"/>
     <text x="17" y="0" class="row-lbl">TypeScript</text>
     <rect x="116" y="-7" width="110" height="6" rx="3" fill="#1e293b"/>
-    <rect x="116" y="-7" width="17.4" height="6" rx="3" fill="#3b82f6"/>
-    <text x="284" y="0" text-anchor="end" class="row-meta" fill="#e2e8f0">10.3%</text>
+    <rect x="116" y="-7" width="67.8" height="6" rx="3" fill="#3b82f6"/>
+    <text x="284" y="0" text-anchor="end" class="row-meta" fill="#e2e8f0">40.1%</text>
+  </g>
+  <g transform="translate(194, 103.5)">
+    <circle cx="6" cy="-4" r="4.2" fill="#f7df1e"/>
+    <text x="17" y="0" class="row-lbl">JavaScript</text>
+    <rect x="116" y="-7" width="110" height="6" rx="3" fill="#1e293b"/>
+    <rect x="116" y="-7" width="52.8" height="6" rx="3" fill="#f7df1e"/>
+    <text x="284" y="0" text-anchor="end" class="row-meta" fill="#e2e8f0">31.2%</text>
+  </g>
+  <g transform="translate(194, 127.0)">
+    <circle cx="6" cy="-4" r="4.2" fill="#00add8"/>
+    <text x="17" y="0" class="row-lbl">Go</text>
+    <rect x="116" y="-7" width="110" height="6" rx="3" fill="#1e293b"/>
+    <rect x="116" y="-7" width="22.9" height="6" rx="3" fill="#00add8"/>
+    <text x="284" y="0" text-anchor="end" class="row-meta" fill="#e2e8f0">13.5%</text>
   </g>
   <g transform="translate(194, 150.5)">
-    <circle cx="6" cy="-4" r="4.2" fill="#a855f7"/>
-    <text x="17" y="0" class="row-lbl">CSS</text>
-    <rect x="116" y="-7" width="110" height="6" rx="3" fill="#1e293b"/>
-    <rect x="116" y="-7" width="10.7" height="6" rx="3" fill="#a855f7"/>
-    <text x="284" y="0" text-anchor="end" class="row-meta" fill="#e2e8f0">6.3%</text>
-  </g>
-  <g transform="translate(194, 174.0)">
     <circle cx="6" cy="-4" r="4.2" fill="#f97316"/>
     <text x="17" y="0" class="row-lbl">HTML</text>
     <rect x="116" y="-7" width="110" height="6" rx="3" fill="#1e293b"/>
-    <rect x="116" y="-7" width="4.7" height="6" rx="3" fill="#f97316"/>
-    <text x="284" y="0" text-anchor="end" class="row-meta" fill="#e2e8f0">2.8%</text>
+    <rect x="116" y="-7" width="6.4" height="6" rx="3" fill="#f97316"/>
+    <text x="284" y="0" text-anchor="end" class="row-meta" fill="#e2e8f0">3.8%</text>
+  </g>
+  <g transform="translate(194, 174.0)">
+    <circle cx="6" cy="-4" r="4.2" fill="#a855f7"/>
+    <text x="17" y="0" class="row-lbl">CSS</text>
+    <rect x="116" y="-7" width="110" height="6" rx="3" fill="#1e293b"/>
+    <rect x="116" y="-7" width="6.2" height="6" rx="3" fill="#a855f7"/>
+    <text x="284" y="0" text-anchor="end" class="row-meta" fill="#e2e8f0">3.7%</text>
   </g>
   <g transform="translate(194, 197.5)">
-    <circle cx="6" cy="-4" r="4.2" fill="#38bdf8"/>
-    <text x="17" y="0" class="row-lbl">PLpgSQL</text>
+    <circle cx="6" cy="-4" r="4.2" fill="#fb7185"/>
+    <text x="17" y="0" class="row-lbl">Rust</text>
     <rect x="116" y="-7" width="110" height="6" rx="3" fill="#1e293b"/>
-    <rect x="116" y="-7" width="4.0" height="6" rx="3" fill="#38bdf8"/>
-    <text x="284" y="0" text-anchor="end" class="row-meta" fill="#e2e8f0">0.8%</text>
+    <rect x="116" y="-7" width="4.0" height="6" rx="3" fill="#fb7185"/>
+    <text x="284" y="0" text-anchor="end" class="row-meta" fill="#e2e8f0">2.2%</text>
   </g>
   <g transform="translate(194, 221.0)">
+    <circle cx="6" cy="-4" r="4.2" fill="#DA5B0B"/>
+    <text x="17" y="0" class="row-lbl">Jupyter Notebo</text>
+    <rect x="116" y="-7" width="110" height="6" rx="3" fill="#1e293b"/>
+    <rect x="116" y="-7" width="4.0" height="6" rx="3" fill="#DA5B0B"/>
+    <text x="284" y="0" text-anchor="end" class="row-meta" fill="#e2e8f0">1.7%</text>
+  </g>
+  <g transform="translate(194, 244.5)">
     <circle cx="6" cy="-4" r="4.2" fill="#60a5fa"/>
     <text x="17" y="0" class="row-lbl">Python</text>
     <rect x="116" y="-7" width="110" height="6" rx="3" fill="#1e293b"/>
     <rect x="116" y="-7" width="4.0" height="6" rx="3" fill="#60a5fa"/>
-    <text x="284" y="0" text-anchor="end" class="row-meta" fill="#e2e8f0">0.2%</text>
-  </g>
-  <g transform="translate(194, 244.5)">
-    <circle cx="6" cy="-4" r="4.2" fill="#34d399"/>
-    <text x="17" y="0" class="row-lbl">Shell</text>
-    <rect x="116" y="-7" width="110" height="6" rx="3" fill="#1e293b"/>
-    <rect x="116" y="-7" width="4.0" height="6" rx="3" fill="#34d399"/>
-    <text x="284" y="0" text-anchor="end" class="row-meta" fill="#e2e8f0">0.1%</text>
+    <text x="284" y="0" text-anchor="end" class="row-meta" fill="#e2e8f0">1.5%</text>
   </g>
 
   <!-- Right Panel: Activity Mix, Repo Privacy & Code Churn -->
@@ -105,30 +105,30 @@
   
   <g transform="translate(530, 80)">
     <text x="0" y="0" class="row-lbl">Commits (All-Time)</text>
-    <text x="294" y="0" text-anchor="end" class="row-meta" fill="#00e5ff">2,928</text>
+    <text x="294" y="0" text-anchor="end" class="row-meta" fill="#00e5ff">3,111</text>
     <rect x="0" y="7" width="294" height="7" rx="3.5" fill="#1e293b"/>
     <rect x="0" y="7" width="294.0" height="7" rx="3.5" fill="#00e5ff"/>
   </g>
   <g transform="translate(530, 118)">
     <text x="0" y="0" class="row-lbl">Pull Requests</text>
-    <text x="294" y="0" text-anchor="end" class="row-meta" fill="#a855f7">92 (89 merged)</text>
+    <text x="294" y="0" text-anchor="end" class="row-meta" fill="#a855f7">93 (89 merged)</text>
     <rect x="0" y="7" width="294" height="7" rx="3.5" fill="#1e293b"/>
-    <rect x="0" y="7" width="166.9" height="7" rx="3.5" fill="#a855f7"/>
+    <rect x="0" y="7" width="166.1" height="7" rx="3.5" fill="#a855f7"/>
   </g>
   <g transform="translate(530, 156)">
     <text x="0" y="0" class="row-lbl">Issues &amp; Reviews</text>
-    <text x="294" y="0" text-anchor="end" class="row-meta" fill="#10b981">28 issues · 9 notes</text>
+    <text x="294" y="0" text-anchor="end" class="row-meta" fill="#10b981">28 issues · 527 notes</text>
     <rect x="0" y="7" width="294" height="7" rx="3.5" fill="#1e293b"/>
-    <rect x="0" y="7" width="134.0" height="7" rx="3.5" fill="#10b981"/>
+    <rect x="0" y="7" width="231.0" height="7" rx="3.5" fill="#10b981"/>
   </g>
 
   <!-- Repo Split Bar -->
   <g transform="translate(530, 194)">
     <text x="0" y="0" class="row-lbl">Repository Footprint</text>
-    <text x="294" y="0" text-anchor="end" class="row-meta">28 Private · 22 Public</text>
+    <text x="294" y="0" text-anchor="end" class="row-meta">7 Private · 47 Public</text>
     <g clip-path="url(#repoSplitClip)">
-      <rect x="0" y="7" width="164.6" height="7" fill="#f59e0b"/>
-      <rect x="164.6" y="7" width="129.4" height="7" fill="#38bdf8"/>
+      <rect x="0" y="7" width="38.1" height="7" fill="#f59e0b"/>
+      <rect x="38.1" y="7" width="255.9" height="7" fill="#38bdf8"/>
     </g>
   </g>
 

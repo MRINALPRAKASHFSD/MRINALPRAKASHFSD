@@ -17,43 +17,43 @@
   <line x1="22" y1="45" x2="373" y2="45" stroke="#1e293b" stroke-width="1"/>
   
   <g transform="translate(22, 88)">
-    <circle cx="5" cy="-3.5" r="4" fill="#f7df1e"/>
-    <text x="15" y="0" class="row-lbl">JavaScript</text>
-    <text x="164" y="0" text-anchor="end" class="row-meta">56.1%</text>
-  </g>
-  <g transform="translate(202, 88)">
-    <circle cx="5" cy="-3.5" r="4" fill="#00e5ff"/>
-    <text x="15" y="0" class="row-lbl">TSX</text>
-    <text x="164" y="0" text-anchor="end" class="row-meta">23.4%</text>
-  </g>
-  <g transform="translate(22, 122)">
     <circle cx="5" cy="-3.5" r="4" fill="#3b82f6"/>
     <text x="15" y="0" class="row-lbl">TypeScript</text>
-    <text x="164" y="0" text-anchor="end" class="row-meta">10.3%</text>
+    <text x="164" y="0" text-anchor="end" class="row-meta">40.1%</text>
+  </g>
+  <g transform="translate(202, 88)">
+    <circle cx="5" cy="-3.5" r="4" fill="#f7df1e"/>
+    <text x="15" y="0" class="row-lbl">JavaScript</text>
+    <text x="164" y="0" text-anchor="end" class="row-meta">31.2%</text>
+  </g>
+  <g transform="translate(22, 122)">
+    <circle cx="5" cy="-3.5" r="4" fill="#00add8"/>
+    <text x="15" y="0" class="row-lbl">Go</text>
+    <text x="164" y="0" text-anchor="end" class="row-meta">13.5%</text>
   </g>
   <g transform="translate(202, 122)">
-    <circle cx="5" cy="-3.5" r="4" fill="#a855f7"/>
-    <text x="15" y="0" class="row-lbl">CSS</text>
-    <text x="164" y="0" text-anchor="end" class="row-meta">6.3%</text>
-  </g>
-  <g transform="translate(22, 156)">
     <circle cx="5" cy="-3.5" r="4" fill="#f97316"/>
     <text x="15" y="0" class="row-lbl">HTML</text>
-    <text x="164" y="0" text-anchor="end" class="row-meta">2.8%</text>
+    <text x="164" y="0" text-anchor="end" class="row-meta">3.8%</text>
+  </g>
+  <g transform="translate(22, 156)">
+    <circle cx="5" cy="-3.5" r="4" fill="#a855f7"/>
+    <text x="15" y="0" class="row-lbl">CSS</text>
+    <text x="164" y="0" text-anchor="end" class="row-meta">3.7%</text>
   </g>
   <g transform="translate(202, 156)">
-    <circle cx="5" cy="-3.5" r="4" fill="#38bdf8"/>
-    <text x="15" y="0" class="row-lbl">PLpgSQL</text>
-    <text x="164" y="0" text-anchor="end" class="row-meta">0.8%</text>
+    <circle cx="5" cy="-3.5" r="4" fill="#fb7185"/>
+    <text x="15" y="0" class="row-lbl">Rust</text>
+    <text x="164" y="0" text-anchor="end" class="row-meta">2.2%</text>
   </g>
   <g transform="translate(22, 190)">
-    <circle cx="5" cy="-3.5" r="4" fill="#60a5fa"/>
-    <text x="15" y="0" class="row-lbl">Python</text>
-    <text x="164" y="0" text-anchor="end" class="row-meta">0.2%</text>
+    <circle cx="5" cy="-3.5" r="4" fill="#DA5B0B"/>
+    <text x="15" y="0" class="row-lbl">Jupyter Note</text>
+    <text x="164" y="0" text-anchor="end" class="row-meta">1.7%</text>
   </g>
   <g transform="translate(202, 190)">
-    <circle cx="5" cy="-3.5" r="4" fill="#34d399"/>
-    <text x="15" y="0" class="row-lbl">Shell</text>
-    <text x="164" y="0" text-anchor="end" class="row-meta">0.1%</text>
+    <circle cx="5" cy="-3.5" r="4" fill="#60a5fa"/>
+    <text x="15" y="0" class="row-lbl">Python</text>
+    <text x="164" y="0" text-anchor="end" class="row-meta">1.5%</text>
   </g>
 </svg>
