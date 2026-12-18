@@ -8,7 +8,7 @@
 <!-- TYPING ANIMATION -->
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=800&color=00E5FF&center=true&vCenter=true&width=700&lines=Full-Stack+Software+Developer;MERN+%7C+MEAN+%7C+JAMstack+%7C+Cloud-Native;Building+Solutions+Founders+Trust;Chapter+President+%40+GeekRoom+KRMU;Managing+Director+%40+eOzka;Open+to+Freelance+%26+Startup+Collabs)](https://github.com/MRINALPRAKASHFSD)
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=800&color=00E5FF&center=true&vCenter=true&width=700&lines=Full-Stack+Software+Developer;Freelance+Developer+%283+Years+%C2%B7+Since+2024%29;MERN+%7C+MEAN+%7C+JAMstack+%7C+Cloud-Native;Chapter+President+%40+GeekRoom+KRMU;Managing+Director+%40+eOzka;Building+Solutions+Founders+Trust)](https://github.com/MRINALPRAKASHFSD)
 
 </div>
 
@@ -56,17 +56,32 @@ motto: >
    that founders trust."
 
 currently:
-  - role  : "Freelance Full-Stack Developer"
-    org   : "Independent (3 yrs)"
-    since : "2024"
+  - role   : "Freelance Full-Stack Developer"
+    org    : "Self-Employed (3 yrs)"
+    tenure : "2024 – Present"
 
-  - role  : "Chapter President"
-    org   : "GeekRoom KRMU"
-    since : "Jun 2026"
+  - role   : "Chapter President"
+    org    : "GeekRoom KRMU"
+    tenure : "Jun 2026 – Present"
 
-  - role  : "Managing Director & Vice Chairperson"
-    org   : "eOzka"
-    since : "Apr 2026"
+  - role   : "Managing Director & Vice Chairperson"
+    org    : "eOzka"
+    tenure : "Apr 2026 – Present"
+
+  - role   : "Tech Team Lead"
+    org    : "TechTribeX"
+    tenure : "Sep 2024 – Present"
+
+previously:
+  - role   : "Student Ambassador"
+    org    : "CoE Cloud Computing, KRMU"
+    tenure : "Jan 2026 – Dec 2026"
+
+  - role   : "Open-Source Contributor & SWE / ML Intern"
+    org    : "GSSoC · MUESPORTS · CodeAlpha · Future Interns"
+    tenure : "2025"
+
+education  : "B.Tech CSE · K.R. Mangalam University (2024 – 2028)"
 
 open_to:
   - Freelance Projects & Startup Collabs
@@ -198,7 +213,7 @@ open_to:
 ## 💼 Experience Timeline
 
 <div align="center">
-  <img src="images/experience.svg" alt="Animated Experience Timeline" width="850" />
+  <img src="images/experience_timeline.svg" alt="Animated Experience Timeline" width="850" />
 </div>
 
 ---
