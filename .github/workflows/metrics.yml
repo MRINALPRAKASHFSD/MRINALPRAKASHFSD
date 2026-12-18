@@ -23,7 +23,7 @@ jobs:
       - name: Checkout Repository
         uses: actions/checkout@v4
 
-      - name: Generate contribution skyline and repository activity
+      - name: Generate 3D Isometric Skyline & Repository Feed
         uses: lowlighter/metrics@latest
         with:
           token: ${{ secrets.METRICS_TOKEN }}
@@ -79,7 +79,7 @@ jobs:
           plugin_stars: yes
           plugin_stars_limit: 4
 
-      - name: Generate profile activity dashboards
+      - name: Generate Complete 6-Panel Lifetime Telemetry Suite
         env:
           METRICS_TOKEN: ${{ secrets.METRICS_TOKEN }}
           GITHUB_USER: MRINALPRAKASHFSD
@@ -95,12 +95,11 @@ jobs:
           git config --local user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git config --local user.name "github-actions[bot]"
           git add \
-            README.md \
             metrics.svg \
             images/dashboard_overview.svg \
             images/dashboard_heatmap.svg \
             images/dashboard_charts.svg \
-            images/dashboard_commit_hours.svg \
+            images/dashboard_radar_hourly.svg \
             images/dashboard_languages.svg \
             images/dashboard_yoy_matrix.svg \
             images/github_stats.svg \
@@ -108,7 +107,7 @@ jobs:
           if git diff --staged --quiet; then
             echo "No telemetry changes to commit."
           else
-            git commit -m "chore(telemetry): refresh profile activity dashboards"
+            git commit -m "chore(telemetry): sync lifetime commits, private+public PRs, radar, clock & charts"
             git pull --rebase origin "${GITHUB_REF_NAME:-main}" || true
             git push
           fi

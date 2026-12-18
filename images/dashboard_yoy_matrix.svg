@@ -117,12 +117,12 @@
   </g>
   <g transform="translate(626.0, 239.0)">
     <rect x="0" y="0" width="98" height="50" rx="7" fill="#0f1520" stroke="#1e293b" stroke-width="1"/>
-    <text x="9" y="17" style="font: 700 8px -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; fill: #64748b; letter-spacing: 0.4px;">LINES ADDED / REMOVED</text>
-    <text x="9" y="37" style="font: 700 13.5px 'SFMono-Regular', Consolas, monospace; fill: #eab308;">+753k/−97k</text>
+    <text x="9" y="17" style="font: 700 8px -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; fill: #64748b; letter-spacing: 0.4px;">FOLLOWERS / STARS</text>
+    <text x="9" y="37" style="font: 700 13.5px 'SFMono-Regular', Consolas, monospace; fill: #eab308;">22 / 11★</text>
   </g>
   <g transform="translate(732.0, 239.0)">
     <rect x="0" y="0" width="98" height="50" rx="7" fill="#0f1520" stroke="#1e293b" stroke-width="1"/>
-    <text x="9" y="17" style="font: 700 8px -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; fill: #64748b; letter-spacing: 0.4px;">LANGUAGES</text>
-    <text x="9" y="37" style="font: 700 13.5px 'SFMono-Regular', Consolas, monospace; fill: #94a3b8;">19</text>
+    <text x="9" y="17" style="font: 700 8px -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; fill: #64748b; letter-spacing: 0.4px;">CODE VOLUME</text>
+    <text x="9" y="37" style="font: 700 13.5px 'SFMono-Regular', Consolas, monospace; fill: #94a3b8;">449 MB</text>
   </g>
 </svg>
