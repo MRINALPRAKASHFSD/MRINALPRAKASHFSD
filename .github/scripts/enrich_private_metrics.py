@@ -1686,83 +1686,6 @@ def generate_dashboard_yoy_matrix(out_path: Path, s: dict) -> None:
     validate_and_write_svg(out_path, svg)
 
 
-def tier_for(val: int, cuts: tuple[int, int, int]) -> tuple[str, str, str]:
-    """Returns (tier_label, primary_hex, bg_tint_rgba) for (S+, S, AA) thresholds."""
-    c_sp, c_s, c_aa = cuts
-    if val >= c_sp:
-        return "S+", "#fbbf24", "rgba(251, 191, 36, 0.12)"
-    if val >= c_s:
-        return "S", "#38bdf8", "rgba(56, 189, 248, 0.12)"
-    if val >= c_aa:
-        return "AA", "#c084fc", "rgba(192, 132, 252, 0.12)"
-    return "A", "#34d399", "rgba(52, 211, 153, 0.12)"
-
-
-def generate_dashboard_trophies(out_path: Path, s: dict) -> None:
-    """
-    Dashboard 7 (860 x 176):
-      Clean 7-Card Trophy & Milestone Shelf computed across ALL Public + Private + Org data.
-    """
-    items = [
-        ("Commits", fmt_int(s["commits"]), "Lifetime", s["commits"], (2000, 1000, 400)),
-        ("Code Reviews", fmt_int(s["prs_reviewed"]), "PRs Reviewed", s["prs_reviewed"], (250, 100, 30)),
-        ("Pull Requests", fmt_int(s["prs_opened"]), f"{s['prs_merged']} Merged", s["prs_opened"], (150, 70, 25)),
-        ("Repositories", fmt_int(s["total_repos"]), f"{s['orgs']} Orgs", s["total_repos"], (80, 40, 20)),
-        ("Best Streak", f"{s['longest_streak']}d", "Consecutive", s["longest_streak"], (300, 180, 90)),
-        ("Languages", fmt_int(s["distinct_langs"]), "Polyglot", s["distinct_langs"], (25, 15, 8)),
-        ("Issues", fmt_int(s["issues_opened"]), f"{s['issues_closed']} Closed", s["issues_opened"], (75, 25, 10)),
-    ]
-
-    cards_svg = []
-    x0 = 20.0
-    cw, ch = 109.0, 144.0
-    gap = 9.5
-
-    trophy_cup_path = (
-        "M5 2h10v3h2.5a1.5 1.5 0 0 1 1.5 1.5v1c0 2.2-1.6 4-3.7 4.4A5.01 5.01 0 0 1 11 14.9V17h3a1 1 0 1 1 0 2H6a1 1 0 1 1 0-2h3v-2.1a5.01 5.01 0 0 1-4.3-3C2.6 11.5 1 9.7 1 7.5v-1A1.5 1.5 0 0 1 2.5 5H5V2Zm-2 5v.5c0 1.2.8 2.2 2 2.5V7H3Zm14 0h-2v3c1.2-.3 2-1.3 2-2.5V7Z"
-    )
-
-    for idx, (title, val_str, sub_str, raw_val, cuts) in enumerate(items):
-        tier, col, tint = tier_for(raw_val, cuts)
-        cx = x0 + idx * (cw + gap)
-        cid = f"trClip{idx}"
-        cards_svg.append(
-            f"""
-  <g transform="translate({cx:.1f}, 16)">
-    <clipPath id="{cid}"><rect x="0" y="0" width="{cw:.0f}" height="{ch:.0f}" rx="10"/></clipPath>
-    <rect x="0" y="0" width="{cw:.0f}" height="{ch:.0f}" rx="10" class="bento"/>
-    <rect x="0" y="0" width="{cw:.0f}" height="3" fill="{col}" clip-path="url(#{cid})"/>
-
-    <!-- Trophy Emblem + Tier Pill -->
-    <circle cx="{cw / 2:.1f}" cy="34" r="18" fill="{tint}" stroke="{col}" stroke-opacity="0.35" stroke-width="1"/>
-    <g transform="translate({cw / 2 - 10:.1f}, 24)">
-      <path fill="{col}" d="{trophy_cup_path}"/>
-    </g>
-    <rect x="{cw / 2 + 7:.1f}" y="14" width="22" height="14" rx="7" fill="#0b0f17" stroke="{col}" stroke-width="1"/>
-    <text x="{cw / 2 + 18:.1f}" y="24" text-anchor="middle" style="font: 800 8.5px 'SFMono-Regular', Consolas, monospace; fill: {col};">{tier}</text>
-
-    <!-- Category, Value & Sublabel -->
-    <text x="{cw / 2:.1f}" y="73" text-anchor="middle" style="font: 600 11px -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; fill: #cbd5e1;">{html.escape(title)}</text>
-    <text x="{cw / 2:.1f}" y="101" text-anchor="middle" style="font: 800 19px 'SFMono-Regular', Consolas, monospace; fill: #ffffff;">{html.escape(val_str)}</text>
-    <text x="{cw / 2:.1f}" y="125" text-anchor="middle" style="font: 500 10px -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; fill: {col};">{html.escape(sub_str)}</text>
-  </g>"""
-        )
-
-    svg = f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 176" width="860" height="176">
-  <defs>
-    <linearGradient id="trBg" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#0b0f17"/>
-      <stop offset="100%" stop-color="#0e1420"/>
-    </linearGradient>
-  </defs>
-  <style>{COMMON_SVG_STYLE}</style>
-  <rect x="1" y="1" width="858" height="174" rx="14" fill="url(#trBg)" stroke="#233044" stroke-width="1.4"/>
-  {''.join(cards_svg)}
-</svg>
-"""
-    validate_and_write_svg(out_path, svg)
-
-
 def generate_compact_legacy_cards(stats_path: Path, langs_path: Path, s: dict) -> None:
     rank, pct = compute_rank(s)
     r_g = 40.0
@@ -1961,7 +1884,6 @@ def main() -> None:
     generate_dashboard_radar_hourly(images_dir / "dashboard_radar_hourly.svg", stats)
     generate_dashboard_languages(images_dir / "dashboard_languages.svg", stats)
     generate_dashboard_yoy_matrix(images_dir / "dashboard_yoy_matrix.svg", stats)
-    generate_dashboard_trophies(images_dir / "dashboard_trophies.svg", stats)
     generate_compact_legacy_cards(images_dir / "github_stats.svg", images_dir / "top_langs.svg", stats)
     patch_metrics_svg(metrics_svg_path, stats)
 

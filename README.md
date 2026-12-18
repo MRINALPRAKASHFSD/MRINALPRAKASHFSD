@@ -1,11 +1,21 @@
-<!-- HEADER -->
+<!-- HEADER BANNER -->
 <div align="center">
 
-[![Header](https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:15458a,100:00d4ff&height=210&section=header&text=MRINAL%20PRAKASH&fontSize=58&fontColor=ffffff&fontAlignY=37&desc=Full-Stack%20Software%20Developer%20%C2%B7%20New%20Delhi%2C%20India&descSize=16&descColor=a0c4e8&descAlignY=59&animation=fadeIn)](https://github.com/MRINALPRAKASHFSD)
+[![Header](https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:1755a7,100:00e5ff&height=220&section=header&text=MRINAL%20PRAKASH&fontSize=60&fontColor=ffffff&fontAlignY=38&desc&descSize=16&descColor=a0c4e8&descAlignY=60&animation=fadeIn)](https://github.com/MRINALPRAKASHFSD)
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&duration=3000&pause=900&color=38BDF8&center=true&vCenter=true&width=680&lines=Full-Stack+Software+Developer;TypeScript+%C2%B7+Go+%C2%B7+Python+%C2%B7+React+%C2%B7+Next.js+%C2%B7+Node.js;Managing+Director+%40+eOzka;Chapter+President+%40+GeekRoom+KRMU;Web+Applications+%C2%B7+Backend+APIs+%C2%B7+Cloud+Infrastructure)](https://github.com/MRINALPRAKASHFSD)
+</div>
+
+<!-- TYPING ANIMATION -->
+<div align="center">
+
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=800&color=00E5FF&center=true&vCenter=true&width=700&lines=Full-Stack+Software+Developer;MERN+%7C+MEAN+%7C+JAMstack+%7C+Cloud-Native;Building+Solutions+Founders+Trust;Chapter+President+%40+GeekRoom+KRMU;Managing+Director+%40+eOzka;Open+to+Freelance+%26+Startup+Collabs)](https://github.com/MRINALPRAKASHFSD)
+
+</div>
 
 <br/>
+
+<!-- SOCIAL BUTTONS -->
+<div align="center">
 
 [![LinkedIn](https://img.shields.io/badge/LINKEDIN-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/mrinal-prakash-fullstackdeveloper/)
 [![GitHub](https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/MRINALPRAKASHFSD)
@@ -13,7 +23,12 @@
 [![Instagram](https://img.shields.io/badge/INSTAGRAM-E4405F?style=for-the-badge&logo=instagram&logoColor=white)](https://instagram.com/mrinal.prakash)
 [![Gmail](https://img.shields.io/badge/GMAIL-D14836?style=for-the-badge&logo=gmail&logoColor=white)](mailto:prakashmrinal9@gmail.com)
 
+</div>
+
 <br/>
+
+<!-- PROFILE COUNTERS -->
+<div align="center">
 
 ![Profile Views](https://komarev.com/ghpvc/?username=MRINALPRAKASHFSD&style=flat-square&color=1755a7&label=Profile+Views)
 &nbsp;
@@ -25,184 +40,190 @@
 
 ---
 
-## About Me
+## 🧠 About Me
 
 ```yaml
-# mrinal.yaml
+# ── mrinal.config.yaml ─────────────────────────────────────
 
-name       : "Mrinal Prakash"
-role       : "Full-Stack Software Developer"
-location   : "New Delhi, India (UTC+05:30)"
-education  : "B.Tech in Computer Science · K.R. Mangalam University (2024–2028)"
+name        : "Mrinal Prakash"
+alias       : "Late-Night Builder"
+pronouns    : "He / Him"
+location    : "Delhi, India 🇮🇳"
+
+motto: >
+  "I don't just code.
+   I build scalable solutions
+   that founders trust."
 
 currently:
-  - role   : "Managing Director & Vice Chairperson"
-    org    : "eOzka"
-    since  : "Apr 2026"
+  - role  : "Chapter President"
+    org   : "GeekRoom KRMU"
+    since : "Jun 2026"
 
-  - role   : "Chapter President"
-    org    : "GeekRoom KRMU"
-    since  : "Jun 2026"
+  - role  : "Managing Director & Vice Chairperson"
+    org   : "eOzka"
+    since : "Apr 2026"
 
-  - role   : "Student Ambassador"
-    org    : "CoE Cloud Computing, KRMU"
-    since  : "Jan 2026"
+  - role  : "Student Ambassador"
+    org   : "CoE Cloud Computing, KRMU"
+    since : "Jan 2026"
 
-languages  : ["TypeScript", "JavaScript", "Go", "Python", "Java"]
-stack      : ["React", "Next.js", "Node.js", "PostgreSQL", "MongoDB", "Docker", "AWS"]
-
-open_to    : ["Freelance & startup engineering", "Software engineering internships", "Open source"]
-contact    : "prakashmrinal9@gmail.com"
+open_to:
+  - Freelance Projects & Startup Collabs
+  - High-Impact Internships
+  - Technical Leadership Roles
+  - Open-Source Contributions
 ```
 
 ---
 
-## GitHub Activity & Metrics
-
-<sub>Synced automatically every 12 hours across public, private, and organization repositories.</sub>
-
-<br/><br/>
+## 🛠️ Tech Arsenal
 
 <div align="center">
-  <img src="images/dashboard_overview.svg" width="850" alt="Overview: lifetime commits, pull requests, reviews, repositories, streaks" />
-  <br/><br/>
-  <img src="images/dashboard_heatmap.svg" width="850" alt="52-week contribution heatmap" />
-  <br/><br/>
-  <img src="images/dashboard_charts.svg" width="850" alt="Contributions over the last 12 months and by weekday" />
-  <br/><br/>
-  <img src="images/dashboard_radar_hourly.svg" width="850" alt="Activity balance and commits by hour (IST)" />
-  <br/><br/>
-  <img src="images/dashboard_languages.svg" width="850" alt="Top 10 languages and activity breakdown" />
-  <br/><br/>
-  <img src="images/dashboard_yoy_matrix.svg" width="850" alt="Contributions by quarter and full metrics table" />
+
+### 🎨 Frontend & UI
+<img src="images/tech_frontend.svg" alt="Frontend Tech" />
+
+### ⚙️ Backend & API
+<img src="images/tech_backend.svg" alt="Backend Tech" />
+
+### 🗄️ Data & AI
+<img src="images/tech_data_ai.svg" alt="Data & AI" />
+
+### 🚀 DevOps & Tools
+<img src="images/tech_tools.svg" alt="DevOps Tools" />
+
 </div>
 
 ---
 
-## Contribution Skyline & Notable Work
+## 📊 GitHub Analytics
 
 <div align="center">
-  <img src="metrics.svg" width="850" alt="3D isometric contribution calendar, issue and PR status, notable contributions" />
+  <img src="images/dashboard_overview.svg" width="850" alt="GitHub Overview (Public + Private)" />
+  <br/><br/>
+  <img src="images/dashboard_heatmap.svg" width="850" alt="Contribution Heatmap (Public + Private)" />
+  <br/><br/>
+  <img src="images/dashboard_charts.svg" width="850" alt="12-Month Contribution Velocity & Weekday Breakdown" />
+  <br/><br/>
+  <img src="images/dashboard_radar_hourly.svg" width="850" alt="Activity Balance & Commits by Hour" />
+  <br/><br/>
+  <img src="images/dashboard_languages.svg" width="850" alt="Languages & Activity Breakdown" />
+  <br/><br/>
+  <img src="images/dashboard_yoy_matrix.svg" width="850" alt="Quarterly Contributions & Full Metrics Matrix" />
 </div>
 
 ---
 
-## Trophies & Achievements
+## 📊 Deep Metrics & Habits
 
 <div align="center">
-  <img src="images/dashboard_trophies.svg" width="850" alt="GitHub Trophies across public and private repositories" />
+  <img src="metrics.svg" alt="GitHub Metrics" width="850" />
+</div>
+
+---
+
+## 🏆 GitHub Trophies
+
+<div align="center">
+
+[![Trophies](https://github-profile-trophies.vercel.app/?username=MRINALPRAKASHFSD&theme=darkhub&no-frame=true&no-bg=true&margin-w=6&column=9)](https://github.com/MRINALPRAKASHFSD)
+
+</div>
+
+---
+
+## 🎖️ GitHub Achievements & Badges
+
+<div align="center">
+
+  <a href="https://github.com/MRINALPRAKASHFSD?achievement=pull-shark&tab=achievements">
+    <img src="https://github.githubassets.com/assets/pull-shark-default-498c279a747d.png" width="95" height="95" alt="Pull Shark Achievement" title="Pull Shark — Opened pull requests that have been merged" />
+  </a>
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  <a href="https://github.com/MRINALPRAKASHFSD?achievement=pair-extraordinaire&tab=achievements">
+    <img src="https://github.githubassets.com/assets/pair-extraordinaire-default-579438a20e01.png" width="95" height="95" alt="Pair Extraordinaire Achievement" title="Pair Extraordinaire — Coauthored commits on merged pull requests" />
+  </a>
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  <a href="https://github.com/MRINALPRAKASHFSD?achievement=yolo&tab=achievements">
+    <img src="https://github.githubassets.com/assets/yolo-default-be0bbff04951.png" width="95" height="95" alt="YOLO Achievement" title="YOLO — Merged a PR without code review" />
+  </a>
+  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
+  <a href="https://github.com/MRINALPRAKASHFSD?achievement=quickdraw&tab=achievements">
+    <img src="https://github.githubassets.com/assets/quickdraw-default-39c6aec8ff89.png" width="95" height="95" alt="Quickdraw Achievement" title="Quickdraw — Closed an issue or PR within 5 minutes" />
+  </a>
 
   <br/><br/>
 
-  <table>
-    <tr>
-      <td align="center" width="185">
-        <br/>
-        <a href="https://github.com/MRINALPRAKASHFSD?achievement=pull-shark&tab=achievements">
-          <img src="https://github.githubassets.com/assets/pull-shark-default-498c279a747d.png" width="76" height="76" alt="Pull Shark" />
-        </a>
-        <br/><b>Pull Shark ×2</b>
-        <br/><sub>Merged pull requests</sub>
-        <br/><br/>
-      </td>
-      <td align="center" width="185">
-        <br/>
-        <a href="https://github.com/MRINALPRAKASHFSD?achievement=pair-extraordinaire&tab=achievements">
-          <img src="https://github.githubassets.com/assets/pair-extraordinaire-default-579438a20e01.png" width="76" height="76" alt="Pair Extraordinaire" />
-        </a>
-        <br/><b>Pair Extraordinaire</b>
-        <br/><sub>Co-authored merged PRs</sub>
-        <br/><br/>
-      </td>
-      <td align="center" width="185">
-        <br/>
-        <a href="https://github.com/MRINALPRAKASHFSD?achievement=quickdraw&tab=achievements">
-          <img src="https://github.githubassets.com/assets/quickdraw-default-39c6aec8ff89.png" width="76" height="76" alt="Quickdraw" />
-        </a>
-        <br/><b>Quickdraw</b>
-        <br/><sub>Closed issue/PR under 5m</sub>
-        <br/><br/>
-      </td>
-      <td align="center" width="185">
-        <br/>
-        <a href="https://github.com/MRINALPRAKASHFSD?achievement=yolo&tab=achievements">
-          <img src="https://github.githubassets.com/assets/yolo-default-be0bbff04951.png" width="76" height="76" alt="YOLO" />
-        </a>
-        <br/><b>YOLO</b>
-        <br/><sub>Direct merge</sub>
-        <br/><br/>
-      </td>
-    </tr>
-  </table>
+  <a href="https://github.com/MRINALPRAKASHFSD">
+    <img src="https://img.shields.io/badge/GitHub-PRO_Member-8957E5?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Pro" />
+  </a>
+  &nbsp;
+  <a href="https://github.com/MRINALPRAKASHFSD?achievement=pull-shark&tab=achievements">
+    <img src="https://img.shields.io/badge/Achievement-Pull_Shark_x2-00E5FF?style=for-the-badge&logo=github&logoColor=white" alt="Pull Shark" />
+  </a>
+  &nbsp;
+  <a href="https://github.com/MRINALPRAKASHFSD?achievement=pair-extraordinaire&tab=achievements">
+    <img src="https://img.shields.io/badge/Achievement-Pair_Extraordinaire-34D399?style=for-the-badge&logo=github&logoColor=white" alt="Pair Extraordinaire" />
+  </a>
+  &nbsp;
+  <a href="https://github.com/MRINALPRAKASHFSD?achievement=yolo&tab=achievements">
+    <img src="https://img.shields.io/badge/Achievement-YOLO-FF69B4?style=for-the-badge&logo=github&logoColor=white" alt="YOLO" />
+  </a>
+  &nbsp;
+  <a href="https://github.com/MRINALPRAKASHFSD?achievement=quickdraw&tab=achievements">
+    <img src="https://img.shields.io/badge/Achievement-Quickdraw-F59E0B?style=for-the-badge&logo=github&logoColor=white" alt="Quickdraw" />
+  </a>
+  &nbsp;
+  <a href="https://github.com/MRINALPRAKASHFSD">
+    <img src="https://img.shields.io/badge/Rank-Super_Committer_S%2B-FFB800?style=for-the-badge&logo=git&logoColor=white" alt="Super Committer" />
+  </a>
+
 </div>
 
 ---
 
-## Tech Stack
-
-<div align="center">
-<table>
-  <tr>
-    <td align="center" width="50%">
-      <h4>Frontend</h4>
-      <img src="images/tech_frontend.svg" alt="Frontend" />
-    </td>
-    <td align="center" width="50%">
-      <h4>Backend</h4>
-      <img src="images/tech_backend.svg" alt="Backend" />
-    </td>
-  </tr>
-  <tr>
-    <td align="center" width="50%">
-      <h4>Data &amp; AI</h4>
-      <img src="images/tech_data_ai.svg" alt="Data & AI" />
-    </td>
-    <td align="center" width="50%">
-      <h4>DevOps &amp; Tools</h4>
-      <img src="images/tech_tools.svg" alt="DevOps & Tools" />
-    </td>
-  </tr>
-</table>
-</div>
-
----
-
-## LeetCode
+## 🧩 LeetCode
 
 <div align="center">
 
 [![LeetCode Stats](https://leetcard.jacoblin.cool/Mrinalprakash9?theme=dark&font=Nunito&ext=heatmap&border=0&radius=10)](https://leetcode.com/u/Mrinalprakash9/)
 
-**583 solved** &nbsp;·&nbsp; Easy 168 &nbsp;·&nbsp; Medium 316 &nbsp;·&nbsp; Hard 99 &nbsp;·&nbsp; Rank #143,107
+</div>
+
+> **583 problems solved** &nbsp;·&nbsp; Easy: **168** &nbsp;·&nbsp; Medium: **316** &nbsp;·&nbsp; Hard: **99** &nbsp;·&nbsp; Rank: **#143,107**
+
+---
+
+## 💼 Experience Timeline
+
+<div align="center">
+  <img src="images/experience.svg" alt="Animated Experience Timeline" width="850" />
+</div>
+
+---
+
+## 🐍 Contribution Snake
+
+<div align="center">
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MRINALPRAKASHFSD/MRINALPRAKASHFSD/output/github-snake-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MRINALPRAKASHFSD/MRINALPRAKASHFSD/output/github-snake.svg">
+  <img alt="Snake animation" src="https://raw.githubusercontent.com/MRINALPRAKASHFSD/MRINALPRAKASHFSD/output/github-snake-dark.svg" width="850">
+</picture>
 
 </div>
 
 ---
 
-## Experience
-
-<div align="center">
-  <img src="images/experience.svg" alt="Experience timeline" width="850" />
-</div>
-
----
-
-## Contribution Snake
-
-<div align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/MRINALPRAKASHFSD/MRINALPRAKASHFSD/output/github-snake-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/MRINALPRAKASHFSD/MRINALPRAKASHFSD/output/github-snake.svg">
-    <img alt="Contribution snake" src="https://raw.githubusercontent.com/MRINALPRAKASHFSD/MRINALPRAKASHFSD/output/github-snake-dark.svg" width="850">
-  </picture>
-</div>
-
----
-
+<!-- FOOTER -->
 <div align="center">
 
-[![Footer](https://capsule-render.vercel.app/api?type=waving&color=0:00d4ff,50:15458a,100:0d1117&height=110&section=footer)](https://github.com/MRINALPRAKASHFSD)
+[![Footer](https://capsule-render.vercel.app/api?type=waving&color=0:00e5ff,50:1755a7,100:0d1117&height=120&section=footer)](https://github.com/MRINALPRAKASHFSD)
 
-**prakashmrinal9@gmail.com** &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/mrinal-prakash-fullstackdeveloper/) &nbsp;·&nbsp; New Delhi, India
+**prakashmrinal9@gmail.com** &nbsp;·&nbsp; [github.com/MRINALPRAKASHFSD](https://github.com/MRINALPRAKASHFSD) &nbsp;·&nbsp; South Delhi, India 🇮🇳
+
+![Visitor Badge](https://komarev.com/ghpvc/?username=MRINALPRAKASHFSD&style=flat-square&color=00e5ff&label=Total+Profile+Visits)
 
 </div>
