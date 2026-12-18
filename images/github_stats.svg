@@ -49,7 +49,8 @@
   <g transform="translate(414, 132)">
     <circle cx="0" cy="0" r="40.0" fill="none" stroke="#1e293b" stroke-width="6.5"/>
     <circle cx="0" cy="0" r="40.0" fill="none" stroke="#00e5ff" stroke-width="6.5"
-            stroke-linecap="round" stroke-dasharray="251.33" stroke-dashoffset="10.05" transform="rotate(-90)"/>
-    <text x="0" y="6" text-anchor="middle" style="font: 800 22px -apple-system, sans-serif; fill: #fff;">S+</text>
+            stroke-linecap="round" stroke-dasharray="251.33" stroke-dashoffset="47.75" transform="rotate(-90)"/>
+    <text x="0" y="5" text-anchor="middle" style="font: 800 20px -apple-system, sans-serif; fill: #fff;">81%</text>
+    <text x="0" y="19" text-anchor="middle" style="font: 700 7px -apple-system, sans-serif; fill: #94a3b8;">ACTIVE DAYS</text>
   </g>
 </svg>

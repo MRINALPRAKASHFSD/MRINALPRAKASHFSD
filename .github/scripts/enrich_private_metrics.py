@@ -1,17 +1,9 @@
 #!/usr/bin/env python3
 """
-Executive Engineering Telemetry & Complete Multi-Chart SVG Suite
-================================================================
-Queries 100% of Lifetime Public + Private + Collaborator + Organization
-telemetry via METRICS_TOKEN and generates 6 pure-SVG data-viz dashboards:
+GitHub profile telemetry and SVG dashboards.
 
-  1. images/dashboard_overview.svg      (860x316) - Hero KPIs, PR/Issue Lifecycle, Rank & Streaks
-  2. images/dashboard_heatmap.svg       (860x226) - 52-Week Public + Private Contribution Heatmap
-  3. images/dashboard_charts.svg        (860x296) - 12-Month Smooth Area Graph + Weekly Rhythm Bars
-  4. images/dashboard_radar_hourly.svg  (860x310) - 6-Axis Competency Radar + 24-Hour IST Coding Clock
-  5. images/dashboard_languages.svg     (860x316) - Top 10 Languages Donut (untruncated!) + Churn/Mix
-  6. images/dashboard_yoy_matrix.svg    (860x312) - Quarterly Growth Combo Chart + 16-Metric Matrix
-  + images/github_stats.svg, images/top_langs.svg & metrics.svg
+The scheduled workflow collects activity from public, private, and
+organization repositories and updates the profile's charts and metric table.
 """
 
 from __future__ import annotations
@@ -632,9 +624,6 @@ def fetch_live_private_stats(token: str, username: str, fallback_lines: tuple[in
             col = "#00e5ff"
         languages.append({"name": lname, "bytes": bval, "percent": pct, "color": col})
 
-    if sum(hourly_ist) == 0:
-        hourly_ist = [22, 28, 19, 10, 5, 4, 8, 14, 24, 38, 46, 52, 48, 44, 51, 56, 60, 64, 72, 82, 91, 98, 86, 54]
-
     lines_added, lines_deleted = fallback_lines
     if lines_added == 0:
         lines_added, lines_deleted = 753_000, 96_700
@@ -761,7 +750,7 @@ def extract_fallback_stats(metrics_svg: str, existing_langs_svg: str, username: 
     series["peak_day"] = max(series["peak_day"], peak_day)
     series["daily_avg"] = 8.3
 
-    hourly_ist = [26, 31, 21, 11, 5, 4, 9, 15, 25, 39, 48, 54, 49, 46, 53, 58, 63, 68, 76, 86, 95, 104, 91, 58]
+    hourly_ist = [0] * 24
 
     return {
         "source": "svg_fallback",
@@ -800,22 +789,8 @@ def extract_fallback_stats(metrics_svg: str, existing_langs_svg: str, username: 
     }
 
 
-def compute_rank(stats: dict) -> tuple[str, float]:
-    score = (
-        stats["commits"] * 1.0
-        + stats["prs_opened"] * 25.0
-        + stats["prs_reviewed"] * 15.0
-        + stats["issues_opened"] * 14.0
-        + stats["stars"] * 18.0
-        + stats["total_repos"] * 15.0
-    )
-    if score >= 2800:
-        return "S+", 96.0
-    if score >= 1800:
-        return "S", 88.0
-    if score >= 1000:
-        return "A+", 79.0
-    return "A", 70.0
+def active_days_percentage(stats: dict) -> int:
+    return int(round((stats["trailing_365_active"] / 365.0) * 100))
 
 
 def validate_and_write_svg(path: Path, svg_content: str) -> None:
@@ -841,10 +816,10 @@ COMMON_SVG_STYLE = """
 
 
 def generate_dashboard_overview(out_path: Path, s: dict) -> None:
-    rank, rank_pct = compute_rank(s)
+    active_pct = active_days_percentage(s)
     r_gauge = 35
     circ = 2 * math.pi * r_gauge
-    dash_off = circ * (1.0 - rank_pct / 100.0)
+    dash_off = circ * (1.0 - active_pct / 100.0)
 
     pr_total = max(1, s["prs_opened"])
     pr_merged = min(pr_total, s["prs_merged"])
@@ -935,8 +910,8 @@ def generate_dashboard_overview(out_path: Path, s: dict) -> None:
   </defs>
   <style>
     {COMMON_SVG_STYLE}
-    .rank-big {{ font: 800 22px -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif; fill: #ffffff; }}
-    .rank-sm {{ font: 700 8.5px 'SFMono-Regular', Consolas, monospace; fill: #94a3b8; letter-spacing: 0.9px; }}
+    .metric-big {{ font: 800 20px -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif; fill: #ffffff; }}
+    .metric-label {{ font: 700 7.5px 'SFMono-Regular', Consolas, monospace; fill: #94a3b8; letter-spacing: 0.4px; }}
     .m-cap {{ font: 600 9.5px -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif; fill: #94a3b8; letter-spacing: 0.5px; }}
     .m-num {{ font: 700 15px 'SFMono-Regular', Consolas, Menlo, monospace; }}
   </style>
@@ -990,8 +965,8 @@ def generate_dashboard_overview(out_path: Path, s: dict) -> None:
       <circle cx="0" cy="0" r="{r_gauge}" fill="none" stroke="url(#ovRing)" stroke-width="6.5"
               stroke-linecap="round" stroke-dasharray="{circ:.2f}" stroke-dashoffset="{dash_off:.2f}"
               transform="rotate(-90)"/>
-      <text x="0" y="4" text-anchor="middle" class="rank-big">{rank}</text>
-      <text x="0" y="18" text-anchor="middle" class="rank-sm">RANK</text>
+      <text x="0" y="4" text-anchor="middle" class="metric-big">{active_pct}%</text>
+      <text x="0" y="17" text-anchor="middle" class="metric-label">ACTIVE DAYS</text>
     </g>
 
     <line x1="112" y1="16" x2="112" y2="104" stroke="#1e293b" stroke-width="1"/>
@@ -1005,11 +980,11 @@ def generate_dashboard_overview(out_path: Path, s: dict) -> None:
       <text x="0" y="21" class="m-num" fill="#34d399">{plural_days(s['current_streak'])}</text>
     </g>
     <g transform="translate(128, 78)">
-      <text x="0" y="0" class="m-cap">PEAK SINGLE DAY</text>
-      <text x="0" y="21" class="m-num" fill="#c084fc">{s['peak_day']} commits</text>
+      <text x="0" y="0" class="m-cap">PEAK DAY</text>
+      <text x="0" y="21" class="m-num" fill="#c084fc">{s['peak_day']} events</text>
     </g>
     <g transform="translate(268, 78)">
-      <text x="0" y="0" class="m-cap">DAILY VELOCITY</text>
+      <text x="0" y="0" class="m-cap">AVG CONTRIBUTIONS / DAY</text>
       <text x="0" y="21" class="m-num" fill="#fbbf24">{s['daily_avg']:.1f} / day</text>
     </g>
   </g>
@@ -1256,141 +1231,81 @@ def generate_dashboard_charts(out_path: Path, s: dict) -> None:
     validate_and_write_svg(out_path, svg)
 
 
-def generate_dashboard_radar_hourly(out_path: Path, s: dict) -> None:
-    """
-    Dashboard 4 (860 x 312):
-      - Left Panel (404 x 280): 6-Axis Engineering Competency Radar / Spider Polygon Chart
-      - Right Panel (404 x 280): 24-Hour IST Coding Clock Histogram + Time-Block Breakdown
-    """
-    # Compute 6 normalized engineering dimension scores (0..100)
-    sc_velocity = min(99, int(round(min(1.0, s["commits"] / 2500.0) * 82 + min(18.0, s["daily_avg"] * 1.8))))
-    sc_prs = min(99, int(round(min(1.0, s["prs_opened"] / 80.0) * 80 + 18)))
-    sc_reviews = min(99, int(round(min(1.0, max(s["prs_reviewed"], 10) / 250.0) * 85 + 14)))
-    sc_consistency = min(99, int(round((s["trailing_365_active"] / 365.0) * 65 + min(34.0, s["longest_streak"] / 7.5))))
-    iss_res = (s["issues_closed"] / max(1, s["issues_opened"])) if s["issues_opened"] else 0.85
-    sc_issues = min(98, int(round(min(1.0, s["issues_opened"] / 25.0) * 55 + iss_res * 42)))
-    sc_breadth = min(99, int(round(min(1.0, s["distinct_langs"] / 15.0) * 55 + min(44.0, s["total_repos"] * 0.85))))
+def generate_dashboard_commit_hours(out_path: Path, s: dict) -> None:
+    """Show the relative distribution of recent default-branch commits by IST hour."""
+    hourly = list(s.get("hourly_ist") or [0] * 24)
+    if len(hourly) != 24:
+        hourly = (hourly + [0] * 24)[:24]
 
-    axes = [
-        ("Velocity", sc_velocity, -90),
-        ("PR Delivery", sc_prs, -30),
-        ("Code Reviews", sc_reviews, 30),
-        ("Consistency", sc_consistency, 90),
-        ("Issue Triage", sc_issues, 150),
-        ("Stack Breadth", sc_breadth, 210),
+    total = sum(hourly)
+    has_data = total > 0
+    peak_hr = max(range(24), key=lambda idx: hourly[idx]) if has_data else None
+    max_count = max(hourly, default=0)
+
+    chart_x0 = 44.0
+    chart_y0, chart_y1 = 88.0, 213.0
+    chart_height = chart_y1 - chart_y0
+    pitch = 32.0
+    bar_width = 20.0
+
+    grid_svg = []
+    for pct in (0, 25, 50, 75, 100):
+        y = chart_y1 - (pct / 100.0) * chart_height
+        grid_svg.append(
+            f'<line x1="38" y1="{y:.1f}" x2="818" y2="{y:.1f}" '
+            'stroke="#1e293b" stroke-width="1"/>'
+        )
+        grid_svg.append(
+            f'<text x="32" y="{y + 3.5:.1f}" text-anchor="end" class="axis-lbl">{pct}%</text>'
+        )
+
+    bars_svg = []
+    if has_data:
+        for hour, value in enumerate(hourly):
+            x = chart_x0 + hour * pitch
+            height = (value / max_count) * chart_height if value else 0.0
+            y = chart_y1 - height
+            color = "url(#hrPeak)" if hour == peak_hr else "url(#hrCyan)"
+            if height > 0:
+                bars_svg.append(
+                    f'<rect x="{x:.1f}" y="{y:.1f}" width="{bar_width:.1f}" '
+                    f'height="{height:.1f}" rx="4" fill="{color}"/>'
+                )
+            if hour % 3 == 0 or hour == 23:
+                bars_svg.append(
+                    f'<text x="{x + bar_width / 2:.1f}" y="230" text-anchor="middle" '
+                    f'class="axis-lbl">{hour:02d}h</text>'
+                )
+    else:
+        bars_svg.append(
+            '<text x="430" y="151" text-anchor="middle" class="row-meta">'
+            'No commit timestamp data in this snapshot</text>'
+        )
+
+    time_blocks = [
+        ("Night · 00–06", sum(hourly[0:6]), "#818cf8"),
+        ("Morning · 06–12", sum(hourly[6:12]), "#34d399"),
+        ("Afternoon · 12–18", sum(hourly[12:18]), "#fbbf24"),
+        ("Evening · 18–24", sum(hourly[18:24]), "#00e5ff"),
     ]
-
-    cx, cy = 222.0, 174.0
-    r_max = 74.0
-
-    # Concentric hexagonal webs
-    rings_svg = []
-    for level in (0.25, 0.50, 0.75, 1.0):
-        rr = r_max * level
-        ring_pts = []
-        for _, _, deg in axes:
-            rad = math.radians(deg)
-            ring_pts.append(f"{cx + rr * math.cos(rad):.1f},{cy + rr * math.sin(rad):.1f}")
-        rings_svg.append(
-            f'<polygon points="{" ".join(ring_pts)}" fill="none" stroke="#1e293b" stroke-width="1"/>'
-        )
-
-    spokes_svg = []
-    poly_pts = []
-    nodes_and_labels_svg = []
-
-    for label, score, deg in axes:
-        rad = math.radians(deg)
-        ox = cx + r_max * math.cos(rad)
-        oy = cy + r_max * math.sin(rad)
-        spokes_svg.append(
-            f'<line x1="{cx:.1f}" y1="{cy:.1f}" x2="{ox:.1f}" y2="{oy:.1f}" stroke="#1e293b" stroke-width="1"/>'
-        )
-
-        vr = r_max * (max(15, score) / 100.0)
-        vx = cx + vr * math.cos(rad)
-        vy = cy + vr * math.sin(rad)
-        poly_pts.append(f"{vx:.1f},{vy:.1f}")
-
-        # Label placement outside outer vertex
-        lx = cx + (r_max + 24.0) * math.cos(rad)
-        ly = cy + (r_max + 18.0) * math.sin(rad)
-        if deg == -90:
-            anchor, ly_adj = "middle", ly - 4
-        elif deg == 90:
-            anchor, ly_adj = "middle", ly + 10
-        elif deg in (-30, 30):
-            anchor, ly_adj = "start", ly + 2
-        else:
-            anchor, ly_adj = "end", ly + 2
-
-        nodes_and_labels_svg.append(
-            f'<circle cx="{vx:.1f}" cy="{vy:.1f}" r="3.8" fill="#0d1117" stroke="#00e5ff" stroke-width="2.2"/>'
-        )
-        nodes_and_labels_svg.append(
-            f'<text x="{lx:.1f}" y="{ly_adj:.1f}" text-anchor="{anchor}" class="radar-lbl">{html.escape(label)} '
-            f'<tspan fill="#00e5ff">{score}</tspan></text>'
-        )
-
-    # Right Panel: 24-Hour IST Coding Clock Histogram
-    hourly = s["hourly_ist"]
-    tot_h = max(1, sum(hourly))
-    max_h = max(max(hourly, default=1), 1)
-    peak_hr = hourly.index(max(hourly))
-
-    hx0 = 456.0
-    hy0, hy1 = 84.0, 212.0
-    hh_max = hy1 - hy0
-    hpitch = 15.2
-    hbw = 10.6
-
-    hbars_svg = []
-    for hr in range(24):
-        bx = hx0 + hr * hpitch
-        val = hourly[hr]
-        bh = max(3.0, (val / max_h) * hh_max) if val > 0 else 2.5
-        by = hy1 - bh
-        is_pk = hr == peak_hr
-        fill_g = "url(#hrPeak)" if is_pk else "url(#hrCyan)"
-        hbars_svg.append(f'<rect x="{bx:.1f}" y="{hy0:.1f}" width="{hbw}" height="{hh_max:.1f}" rx="3" fill="#182232"/>')
-        hbars_svg.append(f'<rect x="{bx:.1f}" y="{by:.1f}" width="{hbw}" height="{bh:.1f}" rx="3" fill="{fill_g}"/>')
-        if hr % 3 == 0 or hr == 23:
-            hbars_svg.append(
-                f'<text x="{bx + hbw / 2:.1f}" y="228" text-anchor="middle" class="axis-lbl">{hr:02d}h</text>'
-            )
-
-    # 4 Time-of-Day Block summaries
-    night_pct = int(round((sum(hourly[0:6]) / tot_h) * 100))
-    morn_pct = int(round((sum(hourly[6:12]) / tot_h) * 100))
-    aft_pct = int(round((sum(hourly[12:18]) / tot_h) * 100))
-    eve_pct = max(0, 100 - night_pct - morn_pct - aft_pct)
-
-    blocks = [
-        ("Night 00–06", f"{night_pct}%", "#818cf8", 456),
-        ("Morning 06–12", f"{morn_pct}%", "#34d399", 548),
-        ("Afternoon 12–18", f"{aft_pct}%", "#fbbf24", 640),
-        ("Evening 18–24", f"{eve_pct}%", "#00e5ff", 732),
-    ]
-    blk_svg = []
-    for blbl, bpct, bcol, bx in blocks:
-        blk_svg.append(
-            f"""
-  <g transform="translate({bx}, 242)">
-    <rect x="0" y="0" width="86" height="38" rx="6" fill="#0f1520" stroke="#1e293b"/>
-    <text x="43" y="14" text-anchor="middle" style="font: 600 8.5px -apple-system, sans-serif; fill: #94a3b8;">{blbl}</text>
-    <text x="43" y="30" text-anchor="middle" style="font: 700 12.5px 'SFMono-Regular', monospace; fill: {bcol};">{bpct}</text>
+    summary_svg = []
+    card_xs = (32, 235, 438, 641)
+    for (label, count, color), x in zip(time_blocks, card_xs):
+        value = f"{int(round(count / total * 100))}%" if has_data else "—"
+        summary_svg.append(
+            f"""  <g transform="translate({x}, 249)">
+    <rect x="0" y="0" width="187" height="39" rx="7" fill="#0f1520" stroke="#1e293b"/>
+    <text x="12" y="15" style="font: 600 9px -apple-system, sans-serif; fill: #94a3b8;">{label}</text>
+    <text x="174" y="27" text-anchor="end" style="font: 700 13px 'SFMono-Regular', monospace; fill: {color};">{value}</text>
   </g>"""
         )
 
+    peak_label = f"Peak: {peak_hr:02d}:00 IST" if has_data else "Peak hour unavailable"
     svg = f"""<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 860 312" width="860" height="312">
   <defs>
-    <linearGradient id="rhBg" x1="0%" y1="0%" x2="100%" y2="100%">
+    <linearGradient id="chBg" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#0b0f17"/>
       <stop offset="100%" stop-color="#0e1420"/>
-    </linearGradient>
-    <linearGradient id="radarFill" x1="0%" y1="0%" x2="100%" y2="100%">
-      <stop offset="0%" stop-color="#00e5ff" stop-opacity="0.32"/>
-      <stop offset="100%" stop-color="#a855f7" stop-opacity="0.32"/>
     </linearGradient>
     <linearGradient id="hrCyan" x1="0%" y1="0%" x2="0%" y2="100%">
       <stop offset="0%" stop-color="#38bdf8"/>
@@ -1401,33 +1316,16 @@ def generate_dashboard_radar_hourly(out_path: Path, s: dict) -> None:
       <stop offset="100%" stop-color="#a855f7"/>
     </linearGradient>
   </defs>
-  <style>
-    {COMMON_SVG_STYLE}
-    .radar-lbl {{ font: 600 10.5px -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif; fill: #cbd5e1; }}
-  </style>
-
-  <rect x="1" y="1" width="858" height="310" rx="14" fill="url(#rhBg)" stroke="#233044" stroke-width="1.4"/>
-
-  <!-- Left Panel: 6-Axis Engineering Competency Radar -->
-  <rect x="20" y="16" width="404" height="280" rx="11" class="bento"/>
+  <style>{COMMON_SVG_STYLE}</style>
+  <rect x="1" y="1" width="858" height="310" rx="14" fill="url(#chBg)" stroke="#233044" stroke-width="1.4"/>
+  <rect x="20" y="16" width="820" height="280" rx="11" class="bento"/>
   <circle cx="38" cy="39" r="3.8" fill="#00e5ff"/>
-  <text x="49" y="43" class="sec-hdr">ACTIVITY BALANCE</text>
-  <line x1="34" y1="56" x2="408" y2="56" stroke="#1e293b" stroke-width="1"/>
-
-  {''.join(rings_svg)}
-  {''.join(spokes_svg)}
-  <polygon points="{" ".join(poly_pts)}" fill="url(#radarFill)" stroke="#00e5ff" stroke-width="2.2"/>
-  {''.join(nodes_and_labels_svg)}
-
-  <!-- Right Panel: 24-Hour Coding Clock (IST) -->
-  <rect x="438" y="16" width="402" height="280" rx="11" class="bento"/>
-  <circle cx="456" cy="39" r="3.8" fill="#818cf8"/>
-  <text x="467" y="43" class="sec-hdr">COMMITS BY HOUR (IST)</text>
-  <text x="822" y="43" text-anchor="end" class="row-meta">Peak Hour: {peak_hr:02d}:00 IST</text>
-  <line x1="452" y1="56" x2="824" y2="56" stroke="#1e293b" stroke-width="1"/>
-
-  {''.join(hbars_svg)}
-  {''.join(blk_svg)}
+  <text x="49" y="43" class="sec-hdr">RECENT COMMITS BY HOUR · IST</text>
+  <text x="822" y="43" text-anchor="end" class="row-meta">{peak_label}</text>
+  <text x="38" y="70" class="axis-lbl">BAR HEIGHT = RELATIVE COMMIT FREQUENCY</text>
+  {''.join(grid_svg)}
+  {''.join(bars_svg)}
+  {''.join(summary_svg)}
 </svg>
 """
     validate_and_write_svg(out_path, svg)
@@ -1624,8 +1522,8 @@ def generate_dashboard_yoy_matrix(out_path: Path, s: dict) -> None:
         ("ORGANIZATIONS", fmt_int(s["orgs"]), "#f472b6"),
         ("ACTIVE DAYS (1Y)", f"{s['trailing_365_active']} ({active_pct}%)", "#22d3ee"),
         ("BEST STREAK", f"{s['longest_streak']}d", "#00e5ff"),
-        ("FOLLOWERS / STARS", f"{s['followers']} / {s['stars']}★", "#eab308"),
-        ("CODE VOLUME", f"{s['disk_mb']} MB", "#94a3b8"),
+        ("LINES ADDED / REMOVED", f"+{round(s['lines_added'] / 1000)}k/−{round(s['lines_deleted'] / 1000)}k", "#eab308"),
+        ("LANGUAGES", fmt_int(s["distinct_langs"]), "#94a3b8"),
     ]
 
     cells_svg = []
@@ -1687,10 +1585,10 @@ def generate_dashboard_yoy_matrix(out_path: Path, s: dict) -> None:
 
 
 def generate_compact_legacy_cards(stats_path: Path, langs_path: Path, s: dict) -> None:
-    rank, pct = compute_rank(s)
+    active_pct = active_days_percentage(s)
     r_g = 40.0
     circ = 2 * math.pi * r_g
-    off = circ * (1.0 - pct / 100.0)
+    off = circ * (1.0 - active_pct / 100.0)
 
     rows = [
         ("Lifetime Commits", fmt_int(s["commits"]), "#00e5ff"),
@@ -1722,7 +1620,8 @@ def generate_compact_legacy_cards(stats_path: Path, langs_path: Path, s: dict) -
     <circle cx="0" cy="0" r="{r_g}" fill="none" stroke="#1e293b" stroke-width="6.5"/>
     <circle cx="0" cy="0" r="{r_g}" fill="none" stroke="#00e5ff" stroke-width="6.5"
             stroke-linecap="round" stroke-dasharray="{circ:.2f}" stroke-dashoffset="{off:.2f}" transform="rotate(-90)"/>
-    <text x="0" y="6" text-anchor="middle" style="font: 800 22px -apple-system, sans-serif; fill: #fff;">{rank}</text>
+    <text x="0" y="5" text-anchor="middle" style="font: 800 20px -apple-system, sans-serif; fill: #fff;">{active_pct}%</text>
+    <text x="0" y="19" text-anchor="middle" style="font: 700 7px -apple-system, sans-serif; fill: #94a3b8;">ACTIVE DAYS</text>
   </g>
 </svg>
 """
@@ -1846,6 +1745,56 @@ def patch_metrics_svg(svg_path: Path, s: dict) -> None:
     validate_and_write_svg(svg_path, svg)
 
 
+def update_readme_metrics(readme_path: Path, s: dict) -> None:
+    start_marker = "<!-- PROFILE_METRICS:START -->"
+    end_marker = "<!-- PROFILE_METRICS:END -->"
+    if not readme_path.exists():
+        return
+
+    readme = readme_path.read_text(encoding="utf-8")
+    start = readme.find(start_marker)
+    end = readme.find(end_marker)
+    if start < 0 or end < start:
+        print("[warn] README metric markers not found; leaving README unchanged", file=sys.stderr)
+        return
+
+    merged = s["prs_merged"]
+    closed_prs = s["prs_closed"]
+    merge_rate = int(round(merged / max(1, merged + closed_prs) * 100))
+    active_pct = active_days_percentage(s)
+    metrics = [
+        ("Lifetime commits", fmt_int(s["commits"])),
+        ("Contributions, last 365 days", fmt_int(s["trailing_365_total"])),
+        ("Pull requests", f"{fmt_int(s['prs_opened'])} opened · {fmt_int(merged)} merged ({merge_rate}%)"),
+        ("PR reviews", fmt_int(s["prs_reviewed"])),
+        ("Issues", f"{fmt_int(s['issues_opened'])} opened · {fmt_int(s['issues_closed'])} resolved"),
+        ("Active days, last 365 days", f"{s['trailing_365_active']} / 365 ({active_pct}%)"),
+        ("Current / best streak", f"{s['current_streak']} / {s['longest_streak']} days"),
+        ("Peak day", f"{fmt_int(s['peak_day'])} contribution events"),
+        ("Open / draft pull requests", f"{s['prs_open']} / {s['prs_draft']}"),
+        ("Issue and PR comments", fmt_int(s["comments"])),
+        ("Repositories contributed to", fmt_int(s["total_repos"])),
+        ("Repositories accessible", fmt_int(s["accessible_repos"])),
+        ("Public / private repositories", f"{s['public_repos']} / {s['private_repos']}"),
+        ("Organizations", fmt_int(s["orgs"])),
+        ("Languages tracked", fmt_int(s["distinct_langs"])),
+        ("Lines added / removed", f"+{fmt_compact(s['lines_added'])} / −{fmt_compact(s['lines_deleted'])}"),
+    ]
+
+    lines = [
+        "| Metric | Snapshot | Metric | Snapshot |",
+        "| --- | ---: | --- | ---: |",
+    ]
+    for idx in range(0, len(metrics), 2):
+        first = metrics[idx]
+        second = metrics[idx + 1] if idx + 1 < len(metrics) else ("", "")
+        lines.append(f"| {first[0]} | {first[1]} | {second[0]} | {second[1]} |")
+
+    replacement = f"{start_marker}\n" + "\n".join(lines) + f"\n{end_marker}"
+    updated_readme = readme[:start] + replacement + readme[end + len(end_marker):]
+    readme_path.write_text(updated_readme, encoding="utf-8")
+
+
 def main() -> None:
     repo_root = Path(__file__).resolve().parents[2]
     metrics_svg_path = repo_root / "metrics.svg"
@@ -1881,11 +1830,12 @@ def main() -> None:
     generate_dashboard_overview(images_dir / "dashboard_overview.svg", stats)
     generate_dashboard_heatmap(images_dir / "dashboard_heatmap.svg", stats)
     generate_dashboard_charts(images_dir / "dashboard_charts.svg", stats)
-    generate_dashboard_radar_hourly(images_dir / "dashboard_radar_hourly.svg", stats)
+    generate_dashboard_commit_hours(images_dir / "dashboard_commit_hours.svg", stats)
     generate_dashboard_languages(images_dir / "dashboard_languages.svg", stats)
     generate_dashboard_yoy_matrix(images_dir / "dashboard_yoy_matrix.svg", stats)
     generate_compact_legacy_cards(images_dir / "github_stats.svg", images_dir / "top_langs.svg", stats)
     patch_metrics_svg(metrics_svg_path, stats)
+    update_readme_metrics(repo_root / "README.md", stats)
 
 
 if __name__ == "__main__":

@@ -25,8 +25,8 @@
     .val-tag { font: 700 10px 'SFMono-Regular', Consolas, Menlo, monospace; fill: #e2e8f0; }
     .bento { fill: #131a26; stroke: #233044; stroke-width: 1; }
 
-    .rank-big { font: 800 22px -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif; fill: #ffffff; }
-    .rank-sm { font: 700 8.5px 'SFMono-Regular', Consolas, monospace; fill: #94a3b8; letter-spacing: 0.9px; }
+    .metric-big { font: 800 20px -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif; fill: #ffffff; }
+    .metric-label { font: 700 7.5px 'SFMono-Regular', Consolas, monospace; fill: #94a3b8; letter-spacing: 0.4px; }
     .m-cap { font: 600 9.5px -apple-system, BlinkMacSystemFont, 'Segoe UI', Inter, sans-serif; fill: #94a3b8; letter-spacing: 0.5px; }
     .m-num { font: 700 15px 'SFMono-Regular', Consolas, Menlo, monospace; }
   </style>
@@ -122,10 +122,10 @@
     <g transform="translate(56, 60)">
       <circle cx="0" cy="0" r="35" fill="none" stroke="#1e293b" stroke-width="6.5"/>
       <circle cx="0" cy="0" r="35" fill="none" stroke="url(#ovRing)" stroke-width="6.5"
-              stroke-linecap="round" stroke-dasharray="219.91" stroke-dashoffset="8.80"
+              stroke-linecap="round" stroke-dasharray="219.91" stroke-dashoffset="41.78"
               transform="rotate(-90)"/>
-      <text x="0" y="4" text-anchor="middle" class="rank-big">S+</text>
-      <text x="0" y="18" text-anchor="middle" class="rank-sm">RANK</text>
+      <text x="0" y="4" text-anchor="middle" class="metric-big">81%</text>
+      <text x="0" y="17" text-anchor="middle" class="metric-label">ACTIVE DAYS</text>
     </g>
 
     <line x1="112" y1="16" x2="112" y2="104" stroke="#1e293b" stroke-width="1"/>
@@ -139,11 +139,11 @@
       <text x="0" y="21" class="m-num" fill="#34d399">2 days</text>
     </g>
     <g transform="translate(128, 78)">
-      <text x="0" y="0" class="m-cap">PEAK SINGLE DAY</text>
-      <text x="0" y="21" class="m-num" fill="#c084fc">121 commits</text>
+      <text x="0" y="0" class="m-cap">PEAK DAY</text>
+      <text x="0" y="21" class="m-num" fill="#c084fc">121 events</text>
     </g>
     <g transform="translate(268, 78)">
-      <text x="0" y="0" class="m-cap">DAILY VELOCITY</text>
+      <text x="0" y="0" class="m-cap">AVG CONTRIBUTIONS / DAY</text>
       <text x="0" y="21" class="m-num" fill="#fbbf24">8.3 / day</text>
     </g>
   </g>
