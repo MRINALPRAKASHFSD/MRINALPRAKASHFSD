@@ -51,7 +51,7 @@
     <g transform="translate(164, 13) scale(0.9)">
       <path fill="#00e5ff" fill-opacity="0.9" d="M10.5 7.75a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0Zm1.43.75a4.002 4.002 0 0 1-7.86 0H.75a.75.75 0 0 1 0-1.5h3.32a4.002 4.002 0 0 1 7.86 0h3.32a.75.75 0 0 1 0 1.5Z"/>
     </g>
-    <text x="16" y="62" class="kpi-val">3,113</text>
+    <text x="16" y="62" class="kpi-val">3,114</text>
     <text x="16" y="88" class="kpi-sub" fill="#00e5ff">All-Time (Public &amp; Private)</text>
   </g>
   <g transform="translate(230, 58)">
