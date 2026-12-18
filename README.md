@@ -56,6 +56,10 @@ motto: >
    that founders trust."
 
 currently:
+  - role  : "Freelance Full-Stack Developer"
+    org   : "Independent (3 yrs)"
+    since : "2024"
+
   - role  : "Chapter President"
     org   : "GeekRoom KRMU"
     since : "Jun 2026"
@@ -63,10 +67,6 @@ currently:
   - role  : "Managing Director & Vice Chairperson"
     org   : "eOzka"
     since : "Apr 2026"
-
-  - role  : "Student Ambassador"
-    org   : "CoE Cloud Computing, KRMU"
-    since : "Jan 2026"
 
 open_to:
   - Freelance Projects & Startup Collabs
