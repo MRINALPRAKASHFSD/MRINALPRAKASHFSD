@@ -35,8 +35,8 @@
   <text x="49" y="43" class="sec-hdr">CONTRIBUTIONS BY QUARTER</text>
   <line x1="34" y1="56" x2="370" y2="56" stroke="#1e293b" stroke-width="1"/>
 
-  <rect x="46.0" y="88.0" width="26.0" height="154.0" rx="6" fill="#182232"/><rect x="46.0" y="238.0" width="26.0" height="4.0" rx="6" fill="url(#qBlue)"/><text x="59.0" y="230.0" text-anchor="middle" class="val-tag">11</text><text x="59.0" y="262" text-anchor="middle" class="axis-lbl">Q3 &#x27;25</text><rect x="99.5" y="88.0" width="26.0" height="154.0" rx="6" fill="#182232"/><rect x="99.5" y="235.2" width="26.0" height="6.8" rx="6" fill="url(#qBlue)"/><text x="112.5" y="227.2" text-anchor="middle" class="val-tag">53</text><text x="112.5" y="262" text-anchor="middle" class="axis-lbl">Q4 &#x27;25</text><rect x="153.0" y="88.0" width="26.0" height="154.0" rx="6" fill="#182232"/><rect x="153.0" y="221.6" width="26.0" height="20.4" rx="6" fill="url(#qBlue)"/><text x="166.0" y="213.6" text-anchor="middle" class="val-tag">159</text><text x="166.0" y="262" text-anchor="middle" class="axis-lbl">Q1 &#x27;26</text><rect x="206.5" y="88.0" width="26.0" height="154.0" rx="6" fill="#182232"/><rect x="206.5" y="165.1" width="26.0" height="76.9" rx="6" fill="url(#qBlue)"/><text x="219.5" y="157.1" text-anchor="middle" class="val-tag">600</text><text x="219.5" y="262" text-anchor="middle" class="axis-lbl">Q2 &#x27;26</text><rect x="260.0" y="88.0" width="26.0" height="154.0" rx="6" fill="#182232"/><rect x="260.0" y="109.0" width="26.0" height="133.0" rx="6" fill="url(#qBlue)"/><text x="273.0" y="101.0" text-anchor="middle" class="val-tag">1,038</text><text x="273.0" y="262" text-anchor="middle" class="axis-lbl">Q3 &#x27;26</text><rect x="313.5" y="88.0" width="26.0" height="154.0" rx="6" fill="#182232"/><rect x="313.5" y="88.0" width="26.0" height="154.0" rx="6" fill="url(#qPeak)"/><text x="326.5" y="80.0" text-anchor="middle" class="val-tag">1,202</text><text x="326.5" y="262" text-anchor="middle" class="axis-lbl">Q4 &#x27;26</text>
-  <path d="M 59.0,238.0 C 67.9,237.5 94.7,237.9 112.5,235.2 C 130.3,232.5 148.2,233.3 166.0,221.6 C 183.8,209.9 201.7,183.9 219.5,165.1 C 237.3,146.4 255.2,121.9 273.0,109.0 C 290.8,96.2 317.6,91.5 326.5,88.0" fill="none" stroke="#00e5ff" stroke-width="1.8" stroke-dasharray="4 3" stroke-opacity="0.75"/>
+  <rect x="46.0" y="88.0" width="26.0" height="154.0" rx="6" fill="#182232"/><rect x="46.0" y="238.0" width="26.0" height="4.0" rx="6" fill="url(#qBlue)"/><text x="59.0" y="230.0" text-anchor="middle" class="val-tag">11</text><text x="59.0" y="262" text-anchor="middle" class="axis-lbl">Q3 &#x27;25</text><rect x="99.5" y="88.0" width="26.0" height="154.0" rx="6" fill="#182232"/><rect x="99.5" y="235.2" width="26.0" height="6.8" rx="6" fill="url(#qBlue)"/><text x="112.5" y="227.2" text-anchor="middle" class="val-tag">53</text><text x="112.5" y="262" text-anchor="middle" class="axis-lbl">Q4 &#x27;25</text><rect x="153.0" y="88.0" width="26.0" height="154.0" rx="6" fill="#182232"/><rect x="153.0" y="221.7" width="26.0" height="20.3" rx="6" fill="url(#qBlue)"/><text x="166.0" y="213.7" text-anchor="middle" class="val-tag">159</text><text x="166.0" y="262" text-anchor="middle" class="axis-lbl">Q1 &#x27;26</text><rect x="206.5" y="88.0" width="26.0" height="154.0" rx="6" fill="#182232"/><rect x="206.5" y="165.4" width="26.0" height="76.6" rx="6" fill="url(#qBlue)"/><text x="219.5" y="157.4" text-anchor="middle" class="val-tag">600</text><text x="219.5" y="262" text-anchor="middle" class="axis-lbl">Q2 &#x27;26</text><rect x="260.0" y="88.0" width="26.0" height="154.0" rx="6" fill="#182232"/><rect x="260.0" y="109.5" width="26.0" height="132.5" rx="6" fill="url(#qBlue)"/><text x="273.0" y="101.5" text-anchor="middle" class="val-tag">1,038</text><text x="273.0" y="262" text-anchor="middle" class="axis-lbl">Q3 &#x27;26</text><rect x="313.5" y="88.0" width="26.0" height="154.0" rx="6" fill="#182232"/><rect x="313.5" y="88.0" width="26.0" height="154.0" rx="6" fill="url(#qPeak)"/><text x="326.5" y="80.0" text-anchor="middle" class="val-tag">1,206</text><text x="326.5" y="262" text-anchor="middle" class="axis-lbl">Q4 &#x27;26</text>
+  <path d="M 59.0,238.0 C 67.9,237.5 94.7,237.9 112.5,235.2 C 130.3,232.5 148.2,233.3 166.0,221.7 C 183.8,210.1 201.7,184.1 219.5,165.4 C 237.3,146.7 255.2,122.3 273.0,109.5 C 290.8,96.6 317.6,91.6 326.5,88.0" fill="none" stroke="#00e5ff" stroke-width="1.8" stroke-dasharray="4 3" stroke-opacity="0.75"/>
 
   <!-- Right Panel: Complete 16-KPI Telemetry Matrix -->
   <rect x="398" y="16" width="442" height="284" rx="11" class="bento"/>
@@ -48,17 +48,17 @@
   <g transform="translate(414.0, 68.0)">
     <rect x="0" y="0" width="98" height="50" rx="7" fill="#0f1520" stroke="#1e293b" stroke-width="1"/>
     <text x="9" y="17" style="font: 700 8px -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; fill: #64748b; letter-spacing: 0.4px;">LIFETIME COMMITS</text>
-    <text x="9" y="37" style="font: 700 13.5px 'SFMono-Regular', Consolas, monospace; fill: #00e5ff;">3,118</text>
+    <text x="9" y="37" style="font: 700 13.5px 'SFMono-Regular', Consolas, monospace; fill: #00e5ff;">3,122</text>
   </g>
   <g transform="translate(520.0, 68.0)">
     <rect x="0" y="0" width="98" height="50" rx="7" fill="#0f1520" stroke="#1e293b" stroke-width="1"/>
     <text x="9" y="17" style="font: 700 8px -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; fill: #64748b; letter-spacing: 0.4px;">PRS AUTHORED</text>
-    <text x="9" y="37" style="font: 700 13.5px 'SFMono-Regular', Consolas, monospace; fill: #a855f7;">93</text>
+    <text x="9" y="37" style="font: 700 13.5px 'SFMono-Regular', Consolas, monospace; fill: #a855f7;">95</text>
   </g>
   <g transform="translate(626.0, 68.0)">
     <rect x="0" y="0" width="98" height="50" rx="7" fill="#0f1520" stroke="#1e293b" stroke-width="1"/>
     <text x="9" y="17" style="font: 700 8px -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; fill: #64748b; letter-spacing: 0.4px;">PRS MERGED</text>
-    <text x="9" y="37" style="font: 700 13.5px 'SFMono-Regular', Consolas, monospace; fill: #c084fc;">89 (98%)</text>
+    <text x="9" y="37" style="font: 700 13.5px 'SFMono-Regular', Consolas, monospace; fill: #c084fc;">90 (98%)</text>
   </g>
   <g transform="translate(732.0, 68.0)">
     <rect x="0" y="0" width="98" height="50" rx="7" fill="#0f1520" stroke="#1e293b" stroke-width="1"/>
@@ -68,7 +68,7 @@
   <g transform="translate(414.0, 125.0)">
     <rect x="0" y="0" width="98" height="50" rx="7" fill="#0f1520" stroke="#1e293b" stroke-width="1"/>
     <text x="9" y="17" style="font: 700 8px -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; fill: #64748b; letter-spacing: 0.4px;">OPEN / DRAFT PRS</text>
-    <text x="9" y="37" style="font: 700 13.5px 'SFMono-Regular', Consolas, monospace; fill: #22c55e;">2 / 2</text>
+    <text x="9" y="37" style="font: 700 13.5px 'SFMono-Regular', Consolas, monospace; fill: #22c55e;">3 / 2</text>
   </g>
   <g transform="translate(520.0, 125.0)">
     <rect x="0" y="0" width="98" height="50" rx="7" fill="#0f1520" stroke="#1e293b" stroke-width="1"/>
@@ -83,7 +83,7 @@
   <g transform="translate(732.0, 125.0)">
     <rect x="0" y="0" width="98" height="50" rx="7" fill="#0f1520" stroke="#1e293b" stroke-width="1"/>
     <text x="9" y="17" style="font: 700 8px -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; fill: #64748b; letter-spacing: 0.4px;">DISCUSSIONS</text>
-    <text x="9" y="37" style="font: 700 13.5px 'SFMono-Regular', Consolas, monospace; fill: #60a5fa;">8</text>
+    <text x="9" y="37" style="font: 700 13.5px 'SFMono-Regular', Consolas, monospace; fill: #60a5fa;">9</text>
   </g>
   <g transform="translate(414.0, 182.0)">
     <rect x="0" y="0" width="98" height="50" rx="7" fill="#0f1520" stroke="#1e293b" stroke-width="1"/>
@@ -108,7 +108,7 @@
   <g transform="translate(414.0, 239.0)">
     <rect x="0" y="0" width="98" height="50" rx="7" fill="#0f1520" stroke="#1e293b" stroke-width="1"/>
     <text x="9" y="17" style="font: 700 8px -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; fill: #64748b; letter-spacing: 0.4px;">ACTIVE DAYS (1Y)</text>
-    <text x="9" y="37" style="font: 700 13.5px 'SFMono-Regular', Consolas, monospace; fill: #22d3ee;">295 (81%)</text>
+    <text x="9" y="37" style="font: 700 13.5px 'SFMono-Regular', Consolas, monospace; fill: #22d3ee;">296 (81%)</text>
   </g>
   <g transform="translate(520.0, 239.0)">
     <rect x="0" y="0" width="98" height="50" rx="7" fill="#0f1520" stroke="#1e293b" stroke-width="1"/>
