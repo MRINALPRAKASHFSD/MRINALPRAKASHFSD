@@ -136,7 +136,7 @@
     </g>
     <g transform="translate(268, 30)">
       <text x="0" y="0" class="m-cap">CURRENT STREAK</text>
-      <text x="0" y="21" class="m-num" fill="#34d399">3 days</text>
+      <text x="0" y="21" class="m-num" fill="#34d399">0 days</text>
     </g>
     <g transform="translate(128, 78)">
       <text x="0" y="0" class="m-cap">PEAK SINGLE DAY</text>
