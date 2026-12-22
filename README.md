@@ -148,55 +148,7 @@ open_to:
 
 ---
 
-## 🎖️ GitHub Achievements & Badges
 
-<div align="center">
-
-  <a href="https://github.com/MRINALPRAKASHFSD?achievement=pull-shark&tab=achievements">
-    <img src="https://github.githubassets.com/assets/pull-shark-default-498c279a747d.png" width="95" height="95" alt="Pull Shark Achievement" title="Pull Shark — Opened pull requests that have been merged" />
-  </a>
-  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-  <a href="https://github.com/MRINALPRAKASHFSD?achievement=pair-extraordinaire&tab=achievements">
-    <img src="https://github.githubassets.com/assets/pair-extraordinaire-default-579438a20e01.png" width="95" height="95" alt="Pair Extraordinaire Achievement" title="Pair Extraordinaire — Coauthored commits on merged pull requests" />
-  </a>
-  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-  <a href="https://github.com/MRINALPRAKASHFSD?achievement=yolo&tab=achievements">
-    <img src="https://github.githubassets.com/assets/yolo-default-be0bbff04951.png" width="95" height="95" alt="YOLO Achievement" title="YOLO — Merged a PR without code review" />
-  </a>
-  &nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;&nbsp;
-  <a href="https://github.com/MRINALPRAKASHFSD?achievement=quickdraw&tab=achievements">
-    <img src="https://github.githubassets.com/assets/quickdraw-default-39c6aec8ff89.png" width="95" height="95" alt="Quickdraw Achievement" title="Quickdraw — Closed an issue or PR within 5 minutes" />
-  </a>
-
-  <br/><br/>
-
-  <a href="https://github.com/MRINALPRAKASHFSD">
-    <img src="https://img.shields.io/badge/GitHub-PRO_Member-8957E5?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Pro" />
-  </a>
-  &nbsp;
-  <a href="https://github.com/MRINALPRAKASHFSD?achievement=pull-shark&tab=achievements">
-    <img src="https://img.shields.io/badge/Achievement-Pull_Shark_x2-00E5FF?style=for-the-badge&logo=github&logoColor=white" alt="Pull Shark" />
-  </a>
-  &nbsp;
-  <a href="https://github.com/MRINALPRAKASHFSD?achievement=pair-extraordinaire&tab=achievements">
-    <img src="https://img.shields.io/badge/Achievement-Pair_Extraordinaire-34D399?style=for-the-badge&logo=github&logoColor=white" alt="Pair Extraordinaire" />
-  </a>
-  &nbsp;
-  <a href="https://github.com/MRINALPRAKASHFSD?achievement=yolo&tab=achievements">
-    <img src="https://img.shields.io/badge/Achievement-YOLO-FF69B4?style=for-the-badge&logo=github&logoColor=white" alt="YOLO" />
-  </a>
-  &nbsp;
-  <a href="https://github.com/MRINALPRAKASHFSD?achievement=quickdraw&tab=achievements">
-    <img src="https://img.shields.io/badge/Achievement-Quickdraw-F59E0B?style=for-the-badge&logo=github&logoColor=white" alt="Quickdraw" />
-  </a>
-  &nbsp;
-  <a href="https://github.com/MRINALPRAKASHFSD">
-    <img src="https://img.shields.io/badge/Rank-Super_Committer_S%2B-FFB800?style=for-the-badge&logo=git&logoColor=white" alt="Super Committer" />
-  </a>
-
-</div>
-
----
 
 ## 🧩 LeetCode
 
