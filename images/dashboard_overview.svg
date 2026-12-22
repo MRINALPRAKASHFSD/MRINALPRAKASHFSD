@@ -51,7 +51,7 @@
     <g transform="translate(164, 13) scale(0.9)">
       <path fill="#00e5ff" fill-opacity="0.9" d="M10.5 7.75a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0Zm1.43.75a4.002 4.002 0 0 1-7.86 0H.75a.75.75 0 0 1 0-1.5h3.32a4.002 4.002 0 0 1 7.86 0h3.32a.75.75 0 0 1 0 1.5Z"/>
     </g>
-    <text x="16" y="62" class="kpi-val">3,133</text>
+    <text x="16" y="62" class="kpi-val">3,622</text>
     <text x="16" y="88" class="kpi-sub" fill="#00e5ff">All-Time (Public &amp; Private)</text>
   </g>
   <g transform="translate(230, 58)">
@@ -62,8 +62,8 @@
     <g transform="translate(164, 13) scale(0.9)">
       <path fill="#a855f7" fill-opacity="0.9" d="M7.177 3.073L9.573.677A.25.25 0 0 1 10 .854v4.792a.25.25 0 0 1-.427.177L7.177 3.427a.25.25 0 0 1 0-.354zM3.75 2.5a.75.75 0 1 0 0 1.5.75.75 0 0 0 0-1.5zm-2.25.75a2.25 2.25 0 1 1 3 2.122v5.256a2.251 2.251 0 1 1-1.5 0V5.372A2.25 2.25 0 0 1 1.5 3.25zM11 2.5h-1V4h1a1 1 0 0 1 1 1v5.628a2.251 2.251 0 1 0 1.5 0V5A2.5 2.5 0 0 0 11 2.5z"/>
     </g>
-    <text x="16" y="62" class="kpi-val">99</text>
-    <text x="16" y="88" class="kpi-sub" fill="#a855f7">94 Merged · 98% Merge Rate</text>
+    <text x="16" y="62" class="kpi-val">101</text>
+    <text x="16" y="88" class="kpi-sub" fill="#a855f7">96 Merged · 98% Merge Rate</text>
   </g>
   <g transform="translate(436, 58)">
     <clipPath id="kclip2"><rect x="0" y="0" width="194" height="106" rx="10"/></clipPath>
@@ -73,8 +73,8 @@
     <g transform="translate(164, 13) scale(0.9)">
       <path fill="#10b981" fill-opacity="0.9" d="M8 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3ZM8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Z"/>
     </g>
-    <text x="16" y="62" class="kpi-val">553</text>
-    <text x="16" y="88" class="kpi-sub" fill="#10b981">525 PR Reviews · 28 Issues</text>
+    <text x="16" y="62" class="kpi-val">557</text>
+    <text x="16" y="88" class="kpi-sub" fill="#10b981">529 PR Reviews · 28 Issues</text>
   </g>
   <g transform="translate(642, 58)">
     <clipPath id="kclip3"><rect x="0" y="0" width="194" height="106" rx="10"/></clipPath>
@@ -84,8 +84,8 @@
     <g transform="translate(164, 13) scale(0.9)">
       <path fill="#f59e0b" fill-opacity="0.9" d="M2 2.5A2.5 2.5 0 0 1 4.5 0h8.75a.75.75 0 0 1 .75.75v12.5a.75.75 0 0 1-.75.75h-2.5a.75.75 0 0 1 0-1.5h1.75v-2h-8a1 1 0 0 0-.714 1.7.75.75 0 1 1-1.072 1.05A2.495 2.495 0 0 1 2 11.5Zm10.5-1h-8a1 1 0 0 0-1 1v6.708A2.486 2.486 0 0 1 4.5 9h8Z"/>
     </g>
-    <text x="16" y="62" class="kpi-val">54</text>
-    <text x="16" y="88" class="kpi-sub" fill="#f59e0b">7 Priv · 47 Pub · 5 Orgs</text>
+    <text x="16" y="62" class="kpi-val">55</text>
+    <text x="16" y="88" class="kpi-sub" fill="#f59e0b">13 Priv · 42 Pub · 5 Orgs</text>
   </g>
 
   <g transform="translate(24, 178)">
@@ -93,12 +93,12 @@
     <text x="17" y="23" class="kpi-lbl">PULL REQUESTS &amp; ISSUES</text>
 
     <text x="17" y="45" class="row-lbl">Pull Requests</text>
-    <text x="382" y="45" text-anchor="end" class="row-meta">94 Merged · 3 Open · 2 Closed/Draft</text>
+    <text x="382" y="45" text-anchor="end" class="row-meta">96 Merged · 3 Open · 2 Closed/Draft</text>
     <g transform="translate(17, 52)" clip-path="url(#prBarClip)">
       <rect x="0" y="0" width="365" height="9" fill="#1e293b"/>
-      <rect x="0" y="0" width="346.6" height="9" fill="#a855f7"/>
-      <rect x="346.6" y="0" width="11.1" height="9" fill="#22c55e"/>
-      <rect x="357.6" y="0" width="7.4" height="9" fill="#64748b"/>
+      <rect x="0" y="0" width="346.9" height="9" fill="#a855f7"/>
+      <rect x="346.9" y="0" width="10.8" height="9" fill="#22c55e"/>
+      <rect x="357.8" y="0" width="7.2" height="9" fill="#64748b"/>
     </g>
 
     <text x="17" y="81" class="row-lbl">Issues Tracked</text>
@@ -136,15 +136,15 @@
     </g>
     <g transform="translate(268, 30)">
       <text x="0" y="0" class="m-cap">CURRENT STREAK</text>
-      <text x="0" y="21" class="m-num" fill="#34d399">0 days</text>
+      <text x="0" y="21" class="m-num" fill="#34d399">16 days</text>
     </g>
     <g transform="translate(128, 78)">
       <text x="0" y="0" class="m-cap">PEAK SINGLE DAY</text>
-      <text x="0" y="21" class="m-num" fill="#c084fc">121 commits</text>
+      <text x="0" y="21" class="m-num" fill="#c084fc">221 commits</text>
     </g>
     <g transform="translate(268, 78)">
       <text x="0" y="0" class="m-cap">DAILY VELOCITY</text>
-      <text x="0" y="21" class="m-num" fill="#fbbf24">8.4 / day</text>
+      <text x="0" y="21" class="m-num" fill="#fbbf24">9.7 / day</text>
     </g>
   </g>
 </svg>

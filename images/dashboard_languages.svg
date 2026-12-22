@@ -120,35 +120,35 @@
   
   <g transform="translate(542, 78)">
     <text x="0" y="0" class="lang-lbl">Commits (All-Time)</text>
-    <text x="282" y="0" text-anchor="end" class="row-meta" fill="#00e5ff">3,133</text>
+    <text x="282" y="0" text-anchor="end" class="row-meta" fill="#00e5ff">3,622</text>
     <rect x="0" y="6" width="282" height="6.5" rx="3.25" fill="#1e293b"/>
     <rect x="0" y="6" width="282.0" height="6.5" rx="3.25" fill="#00e5ff"/>
   </g>
   <g transform="translate(542, 113)">
     <text x="0" y="0" class="lang-lbl">PRs Reviewed</text>
-    <text x="282" y="0" text-anchor="end" class="row-meta" fill="#38bdf8">525</text>
+    <text x="282" y="0" text-anchor="end" class="row-meta" fill="#38bdf8">529</text>
     <rect x="0" y="6" width="282" height="6.5" rx="3.25" fill="#1e293b"/>
-    <rect x="0" y="6" width="219.5" height="6.5" rx="3.25" fill="#38bdf8"/>
+    <rect x="0" y="6" width="215.9" height="6.5" rx="3.25" fill="#38bdf8"/>
   </g>
   <g transform="translate(542, 148)">
     <text x="0" y="0" class="lang-lbl">Pull Requests Authored</text>
-    <text x="282" y="0" text-anchor="end" class="row-meta" fill="#a855f7">99 (94 merged)</text>
+    <text x="282" y="0" text-anchor="end" class="row-meta" fill="#a855f7">101 (96 merged)</text>
     <rect x="0" y="6" width="282" height="6.5" rx="3.25" fill="#1e293b"/>
-    <rect x="0" y="6" width="161.3" height="6.5" rx="3.25" fill="#a855f7"/>
+    <rect x="0" y="6" width="159.1" height="6.5" rx="3.25" fill="#a855f7"/>
   </g>
   <g transform="translate(542, 183)">
     <text x="0" y="0" class="lang-lbl">Issues &amp; Comments</text>
     <text x="282" y="0" text-anchor="end" class="row-meta" fill="#10b981">28 iss · 9 notes</text>
     <rect x="0" y="6" width="282" height="6.5" rx="3.25" fill="#1e293b"/>
-    <rect x="0" y="6" width="127.4" height="6.5" rx="3.25" fill="#10b981"/>
+    <rect x="0" y="6" width="125.2" height="6.5" rx="3.25" fill="#10b981"/>
   </g>
 
   <g transform="translate(542, 220)">
     <text x="0" y="0" class="lang-lbl">Repository Footprint</text>
-    <text x="282" y="0" text-anchor="end" class="row-meta">7 Private · 47 Public</text>
+    <text x="282" y="0" text-anchor="end" class="row-meta">13 Private · 42 Public</text>
     <g clip-path="url(#repoSplitClip)">
-      <rect x="0" y="6" width="36.6" height="6.5" fill="#f59e0b"/>
-      <rect x="36.6" y="6" width="245.4" height="6.5" fill="#38bdf8"/>
+      <rect x="0" y="6" width="66.7" height="6.5" fill="#f59e0b"/>
+      <rect x="66.7" y="6" width="215.3" height="6.5" fill="#38bdf8"/>
     </g>
   </g>
 
