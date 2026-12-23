@@ -102,6 +102,7 @@ jobs:
             images/dashboard_radar_hourly.svg \
             images/dashboard_languages.svg \
             images/dashboard_yoy_matrix.svg \
+            images/trophies.svg \
             images/github_stats.svg \
             images/top_langs.svg
           if git diff --staged --quiet; then

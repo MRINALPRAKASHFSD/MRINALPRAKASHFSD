@@ -141,9 +141,9 @@ open_to:
 ## 🏆 GitHub Trophies
 
 <div align="center">
-
-[![Trophies](https://github-profile-trophies.vercel.app/?username=MRINALPRAKASHFSD&theme=darkhub&no-frame=true&no-bg=true&margin-w=6&column=9)](https://github.com/MRINALPRAKASHFSD)
-
+  <a href="https://github.com/MRINALPRAKASHFSD">
+    <img src="images/trophies.svg" width="760" alt="GitHub Trophies (Public + Private Repositories)" />
+  </a>
 </div>
 
 ---
