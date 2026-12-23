@@ -19,17 +19,17 @@
   <g transform="translate(22, 88)">
     <circle cx="5" cy="-3.5" r="4" fill="#3b82f6"/>
     <text x="15" y="0" class="row-lbl">TypeScript</text>
-    <text x="172" y="0" text-anchor="end" class="row-meta">40.3%</text>
+    <text x="172" y="0" text-anchor="end" class="row-meta">40.9%</text>
   </g>
   <g transform="translate(206, 88)">
     <circle cx="5" cy="-3.5" r="4" fill="#f7df1e"/>
     <text x="15" y="0" class="row-lbl">JavaScript</text>
-    <text x="172" y="0" text-anchor="end" class="row-meta">31.0%</text>
+    <text x="172" y="0" text-anchor="end" class="row-meta">30.8%</text>
   </g>
   <g transform="translate(22, 122)">
     <circle cx="5" cy="-3.5" r="4" fill="#00add8"/>
     <text x="15" y="0" class="row-lbl">Go</text>
-    <text x="172" y="0" text-anchor="end" class="row-meta">13.4%</text>
+    <text x="172" y="0" text-anchor="end" class="row-meta">13.3%</text>
   </g>
   <g transform="translate(206, 122)">
     <circle cx="5" cy="-3.5" r="4" fill="#f97316"/>
@@ -39,17 +39,17 @@
   <g transform="translate(22, 156)">
     <circle cx="5" cy="-3.5" r="4" fill="#a855f7"/>
     <text x="15" y="0" class="row-lbl">CSS</text>
-    <text x="172" y="0" text-anchor="end" class="row-meta">3.7%</text>
+    <text x="172" y="0" text-anchor="end" class="row-meta">3.6%</text>
   </g>
   <g transform="translate(206, 156)">
     <circle cx="5" cy="-3.5" r="4" fill="#fb7185"/>
     <text x="15" y="0" class="row-lbl">Rust</text>
-    <text x="172" y="0" text-anchor="end" class="row-meta">2.2%</text>
+    <text x="172" y="0" text-anchor="end" class="row-meta">2.1%</text>
   </g>
   <g transform="translate(22, 190)">
     <circle cx="5" cy="-3.5" r="4" fill="#f97316"/>
     <text x="15" y="0" class="row-lbl">Jupyter Notebook</text>
-    <text x="172" y="0" text-anchor="end" class="row-meta">1.7%</text>
+    <text x="172" y="0" text-anchor="end" class="row-meta">1.6%</text>
   </g>
   <g transform="translate(206, 190)">
     <circle cx="5" cy="-3.5" r="4" fill="#60a5fa"/>
