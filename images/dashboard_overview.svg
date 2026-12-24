@@ -51,7 +51,7 @@
     <g transform="translate(164, 13) scale(0.9)">
       <path fill="#00e5ff" fill-opacity="0.9" d="M10.5 7.75a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0Zm1.43.75a4.002 4.002 0 0 1-7.86 0H.75a.75.75 0 0 1 0-1.5h3.32a4.002 4.002 0 0 1 7.86 0h3.32a.75.75 0 0 1 0 1.5Z"/>
     </g>
-    <text x="16" y="62" class="kpi-val">4,038</text>
+    <text x="16" y="62" class="kpi-val">4,042</text>
     <text x="16" y="88" class="kpi-sub" fill="#00e5ff">All-Time (Public &amp; Private)</text>
   </g>
   <g transform="translate(230, 58)">
@@ -62,8 +62,8 @@
     <g transform="translate(164, 13) scale(0.9)">
       <path fill="#a855f7" fill-opacity="0.9" d="M7.177 3.073L9.573.677A.25.25 0 0 1 10 .854v4.792a.25.25 0 0 1-.427.177L7.177 3.427a.25.25 0 0 1 0-.354zM3.75 2.5a.75.75 0 1 0 0 1.5.75.75 0 0 0 0-1.5zm-2.25.75a2.25 2.25 0 1 1 3 2.122v5.256a2.251 2.251 0 1 1-1.5 0V5.372A2.25 2.25 0 0 1 1.5 3.25zM11 2.5h-1V4h1a1 1 0 0 1 1 1v5.628a2.251 2.251 0 1 0 1.5 0V5A2.5 2.5 0 0 0 11 2.5z"/>
     </g>
-    <text x="16" y="62" class="kpi-val">105</text>
-    <text x="16" y="88" class="kpi-sub" fill="#a855f7">100 Merged · 98% Merge Rate</text>
+    <text x="16" y="62" class="kpi-val">106</text>
+    <text x="16" y="88" class="kpi-sub" fill="#a855f7">101 Merged · 98% Merge Rate</text>
   </g>
   <g transform="translate(436, 58)">
     <clipPath id="kclip2"><rect x="0" y="0" width="194" height="106" rx="10"/></clipPath>
@@ -73,8 +73,8 @@
     <g transform="translate(164, 13) scale(0.9)">
       <path fill="#10b981" fill-opacity="0.9" d="M8 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3ZM8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Z"/>
     </g>
-    <text x="16" y="62" class="kpi-val">579</text>
-    <text x="16" y="88" class="kpi-sub" fill="#10b981">551 PR Reviews · 28 Issues</text>
+    <text x="16" y="62" class="kpi-val">665</text>
+    <text x="16" y="88" class="kpi-sub" fill="#10b981">637 PR Reviews · 28 Issues</text>
   </g>
   <g transform="translate(642, 58)">
     <clipPath id="kclip3"><rect x="0" y="0" width="194" height="106" rx="10"/></clipPath>
@@ -93,12 +93,12 @@
     <text x="17" y="23" class="kpi-lbl">PULL REQUESTS &amp; ISSUES</text>
 
     <text x="17" y="45" class="row-lbl">Pull Requests</text>
-    <text x="382" y="45" text-anchor="end" class="row-meta">100 Merged · 3 Open · 2 Closed/Draft</text>
+    <text x="382" y="45" text-anchor="end" class="row-meta">101 Merged · 3 Open · 2 Closed/Draft</text>
     <g transform="translate(17, 52)" clip-path="url(#prBarClip)">
       <rect x="0" y="0" width="365" height="9" fill="#1e293b"/>
-      <rect x="0" y="0" width="347.6" height="9" fill="#a855f7"/>
-      <rect x="347.6" y="0" width="10.4" height="9" fill="#22c55e"/>
-      <rect x="358.0" y="0" width="7.0" height="9" fill="#64748b"/>
+      <rect x="0" y="0" width="347.8" height="9" fill="#a855f7"/>
+      <rect x="347.8" y="0" width="10.3" height="9" fill="#22c55e"/>
+      <rect x="358.1" y="0" width="6.9" height="9" fill="#64748b"/>
     </g>
 
     <text x="17" y="81" class="row-lbl">Issues Tracked</text>
