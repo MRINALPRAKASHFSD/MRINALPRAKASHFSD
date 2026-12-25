@@ -51,7 +51,7 @@
     <g transform="translate(164, 13) scale(0.9)">
       <path fill="#00e5ff" fill-opacity="0.9" d="M10.5 7.75a2.5 2.5 0 1 1-5 0 2.5 2.5 0 0 1 5 0Zm1.43.75a4.002 4.002 0 0 1-7.86 0H.75a.75.75 0 0 1 0-1.5h3.32a4.002 4.002 0 0 1 7.86 0h3.32a.75.75 0 0 1 0 1.5Z"/>
     </g>
-    <text x="16" y="62" class="kpi-val">4,042</text>
+    <text x="16" y="62" class="kpi-val">4,044</text>
     <text x="16" y="88" class="kpi-sub" fill="#00e5ff">All-Time (Public &amp; Private)</text>
   </g>
   <g transform="translate(230, 58)">
@@ -84,8 +84,8 @@
     <g transform="translate(164, 13) scale(0.9)">
       <path fill="#f59e0b" fill-opacity="0.9" d="M2 2.5A2.5 2.5 0 0 1 4.5 0h8.75a.75.75 0 0 1 .75.75v12.5a.75.75 0 0 1-.75.75h-2.5a.75.75 0 0 1 0-1.5h1.75v-2h-8a1 1 0 0 0-.714 1.7.75.75 0 1 1-1.072 1.05A2.495 2.495 0 0 1 2 11.5Zm10.5-1h-8a1 1 0 0 0-1 1v6.708A2.486 2.486 0 0 1 4.5 9h8Z"/>
     </g>
-    <text x="16" y="62" class="kpi-val">56</text>
-    <text x="16" y="88" class="kpi-sub" fill="#f59e0b">13 Priv · 43 Pub · 5 Orgs</text>
+    <text x="16" y="62" class="kpi-val">57</text>
+    <text x="16" y="88" class="kpi-sub" fill="#f59e0b">14 Priv · 43 Pub · 5 Orgs</text>
   </g>
 
   <g transform="translate(24, 178)">
@@ -132,11 +132,11 @@
 
     <g transform="translate(128, 30)">
       <text x="0" y="0" class="m-cap">LONGEST STREAK</text>
-      <text x="0" y="21" class="m-num" fill="#00e5ff">285 days</text>
+      <text x="0" y="21" class="m-num" fill="#00e5ff">286 days</text>
     </g>
     <g transform="translate(268, 30)">
       <text x="0" y="0" class="m-cap">CURRENT STREAK</text>
-      <text x="0" y="21" class="m-num" fill="#34d399">285 days</text>
+      <text x="0" y="21" class="m-num" fill="#34d399">286 days</text>
     </g>
     <g transform="translate(128, 78)">
       <text x="0" y="0" class="m-cap">PEAK SINGLE DAY</text>

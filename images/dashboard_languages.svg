@@ -120,7 +120,7 @@
   
   <g transform="translate(542, 78)">
     <text x="0" y="0" class="lang-lbl">Commits (All-Time)</text>
-    <text x="282" y="0" text-anchor="end" class="row-meta" fill="#00e5ff">4,042</text>
+    <text x="282" y="0" text-anchor="end" class="row-meta" fill="#00e5ff">4,044</text>
     <rect x="0" y="6" width="282" height="6.5" rx="3.25" fill="#1e293b"/>
     <rect x="0" y="6" width="282.0" height="6.5" rx="3.25" fill="#00e5ff"/>
   </g>
@@ -145,10 +145,10 @@
 
   <g transform="translate(542, 220)">
     <text x="0" y="0" class="lang-lbl">Repository Footprint</text>
-    <text x="282" y="0" text-anchor="end" class="row-meta">13 Private · 43 Public</text>
+    <text x="282" y="0" text-anchor="end" class="row-meta">14 Private · 43 Public</text>
     <g clip-path="url(#repoSplitClip)">
-      <rect x="0" y="6" width="65.5" height="6.5" fill="#f59e0b"/>
-      <rect x="65.5" y="6" width="216.5" height="6.5" fill="#38bdf8"/>
+      <rect x="0" y="6" width="69.3" height="6.5" fill="#f59e0b"/>
+      <rect x="69.3" y="6" width="212.7" height="6.5" fill="#38bdf8"/>
     </g>
   </g>
 
