@@ -73,8 +73,8 @@
     <g transform="translate(164, 13) scale(0.9)">
       <path fill="#10b981" fill-opacity="0.9" d="M8 9.5a1.5 1.5 0 1 0 0-3 1.5 1.5 0 0 0 0 3ZM8 0a8 8 0 1 1 0 16A8 8 0 0 1 8 0ZM1.5 8a6.5 6.5 0 1 0 13 0 6.5 6.5 0 0 0-13 0Z"/>
     </g>
-    <text x="16" y="62" class="kpi-val">678</text>
-    <text x="16" y="88" class="kpi-sub" fill="#10b981">640 PR Reviews · 38 Issues</text>
+    <text x="16" y="62" class="kpi-val">696</text>
+    <text x="16" y="88" class="kpi-sub" fill="#10b981">658 PR Reviews · 38 Issues</text>
   </g>
   <g transform="translate(642, 58)">
     <clipPath id="kclip3"><rect x="0" y="0" width="194" height="106" rx="10"/></clipPath>

@@ -32,7 +32,7 @@
     <rect x="0" y="-14" width="318" height="25" rx="6" fill="#131a26" stroke="#233044" stroke-width="1"/>
     <circle cx="13" cy="-1.5" r="3.5" fill="#38bdf8"/>
     <text x="25" y="3" class="row-lbl">PRs Reviewed</text>
-    <text x="306" y="3" text-anchor="end" class="val-tag" fill="#38bdf8">640</text>
+    <text x="306" y="3" text-anchor="end" class="val-tag" fill="#38bdf8">658</text>
   </g>
   <g transform="translate(22, 163)">
     <rect x="0" y="-14" width="318" height="25" rx="6" fill="#131a26" stroke="#233044" stroke-width="1"/>
