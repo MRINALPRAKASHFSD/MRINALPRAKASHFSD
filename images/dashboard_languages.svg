@@ -35,7 +35,7 @@
   <line x1="34" y1="56" x2="496" y2="56" stroke="#1e293b" stroke-width="1"/>
 
   <circle cx="106" cy="174" r="54.0" fill="none" stroke="#1e293b" stroke-width="15"/>
-  <circle cx="106" cy="174" r="54.0" fill="none" stroke="#3b82f6" stroke-width="15" stroke-dasharray="140.03 339.29" stroke-dashoffset="-0.00" transform="rotate(-90 106 174)"/><circle cx="106" cy="174" r="54.0" fill="none" stroke="#f7df1e" stroke-width="15" stroke-dasharray="105.63 339.29" stroke-dashoffset="-140.03" transform="rotate(-90 106 174)"/><circle cx="106" cy="174" r="54.0" fill="none" stroke="#00add8" stroke-width="15" stroke-dasharray="44.34 339.29" stroke-dashoffset="-245.66" transform="rotate(-90 106 174)"/><circle cx="106" cy="174" r="54.0" fill="none" stroke="#f97316" stroke-width="15" stroke-dasharray="12.32 339.29" stroke-dashoffset="-290.00" transform="rotate(-90 106 174)"/><circle cx="106" cy="174" r="54.0" fill="none" stroke="#a855f7" stroke-width="15" stroke-dasharray="12.12 339.29" stroke-dashoffset="-302.33" transform="rotate(-90 106 174)"/><circle cx="106" cy="174" r="54.0" fill="none" stroke="#fb7185" stroke-width="15" stroke-dasharray="7.11 339.29" stroke-dashoffset="-314.44" transform="rotate(-90 106 174)"/><circle cx="106" cy="174" r="54.0" fill="none" stroke="#f97316" stroke-width="15" stroke-dasharray="5.44 339.29" stroke-dashoffset="-321.55" transform="rotate(-90 106 174)"/><circle cx="106" cy="174" r="54.0" fill="none" stroke="#60a5fa" stroke-width="15" stroke-dasharray="4.97 339.29" stroke-dashoffset="-327.00" transform="rotate(-90 106 174)"/><circle cx="106" cy="174" r="54.0" fill="none" stroke="#34d399" stroke-width="15" stroke-dasharray="3.80 339.29" stroke-dashoffset="-331.97" transform="rotate(-90 106 174)"/><circle cx="106" cy="174" r="54.0" fill="none" stroke="#38bdf8" stroke-width="15" stroke-dasharray="3.52 339.29" stroke-dashoffset="-335.77" transform="rotate(-90 106 174)"/>
+  <circle cx="106" cy="174" r="54.0" fill="none" stroke="#3b82f6" stroke-width="15" stroke-dasharray="140.09 339.29" stroke-dashoffset="-0.00" transform="rotate(-90 106 174)"/><circle cx="106" cy="174" r="54.0" fill="none" stroke="#f7df1e" stroke-width="15" stroke-dasharray="105.59 339.29" stroke-dashoffset="-140.09" transform="rotate(-90 106 174)"/><circle cx="106" cy="174" r="54.0" fill="none" stroke="#00add8" stroke-width="15" stroke-dasharray="44.33 339.29" stroke-dashoffset="-245.69" transform="rotate(-90 106 174)"/><circle cx="106" cy="174" r="54.0" fill="none" stroke="#f97316" stroke-width="15" stroke-dasharray="12.32 339.29" stroke-dashoffset="-290.02" transform="rotate(-90 106 174)"/><circle cx="106" cy="174" r="54.0" fill="none" stroke="#a855f7" stroke-width="15" stroke-dasharray="12.11 339.29" stroke-dashoffset="-302.34" transform="rotate(-90 106 174)"/><circle cx="106" cy="174" r="54.0" fill="none" stroke="#fb7185" stroke-width="15" stroke-dasharray="7.11 339.29" stroke-dashoffset="-314.45" transform="rotate(-90 106 174)"/><circle cx="106" cy="174" r="54.0" fill="none" stroke="#f97316" stroke-width="15" stroke-dasharray="5.44 339.29" stroke-dashoffset="-321.56" transform="rotate(-90 106 174)"/><circle cx="106" cy="174" r="54.0" fill="none" stroke="#60a5fa" stroke-width="15" stroke-dasharray="4.97 339.29" stroke-dashoffset="-327.00" transform="rotate(-90 106 174)"/><circle cx="106" cy="174" r="54.0" fill="none" stroke="#34d399" stroke-width="15" stroke-dasharray="3.80 339.29" stroke-dashoffset="-331.97" transform="rotate(-90 106 174)"/><circle cx="106" cy="174" r="54.0" fill="none" stroke="#38bdf8" stroke-width="15" stroke-dasharray="3.52 339.29" stroke-dashoffset="-335.77" transform="rotate(-90 106 174)"/>
   <text x="106" y="172" text-anchor="middle" class="donut-big">16</text>
   <text x="106" y="187" text-anchor="middle" class="donut-sub">LANGUAGES</text>
 
@@ -45,14 +45,14 @@
     <text x="17" y="0" class="lang-lbl">TypeScript</text>
     <rect x="152" y="-6.5" width="88" height="5.5" rx="2.75" fill="#1e293b"/>
     <rect x="152" y="-6.5" width="65.7" height="5.5" rx="2.75" fill="#3b82f6"/>
-    <text x="298" y="0" text-anchor="end" class="row-meta" fill="#e2e8f0">41.0%</text>
+    <text x="298" y="0" text-anchor="end" class="row-meta" fill="#e2e8f0">41.1%</text>
   </g>
   <g transform="translate(186, 97.5)">
     <circle cx="6" cy="-4" r="4" fill="#f7df1e"/>
     <text x="17" y="0" class="lang-lbl">JavaScript</text>
     <rect x="152" y="-6.5" width="88" height="5.5" rx="2.75" fill="#1e293b"/>
     <rect x="152" y="-6.5" width="49.5" height="5.5" rx="2.75" fill="#f7df1e"/>
-    <text x="298" y="0" text-anchor="end" class="row-meta" fill="#e2e8f0">31.0%</text>
+    <text x="298" y="0" text-anchor="end" class="row-meta" fill="#e2e8f0">30.9%</text>
   </g>
   <g transform="translate(186, 119.0)">
     <circle cx="6" cy="-4" r="4" fill="#00add8"/>
@@ -120,35 +120,35 @@
   
   <g transform="translate(542, 78)">
     <text x="0" y="0" class="lang-lbl">Commits (All-Time)</text>
-    <text x="282" y="0" text-anchor="end" class="row-meta" fill="#00e5ff">4,249</text>
+    <text x="282" y="0" text-anchor="end" class="row-meta" fill="#00e5ff">4,259</text>
     <rect x="0" y="6" width="282" height="6.5" rx="3.25" fill="#1e293b"/>
     <rect x="0" y="6" width="282.0" height="6.5" rx="3.25" fill="#00e5ff"/>
   </g>
   <g transform="translate(542, 113)">
     <text x="0" y="0" class="lang-lbl">PRs Reviewed</text>
-    <text x="282" y="0" text-anchor="end" class="row-meta" fill="#38bdf8">668</text>
+    <text x="282" y="0" text-anchor="end" class="row-meta" fill="#38bdf8">675</text>
     <rect x="0" y="6" width="282" height="6.5" rx="3.25" fill="#1e293b"/>
-    <rect x="0" y="6" width="219.6" height="6.5" rx="3.25" fill="#38bdf8"/>
+    <rect x="0" y="6" width="219.9" height="6.5" rx="3.25" fill="#38bdf8"/>
   </g>
   <g transform="translate(542, 148)">
     <text x="0" y="0" class="lang-lbl">Pull Requests Authored</text>
-    <text x="282" y="0" text-anchor="end" class="row-meta" fill="#a855f7">159 (154 merged)</text>
+    <text x="282" y="0" text-anchor="end" class="row-meta" fill="#a855f7">161 (155 merged)</text>
     <rect x="0" y="6" width="282" height="6.5" rx="3.25" fill="#1e293b"/>
-    <rect x="0" y="6" width="171.3" height="6.5" rx="3.25" fill="#a855f7"/>
+    <rect x="0" y="6" width="171.7" height="6.5" rx="3.25" fill="#a855f7"/>
   </g>
   <g transform="translate(542, 183)">
     <text x="0" y="0" class="lang-lbl">Issues &amp; Comments</text>
-    <text x="282" y="0" text-anchor="end" class="row-meta" fill="#10b981">38 iss · 9 notes</text>
+    <text x="282" y="0" text-anchor="end" class="row-meta" fill="#10b981">38 iss · 10 notes</text>
     <rect x="0" y="6" width="282" height="6.5" rx="3.25" fill="#1e293b"/>
-    <rect x="0" y="6" width="130.7" height="6.5" rx="3.25" fill="#10b981"/>
+    <rect x="0" y="6" width="131.3" height="6.5" rx="3.25" fill="#10b981"/>
   </g>
 
   <g transform="translate(542, 220)">
     <text x="0" y="0" class="lang-lbl">Repository Footprint</text>
-    <text x="282" y="0" text-anchor="end" class="row-meta">13 Private · 44 Public</text>
+    <text x="282" y="0" text-anchor="end" class="row-meta">13 Private · 45 Public</text>
     <g clip-path="url(#repoSplitClip)">
-      <rect x="0" y="6" width="64.3" height="6.5" fill="#f59e0b"/>
-      <rect x="64.3" y="6" width="217.7" height="6.5" fill="#38bdf8"/>
+      <rect x="0" y="6" width="63.2" height="6.5" fill="#f59e0b"/>
+      <rect x="63.2" y="6" width="218.8" height="6.5" fill="#38bdf8"/>
     </g>
   </g>
 
