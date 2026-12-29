@@ -63,7 +63,7 @@
   <g transform="translate(732.0, 68.0)">
     <rect x="0" y="0" width="98" height="50" rx="7" fill="#0f1520" stroke="#1e293b" stroke-width="1"/>
     <text x="9" y="17" style="font: 700 8px -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; fill: #64748b; letter-spacing: 0.4px;">PRS REVIEWED</text>
-    <text x="9" y="37" style="font: 700 13.5px 'SFMono-Regular', Consolas, monospace; fill: #38bdf8;">733</text>
+    <text x="9" y="37" style="font: 700 13.5px 'SFMono-Regular', Consolas, monospace; fill: #38bdf8;">737</text>
   </g>
   <g transform="translate(414.0, 125.0)">
     <rect x="0" y="0" width="98" height="50" rx="7" fill="#0f1520" stroke="#1e293b" stroke-width="1"/>
@@ -108,7 +108,7 @@
   <g transform="translate(414.0, 239.0)">
     <rect x="0" y="0" width="98" height="50" rx="7" fill="#0f1520" stroke="#1e293b" stroke-width="1"/>
     <text x="9" y="17" style="font: 700 8px -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; fill: #64748b; letter-spacing: 0.4px;">ACTIVE DAYS (1Y)</text>
-    <text x="9" y="37" style="font: 700 13.5px 'SFMono-Regular', Consolas, monospace; fill: #22d3ee;">310 (85%)</text>
+    <text x="9" y="37" style="font: 700 13.5px 'SFMono-Regular', Consolas, monospace; fill: #22d3ee;">309 (85%)</text>
   </g>
   <g transform="translate(520.0, 239.0)">
     <rect x="0" y="0" width="98" height="50" rx="7" fill="#0f1520" stroke="#1e293b" stroke-width="1"/>
@@ -118,7 +118,7 @@
   <g transform="translate(626.0, 239.0)">
     <rect x="0" y="0" width="98" height="50" rx="7" fill="#0f1520" stroke="#1e293b" stroke-width="1"/>
     <text x="9" y="17" style="font: 700 8px -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif; fill: #64748b; letter-spacing: 0.4px;">FOLLOWERS / STARS</text>
-    <text x="9" y="37" style="font: 700 13.5px 'SFMono-Regular', Consolas, monospace; fill: #eab308;">24 / 16★</text>
+    <text x="9" y="37" style="font: 700 13.5px 'SFMono-Regular', Consolas, monospace; fill: #eab308;">25 / 16★</text>
   </g>
   <g transform="translate(732.0, 239.0)">
     <rect x="0" y="0" width="98" height="50" rx="7" fill="#0f1520" stroke="#1e293b" stroke-width="1"/>
